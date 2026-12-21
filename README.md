@@ -1,2 +1,309 @@
 # Leafy
+[Start here for the teammate handoff, saved experiments and ordered next steps](HANDOFF.md).
+
 Apple leaf disease diagnosis exploring disease expansion, class-specific trust, image retrieval, and selective re-evaluation.
+
+## Dataset and classification baselines
+
+Leafy extends the original four classes (healthy, black rot, rust, scab) with
+powdery mildew and Alternaria leaf spot. The first experiments use a reproducible
+sample from [AppleLeaf9](https://github.com/JasonYangCode/AppleLeaf9). The source
+labels and Leafy labels are mapped in `leafy/__init__.py`. Frogeye leaf spot is
+the leaf symptom of apple black rot, as described by
+[Penn State Extension](https://extension.psu.edu/pome-fruit-disease-black-rot-and-frogeye-leaf-spot).
+
+The first two models are EfficientNet-B0 and ResNet-18. Each uses frozen
+ImageNet features and a logistic-regression classification head trained on the
+Leafy training split. These serve as local ML baselines for the later
+vision-language agent experiments. No API keys are needed for this milestone.
+
+### Set up and run
+
+From the repository root in PowerShell, use Python 3.11 or newer with a
+compatible PyTorch and torchvision pair.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m leafy.download --per-class 100
+.venv\Scripts\python.exe -m leafy.prepare
+.venv\Scripts\python.exe -m leafy.baseline --model efficientnet_b0
+.venv\Scripts\python.exe -m leafy.baseline --model resnet18
+.venv\Scripts\python.exe -m leafy.trust
+.venv\Scripts\python.exe -m leafy.retrieval
+.venv\Scripts\python.exe -m leafy.consensus
+.venv\Scripts\python.exe -m leafy.reevaluate
+```
+
+The first download and pretrained weights require internet access. For a CPU
+machine, the default four PyTorch threads and batch size of eight keep the
+workload manageable. The data download pins a source revision and verifies the
+Git blob hash for each image. Raw images and generated artifacts stay local
+under the ignored `data/` and `artifacts/` folders.
+
+### What to inspect
+
+| Output | Meaning |
+| --- | --- |
+| `data/raw/appleleaf9/source_manifest.csv` | Original file path, source revision, class and integrity hash for every selected image |
+| `data/processed/audit.json` | Counts after validation and duplicate checks |
+| `data/processed/manifest.csv` | Fixed train/validation/test membership |
+| `artifacts/baselines/<model>/<four_class or six_class>/metrics.json` | Accuracy, macro-F1, per-class metrics and confusion matrix |
+| `artifacts/baselines/<model>/six_class/predictions.csv` | Validation/test predictions and probabilities for later decision experiments |
+| `artifacts/trust/profiles.json` | Class-specific validation trust for each trained baseline |
+
+The split is approximately 70/15/15 within each label. Exact decoded-image
+duplicates and very similar difference hashes are checked before splitting.
+This is an initial screening step. Different photographs of the same leaf
+and other source-related near duplicates may remain. Inspect samples and
+source provenance before making final generalization claims.
+
+The four- and six-class runs use identical membership for the four shared
+classes. Compare accuracy on those same shared test images, and use the
+six-class classification report to measure performance on the new diseases.
+The published paper's metrics are a reference on a different dataset.
+AppleLeaf9 also incorporates Plant Pathology Challenge data, so Cornell
+images must be checked for overlap before claiming an independent field test.
+
+### Initial measured results
+
+The sample with seed 42 contained 600 source images. Duplicate screening
+left 598 images (418 train, 90 validation and 90 test). Each six-class
+validation and test split has 15 images per class. The first runs on CPU
+produced these values:
+
+| Model | Four-class test accuracy | Six-class validation accuracy | Six-class test accuracy | Six-class test macro-F1 | Six-class test accuracy on the original labels |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| EfficientNet-B0 | 76.67% | 93.33% | 82.22% | 82.17% | 78.33% |
+| ResNet-18 | 86.67% | 81.11% | 83.33% | 83.43% | 86.67% |
+
+The two added diseases had these test F1 scores:
+
+| Model | Powdery mildew | Alternaria leaf spot |
+| --- | ---: | ---: |
+| EfficientNet-B0 | 0.897 | 0.848 |
+| ResNet-18 | 0.857 | 0.846 |
+
+Both new diseases were represented and recognized in this small sample.
+Treat these as preliminary baselines for this split. For subsequent
+comparisons, model selection should use validation results.
+
+### Class-specific model trust
+
+The trust module counts how often each model is correct when it predicts a
+given class on validation images. With one prior success and one prior
+failure, trust is (correct + 1) / (predicted + 2). Test predictions are
+excluded when fitting trust. The saved sample counts show how much evidence
+supports each estimate.
+
+### CLIP retrieval and consensus failure detection
+
+Run retrieval and consensus after both six-class baselines. Rebuild retrieval
+whenever the prepared manifest changes. The first run loads the pinned
+[CLIP ViT-B/32 image encoder](https://huggingface.co/openai/clip-vit-base-patch32)
+(about 605 MB for the full checkpoint). Inference runs locally.
+
+The encoder projects each image into 512 dimensions. After L2 normalization,
+FAISS inner products equal cosine similarities. The exact search index
+contains training images only. Each validation and test image gets five
+neighbors, with paths, labels and similarities in
+`artifacts/retrieval/neighbors.json`. Search the saved index with a new image
+from the repository root using the following command.
+
+```powershell
+.venv\Scripts\python.exe -m leafy.retrieval --query "C:\photos\apple-leaf.jpg"
+```
+
+The consensus check matches the two saved predictions by image path and
+verifies split and label consistency. It applies a fixed rule before scoring
+the decisions against the ground truth.
+
+| Status | Meaning |
+| --- | --- |
+| `disagreement` | The classifiers predict different labels. This case needs separate arbitration. |
+| `review` | Both agree and at least three of five neighbors support the same competing label. |
+| `unflagged_agreement` | Both agree and the neighbors lack a competing majority. The prediction can still be wrong. |
+
+Inspect `artifacts/consensus/decisions.csv` for individual cases and
+`artifacts/consensus/metrics.json` for validation and test results. Flag
+precision measures how often flagged agreements were wrong. Shared-error
+recall measures how many wrong agreements received a flag. An undefined
+ratio appears as JSON null. The detector preserves the original labels.
+Its votes are unweighted, so even distant neighbors can trigger a review.
+
+On the initial seed-42 sample, the fixed detector produced the following counts.
+
+| Split | Agreements | Shared errors | Flagged | Errors caught | Correct agreements flagged |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Validation | 70 | 1 | 4 | 0 | 4 |
+| Test | 71 | 4 | 7 | 1 | 6 |
+
+Test flag precision was 1/7 (14.3%) and shared-error recall was 1/4 (25%).
+The flagged shared error was a scab image that both classifiers labeled
+healthy. Retrieval favored rust. This case illustrates why a flag requests
+review and leaves the diagnosis unresolved.
+
+### Evidence-guided selective re-evaluation
+
+Run `python -m leafy.reevaluate` from the project environment after retrieval
+and both six-class baselines. It reads the saved classifier heads, images,
+predictions and nearest neighbors. It recomputes class trust from validation
+predictions and uses the more accurate validation model as the initial answer.
+
+Recheck disagreements, competing neighbor majorities, either model below
+80% confidence, or initial retrieval support below 65%. Retrieval support
+is the share of five neighbor votes weighted by a softmax of cosine similarity
+with temperature 0.05. Both encoders see a padded full image and its mirror.
+For each class, average the new probabilities within each model, multiply
+by its class trust, then average across models. Combine this score with
+retrieval support using weights of 80% and 20%.
+
+Risk is one minus the initial label's combined support (70%) and its
+first-pass confidence weighted by trust (30%, counting dissent as zero).
+Halve risk if the neighbors give the initial label at least half the vote.
+Stable cases skip the second pass and receive zero risk. The flag threshold
+is the validation agreement risk's 90th percentile with a floor of 0.5.
+
+Revisions require a different winner with a score advantage of at least
+0.15, support from at least two of the four new views and at least 60%
+retrieval support. An agreement is flagged only when a competing majority
+exists and either model has class trust below 0.75 or risk reaches the cutoff.
+Only flagged agreements can be revised. Unresolved flags and high-risk
+disagreements go to human review with an empty final label. Other cases
+retain the initial diagnosis.
+
+In `artifacts/reevaluation/`, inspect `evidence.json` for individual view
+probabilities, `decisions.csv` for actions and `metrics.json` for comparisons.
+The detector flag measures agreement risk before revision. Human deferrals
+also include unresolved disagreements. The matched-count metric ranks
+flagged agreements first, then by risk at the original flag count for evaluation only.
+Compare initial and final errors on the same accepted images. Validation
+results reflect calibration data, and the small test set has been inspected
+during development. Confirm findings on fresh images before generalizing.
+
+### Gemini Helium and Qwen 3.8 27B (free cloud API pair)
+
+Both cloud agents classify the same six diseases and feed the existing
+retrieval, trust, consensus detection and selective re-evaluation controller.
+Gemini uses `gemini-helium` through Google's Interactions API. Qwen uses
+`qwen/qwen3.8-27b` through Groq's chat completions API.
+
+1. Sign in at [Google AI Studio](https://aistudio.google.com/apikey),
+   choose **Create API key**, and select or create a project on the free tier.
+2. Sign in at [GroqCloud](https://console.groq.com/keys), choose
+   **Create API Key**, and copy the key for your free-tier project.
+3. Create or open `.env` in the Leafy repository root beside `requirements.txt`.
+   Paste each key after its equals sign and save. Git ignores this local file.
+   Existing environment variables take precedence.
+
+```dotenv
+GEMINI_API_KEY=
+GROQ_API_KEY=
+```
+
+Run the preview from the repository root in PowerShell.
+
+```powershell
+.venv\Scripts\python.exe -m leafy.agents --agent cloud
+```
+
+The preview sends one validation image to each service. To test just one
+provider, use `--agent gemini` or `--agent groq`. For the complete paired
+experiment, use the command below.
+
+```powershell
+.venv\Scripts\python.exe -m leafy.agents --agent cloud --full
+```
+
+The full experiment makes 180 initial requests per provider and up to
+180 additional requests per provider for selective re-evaluation.
+Stay on the free plans to avoid paid API usage. Check your active quota in
+[Google AI Studio](https://aistudio.google.com/rate-limit) and the
+[Groq rate limits](https://console.groq.com/docs/rate-limits). Groq lists
+100 requests and 200,000 tokens per day on its free plan for Qwen 3.8 27B.
+Each image uses 2,048 input tokens on Groq, so the token quota may be
+reached first. The full experiment can take several quota windows.
+
+Leafy retries short rate limits and reports when a longer interruption
+requires resuming after a quota reset. Rerun the same command to reuse
+successfully cached first- and second-pass answers. The cache keys include
+the model, image and prompt. Preview CSVs are in
+`artifacts/agents/cloud/preview/`, and the complete predictions, trust,
+evidence, decisions and metrics will be in `artifacts/agents/cloud/full/`.
+
+Gemini uses minimal thinking and Qwen uses instruct mode to limit token
+usage. Both receive a resized 512-pixel JPEG and the six-label schema.
+Their confidence scores are self-reported. Measure their disease-specific
+accuracy, macro-F1 and calibration before selecting a final model.
+The cloud requests contain the public dataset image pixels, and the
+reevaluation request includes weighted neighbor labels. Google states that
+free-tier requests may be used to improve its products.
+[Gemini model documentation](https://aistudio.google.com/docs/models/gemini-helium)
+and [Groq Qwen model documentation](https://console.groq.com/docs/model/qwen/qwen3.8-27b)
+describe the available features.
+
+### GPT-4o and Qwen2.5-VL 7B
+
+Run these commands after preparing the images and building the retrieval
+index. The agents use the validation and test queries from that index.
+Install [Ollama](https://ollama.com/download) and start its local server.
+
+```powershell
+ollama pull qwen2.5vl:7b
+.venv\Scripts\python.exe -m leafy.agents --agent qwen
+```
+
+If Ollama reports a CPU_REPACK allocation failure, run a separate local
+server in another PowerShell window with these session-only settings.
+
+```powershell
+$env:OLLAMA_HOST = '127.0.0.1:12579'
+$env:LLAMA_ARG_REPACK = '0'
+ollama serve
+```
+
+Set `$env:LEAFY_OLLAMA_PORT = '12579'` in the Leafy terminal before running
+the agent commands. Stop the extra server with Ctrl+C when finished.
+Leafy requests memory-mapped weights and a 2048-token context.
+
+The default preview uses one validation image. GPT-4o requires a funded
+OpenAI API account with model access. In PowerShell 7 you can enter the
+key at a masked prompt for this session.
+
+```powershell
+$env:OPENAI_API_KEY = Read-Host "OpenAI API key" -MaskInput
+.venv\Scripts\python.exe -m leafy.agents --agent gpt
+```
+
+GPT-4o sends a resized JPEG to the OpenAI API and incurs API charges.
+Qwen runs on localhost. To run the entire paired experiment, use
+`.venv\Scripts\python.exe -m leafy.agents --agent both --full`.
+For the current 180 images, budget up to 180 first calls and 180 second
+calls per provider. A single-agent full run writes only that agent's CSV.
+Successful answers are cached by provider model, image, schema and prompt.
+Repeat the command to resume. Use a fresh cache when switching model builds.
+
+Both agents independently score the six labels and give a brief visual
+rationale. Normalized scores are self-reported and can be miscalibrated.
+The paired run estimates trust from validation predictions, selects the
+primary agent and applies the same gates as the CNN controller. Selected
+cases receive one second call per agent with the image, that agent's own
+initial answer and the five neighbors' weighted label support. Both agents
+must back the alternative to meet the two-vote revision rule.
+
+Find preview predictions in `artifacts/agents/preview/` and full predictions,
+trust scores, evidence, decisions and metrics in `artifacts/agents/full/`.
+The [base paper](https://doi.org/10.1109/ACCESS.2026.3662282) motivates the
+agent pair. Leafy uses its own six-class prompts, dataset and controller.
+
+### Remaining research components
+
+- Measure the effect of each contribution on the same held-out test set.
+
+### Dataset attribution
+
+Yang, Qing, Shukai Duan, and Lidan Wang. "Efficient Identification of Apple
+Leaf Diseases in the Wild Using Convolutional Neural Networks." Agronomy
+12(11), 2784 (2022). [DOI](https://doi.org/10.3390/agronomy12112784).
+AppleLeaf9 is licensed under CC BY 4.0. The subset's source manifest records
+individual file provenance.

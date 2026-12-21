@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets and model artifacts
+/data/
+/artifacts/
+.env.*
+!.env.example

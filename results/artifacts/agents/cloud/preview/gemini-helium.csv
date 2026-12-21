@@ -1,0 +1,2 @@
+path,split,true_label,predicted_label,confidence,probabilities,rationale
+healthy/b5664dd262240d90d018cc273eff329e3e8bf3d9.jpg,validation,healthy,healthy,0.9,"{""healthy"": 0.9, ""black_rot"": 0.02, ""rust"": 0.02, ""scab"": 0.02, ""powdery_mildew"": 0.02, ""alternaria_leaf_spot"": 0.02}","The apple leaf is uniformly green and shows no significant lesions, spots, or discoloration indicative of disease."

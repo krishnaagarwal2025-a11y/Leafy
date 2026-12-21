@@ -1,0 +1,4182 @@
+[
+  {
+    "path": "healthy/4f2a7fc14ea1636d8b20ad2c4bd2a2e615b7762a.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (131).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4f2a7fc14ea1636d8b20ad2c4bd2a2e615b7762a",
+    "pixel_sha": "daa2c3e6b04f0bf9556df798515922c28894d291ac340a6aaa772742bee8b848",
+    "dhash": "72f996d6c9d3f1ea",
+    "split": "train"
+  },
+  {
+    "path": "healthy/c61aca20a7222ba69a6cdf5f635e91ed8e7e6cec.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (305).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c61aca20a7222ba69a6cdf5f635e91ed8e7e6cec",
+    "pixel_sha": "64f9dd12a557851ed5c8bad783016b336153cfabb0fb40befc4d4babf7749f60",
+    "dhash": "4c4967be346ea293",
+    "split": "train"
+  },
+  {
+    "path": "healthy/581f3e592cd37061d1b12a2df9c399b354b02fda.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (371).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "581f3e592cd37061d1b12a2df9c399b354b02fda",
+    "pixel_sha": "250f5a6e8e82e1f238b58f54cb7b6f7f3dd514ea6a2a3aeb0619c3835f61fdb3",
+    "dhash": "32b352be386c6667",
+    "split": "train"
+  },
+  {
+    "path": "healthy/f991acd0c5625fde7f304df8ffd65c5090242691.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (389).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f991acd0c5625fde7f304df8ffd65c5090242691",
+    "pixel_sha": "ca22b00b65006354f097140e6e6af3dca2460cde119832237810785ab86bcf1b",
+    "dhash": "3d1f192303162639",
+    "split": "train"
+  },
+  {
+    "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (429).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6e6d733442e01f4247e1e6c4397ddcc3630ea7f9",
+    "pixel_sha": "a3936875fcee978255d523662a3c03c5f7fd5cfe4f01dc252ed743c313179333",
+    "dhash": "1c0e1e9eaebd4f2f",
+    "split": "train"
+  },
+  {
+    "path": "healthy/fd52a33b0858a3925073dceb2ed141a3d3720bbe.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (292).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "fd52a33b0858a3925073dceb2ed141a3d3720bbe",
+    "pixel_sha": "2a735182191002a198a61d65b12839572cd9dad9a49c64942074efdb47833132",
+    "dhash": "c8ccbc9c9e96e440",
+    "split": "train"
+  },
+  {
+    "path": "healthy/b82d1f4ff99929323d9c5589363c26dac1e22b92.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (89).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b82d1f4ff99929323d9c5589363c26dac1e22b92",
+    "pixel_sha": "f1db7d8f0be8de8a42d340e0ecd25806a9b70a704c824c5a607405f3b1ff480b",
+    "dhash": "d826679f4e6f6b30",
+    "split": "train"
+  },
+  {
+    "path": "healthy/2ff48deac2fdbb5c90ad01e6b94824d8abd625b6.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (346).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2ff48deac2fdbb5c90ad01e6b94824d8abd625b6",
+    "pixel_sha": "4e00babacaffaed226f1045f92935c19211c5ed9e99f05acb329a818ea332c39",
+    "dhash": "bbf36c59d3e6ee87",
+    "split": "train"
+  },
+  {
+    "path": "healthy/d345742d8eb206c1513fa6ed72d53ff8d1944f05.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (484).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d345742d8eb206c1513fa6ed72d53ff8d1944f05",
+    "pixel_sha": "2632baa25a0284a617668435bc428c87a9dd2b6a1a5f8f01ce19e11957a38106",
+    "dhash": "6e6fd5f767c74f49",
+    "split": "train"
+  },
+  {
+    "path": "healthy/1ef6d75608826e159949479b203db15e2e35c9c5.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (143).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1ef6d75608826e159949479b203db15e2e35c9c5",
+    "pixel_sha": "2af135a515f0d772063d94409cb12740684a7ab22ef834c9692aff4bcd2e227e",
+    "dhash": "a66c367ad3436675",
+    "split": "train"
+  },
+  {
+    "path": "healthy/51d30cd9f8ea712185ba9924d9e485daffdc35a1.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (258).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "51d30cd9f8ea712185ba9924d9e485daffdc35a1",
+    "pixel_sha": "618ae9441506a2bd70c1ba148d00018f301a6e078f6d7fd5c7f7903f4cdee37f",
+    "dhash": "092391888ca1e058",
+    "split": "train"
+  },
+  {
+    "path": "healthy/5e1263be7737040df70f7a464df4693a61faeb0f.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (199).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5e1263be7737040df70f7a464df4693a61faeb0f",
+    "pixel_sha": "6c368ea8f40b1eeccf56b5d46b39d6ac8ea6a5116650a26ab6e5ed1b6015aa45",
+    "dhash": "2d24b74746b3313b",
+    "split": "train"
+  },
+  {
+    "path": "healthy/46f3ef90875130a6232f5f5427dd77e39bf2e20a.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (266).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "46f3ef90875130a6232f5f5427dd77e39bf2e20a",
+    "pixel_sha": "2c223220f0119696517d83d0ab1396400adde7742b9657f10c6ef5eb61614682",
+    "dhash": "c66f39889b534ccc",
+    "split": "train"
+  },
+  {
+    "path": "healthy/390830367b0c6b2dda96975379629859d04489bd.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (267).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "390830367b0c6b2dda96975379629859d04489bd",
+    "pixel_sha": "a18a0971c45b91f5c200b2d5a1b08fcc6ac7f99b32620bf2032832f401e405e4",
+    "dhash": "a1c1caa4f4a3bebc",
+    "split": "train"
+  },
+  {
+    "path": "healthy/8647884bed5d9a463d817982b52f930eb285742b.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (172).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8647884bed5d9a463d817982b52f930eb285742b",
+    "pixel_sha": "47bbda7b43cb595fd50f482b84d484dddb68521172b8f87f8fc60ae630e76dbd",
+    "dhash": "9e92233f539e540d",
+    "split": "train"
+  },
+  {
+    "path": "healthy/d3ae245bcbae58b465c3c483586b983e6b255331.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (399).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d3ae245bcbae58b465c3c483586b983e6b255331",
+    "pixel_sha": "693f54adb36f028be695889625e8a46ec86b11f5c7806ce7372246d36efc1f12",
+    "dhash": "ece67269cbcac7e6",
+    "split": "train"
+  },
+  {
+    "path": "healthy/dfd7ff108362500003cf95defcb5463afd4189e5.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (378).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "dfd7ff108362500003cf95defcb5463afd4189e5",
+    "pixel_sha": "d696c0d6b8012fdf50aed54c4549ffb0f671c25b880d87d7d51a58d6de569703",
+    "dhash": "6260b53c8787c7c7",
+    "split": "train"
+  },
+  {
+    "path": "healthy/8305cff580af2bee021b7897c3fcf81e81b52485.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (377).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8305cff580af2bee021b7897c3fcf81e81b52485",
+    "pixel_sha": "ffe0ea749f7add5b8dd083cc8f521b9ec2e9ed51a17b2cba298710f62c888bcd",
+    "dhash": "e5e56874c6cb262c",
+    "split": "train"
+  },
+  {
+    "path": "healthy/2e1612fc4943a183cbd25747d0b9cd5927b661b5.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (130).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2e1612fc4943a183cbd25747d0b9cd5927b661b5",
+    "pixel_sha": "9cf814432f14febb665c182fbea8a67efc9f4229dc0b81a5a2726926484ace16",
+    "dhash": "94599d96975b3a1e",
+    "split": "train"
+  },
+  {
+    "path": "healthy/13310d29290efe204d1c7e48818526540cd2c2a9.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (254).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "13310d29290efe204d1c7e48818526540cd2c2a9",
+    "pixel_sha": "988f9571204ba5d5134d1deebb299d2382c952f0fce3b06fccf9b1a8290095df",
+    "dhash": "a291f96cccf8d2d3",
+    "split": "train"
+  },
+  {
+    "path": "healthy/76b8f258963c21381e33bed6a2f45adff72be01c.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (92).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "76b8f258963c21381e33bed6a2f45adff72be01c",
+    "pixel_sha": "a0c9bf1becfcf93f33a7974ae8013f1c5acdc6111d045f39d8112d182d793438",
+    "dhash": "5ed8d456173e3e9e",
+    "split": "train"
+  },
+  {
+    "path": "healthy/a81fffc2acca453285f2e589a0ba1b41ba076311.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (304).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a81fffc2acca453285f2e589a0ba1b41ba076311",
+    "pixel_sha": "89a62d0ab243af005e6b780cff6cef7bf9603a8609c7f1c2a1b884232a5b0c69",
+    "dhash": "812b38b331252f98",
+    "split": "train"
+  },
+  {
+    "path": "healthy/40abb6c0954da9166182830c98ba6dbfbd3f510a.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (112).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "40abb6c0954da9166182830c98ba6dbfbd3f510a",
+    "pixel_sha": "8633dff379039d6245f526dc6cd0cee2550ade6ccf73c183b4ef26f26a6d869c",
+    "dhash": "2c38e8b0c644c5e0",
+    "split": "train"
+  },
+  {
+    "path": "healthy/9c3d8b5783d8b6d6898a911de7b25f7373645ab7.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (331).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9c3d8b5783d8b6d6898a911de7b25f7373645ab7",
+    "pixel_sha": "9a46c554c256f1f51321312876967118b2383ace5a04d383416c2d72348a5a37",
+    "dhash": "73363b32b69abcbc",
+    "split": "train"
+  },
+  {
+    "path": "healthy/60075d67338689ea3450213bf748830d4f45c1a2.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (163).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "60075d67338689ea3450213bf748830d4f45c1a2",
+    "pixel_sha": "d41c48995707071bfb9c941c8b9a2be98bb5c556583d4f528d4d02209b09627c",
+    "dhash": "7ad9dfbb3f376460",
+    "split": "train"
+  },
+  {
+    "path": "healthy/2d39d4902b78c38fff2e2cafa9135b3c3d0150fb.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (264).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2d39d4902b78c38fff2e2cafa9135b3c3d0150fb",
+    "pixel_sha": "cab2ec5ecc076aab859c2535df3d8c80417b08ca940218fe32a1fc1f2b750c4a",
+    "dhash": "569430c8c8e0f068",
+    "split": "train"
+  },
+  {
+    "path": "healthy/b41d396fe818ea6ab2c67df12f9077c3b0b11874.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (370).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b41d396fe818ea6ab2c67df12f9077c3b0b11874",
+    "pixel_sha": "3bb84c3ab68782cc6464afc5b837ad038b1bf57665cf367000aba1e90f64b57e",
+    "dhash": "8468cccc462ca692",
+    "split": "train"
+  },
+  {
+    "path": "healthy/672ccd27bb9a908bdbf6b4b87de774aae3c928d2.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (408).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "672ccd27bb9a908bdbf6b4b87de774aae3c928d2",
+    "pixel_sha": "e69a938fa14e73de69c6c7b0783aba6f0066d19178885a10f3797541cffc8288",
+    "dhash": "6cf99c9ecee46567",
+    "split": "train"
+  },
+  {
+    "path": "healthy/a097882ef3dbf0b686f3d149849dad74308581c8.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (196).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a097882ef3dbf0b686f3d149849dad74308581c8",
+    "pixel_sha": "067d4aa2a639b67ce2b266600d29017671422489606c0369312cc3b19fbc7eb3",
+    "dhash": "e6bcfcbefcf3669d",
+    "split": "train"
+  },
+  {
+    "path": "healthy/af53e2415fc865168f1097b61945a9d0bd7c27ac.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (384).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "af53e2415fc865168f1097b61945a9d0bd7c27ac",
+    "pixel_sha": "732f32f952ddeb2f9db58ac766af890ed324f83a3a7bcce6e61c2d632528bfae",
+    "dhash": "4d72e67eb2d237b2",
+    "split": "train"
+  },
+  {
+    "path": "healthy/41c268d13fae22fa14959e0a3fddcd8a8713f680.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (2).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "41c268d13fae22fa14959e0a3fddcd8a8713f680",
+    "pixel_sha": "d0405cf28a12f1430b853fc742ed37c0341f4f65db15c02debb44c8a1876bbed",
+    "dhash": "cbe3e735c7494d29",
+    "split": "train"
+  },
+  {
+    "path": "healthy/bdab9976400f6a7857a3e979d6e210891ca22c5f.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (12).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "bdab9976400f6a7857a3e979d6e210891ca22c5f",
+    "pixel_sha": "73ab67ffe68e28bf7ccfa0359eafba59fa2f7e47325b42b594cbffe6e2901093",
+    "dhash": "c5b570c080fa386c",
+    "split": "train"
+  },
+  {
+    "path": "healthy/b36fa4773e996a53a82a47e50fcfc5cc08e8fc7f.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (121).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b36fa4773e996a53a82a47e50fcfc5cc08e8fc7f",
+    "pixel_sha": "90824c04453b5e2b61ab2dd4d2e4dc36b9ccf51bff65e8c18f8ceaab7c2d3bf7",
+    "dhash": "929434fef63ece8e",
+    "split": "train"
+  },
+  {
+    "path": "healthy/1993daad623328f00847a9befc3d00f03d35cd1b.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (403).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1993daad623328f00847a9befc3d00f03d35cd1b",
+    "pixel_sha": "c5bafa6db7fcd7c46e144a4c460cd593e58af8a1375c4b5d6094cdb7f5c99ebe",
+    "dhash": "3c7e1ece5ec2870d",
+    "split": "train"
+  },
+  {
+    "path": "healthy/67ea9380b16dc3c85529bd09c31388eaf68cead6.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (471).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "67ea9380b16dc3c85529bd09c31388eaf68cead6",
+    "pixel_sha": "77cae2f7194ff474862b6894c94edae32de163f81dbe77c057094dd39a6df1f5",
+    "dhash": "204ececdf6b17372",
+    "split": "train"
+  },
+  {
+    "path": "healthy/0014d27a237ab87a98fd835e85cc02eeb7857b6c.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (174).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0014d27a237ab87a98fd835e85cc02eeb7857b6c",
+    "pixel_sha": "4946fee37e232bfde0e96ba12afba4b617e99bdd35714c56465dadb33c7c9fae",
+    "dhash": "98a64c5981f3d3ab",
+    "split": "train"
+  },
+  {
+    "path": "healthy/135a0b8e31f271c1c038987d2e8b9bd29bf9ff75.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (450).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "135a0b8e31f271c1c038987d2e8b9bd29bf9ff75",
+    "pixel_sha": "33b91a4b0c208950724401d87c75e751b903ee7305bc22b30050ff687463221f",
+    "dhash": "ecdfdefb5de2efc9",
+    "split": "train"
+  },
+  {
+    "path": "healthy/090e7e32c961fc3255635598a37408c24831150f.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (274).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "090e7e32c961fc3255635598a37408c24831150f",
+    "pixel_sha": "6da2e8ed04e67a3c1fd94c4dd94dfc15dc09f151b2e5722c682fdd59b820ecef",
+    "dhash": "e7a90f4f3f074c6a",
+    "split": "train"
+  },
+  {
+    "path": "healthy/16bea22ae44ad6d7c354c91a6550d014c029015f.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (51).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "16bea22ae44ad6d7c354c91a6550d014c029015f",
+    "pixel_sha": "98dbd53292b8924705f86cb41b004dd3848b87187c9a0c324c7d743361b1fa1a",
+    "dhash": "3274f0534b3a3818",
+    "split": "train"
+  },
+  {
+    "path": "healthy/dc3a64802436b1eeaa765b83b6235d7e46f26ccf.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (188).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "dc3a64802436b1eeaa765b83b6235d7e46f26ccf",
+    "pixel_sha": "c39da6c3de9557f833cf0b3c6a343fbb728598901050e4d4e179bc8492f0b599",
+    "dhash": "c9dd160243a585ec",
+    "split": "train"
+  },
+  {
+    "path": "healthy/fa8ce7ac28a4c42a9d15749244223e37fb44843c.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (101).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "fa8ce7ac28a4c42a9d15749244223e37fb44843c",
+    "pixel_sha": "c26362c641137abc3ec8b12d13fbd2e498c166afb38a5e7922c9c73e1c7daa1d",
+    "dhash": "69e98044849cb818",
+    "split": "train"
+  },
+  {
+    "path": "healthy/dd31f86e78e0f1118cb65d9c08eabc278a7ff726.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (81).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "dd31f86e78e0f1118cb65d9c08eabc278a7ff726",
+    "pixel_sha": "74addb79dec125098882290d9a64221d977c7d898729a9a041d20b5c12ecf9b8",
+    "dhash": "e1e666a7d6e42032",
+    "split": "train"
+  },
+  {
+    "path": "healthy/5c7bf8930e4c0ca1b804c8a548bd3d0f7a790967.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (365).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5c7bf8930e4c0ca1b804c8a548bd3d0f7a790967",
+    "pixel_sha": "5a28de24127531b798a3f0725bcbeb8b3a451547e8a6fbd776f26d6cf49e26cd",
+    "dhash": "39599a1e59bca5d6",
+    "split": "train"
+  },
+  {
+    "path": "healthy/3d72fdbe2b978f3bcf5b7b5b80e1913a5c4143e2.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (69).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3d72fdbe2b978f3bcf5b7b5b80e1913a5c4143e2",
+    "pixel_sha": "d0883ae84a70bd33e0d55db7f66a43befbfe505931bd1ee18eb2dd23e88bb787",
+    "dhash": "7c5c6c726366a7cb",
+    "split": "train"
+  },
+  {
+    "path": "healthy/23ec58336a48059c4a547751ab9941324c5034e1.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (350).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "23ec58336a48059c4a547751ab9941324c5034e1",
+    "pixel_sha": "b000b82f9e7391255e4fb571c703d14d07dec749082b7547dfb0eb6165a27a0e",
+    "dhash": "12674b1f4f463621",
+    "split": "train"
+  },
+  {
+    "path": "healthy/f9b1d03f44bfcea1c15bafd1b169c73850aa770c.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (505).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f9b1d03f44bfcea1c15bafd1b169c73850aa770c",
+    "pixel_sha": "a997db16ddc8f7ce1d64f2a15bf55380af2d8c3954d89344798aa663caf838b3",
+    "dhash": "c83436c6e6aa88a4",
+    "split": "train"
+  },
+  {
+    "path": "healthy/83e48fac5273045166fd7b30480ef20107fbd9d1.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (20).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "83e48fac5273045166fd7b30480ef20107fbd9d1",
+    "pixel_sha": "b1a48a279890707b0e887fc03d9f72177fa868f56c16b509c44b080eeecfe3ad",
+    "dhash": "16388c86d399dc74",
+    "split": "train"
+  },
+  {
+    "path": "healthy/840cee2eec7bde7a385de77f7be250739ed8f929.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (420).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "840cee2eec7bde7a385de77f7be250739ed8f929",
+    "pixel_sha": "6a3282db53f48d20df8ba0a4a804be12286b233d53864439a72efdea9cf3e4b6",
+    "dhash": "75b672b4ccdb7bca",
+    "split": "train"
+  },
+  {
+    "path": "healthy/58c2f021f33ceb9ec909795b185a3f99fa1ea975.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (481).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "58c2f021f33ceb9ec909795b185a3f99fa1ea975",
+    "pixel_sha": "2c316d119c48413112990c320b1eec390565429918ef38ddeeda873239db0884",
+    "dhash": "a5b53565cc8b8999",
+    "split": "train"
+  },
+  {
+    "path": "healthy/f17bdb175c2769636e6a68d4e69ea1ffb0f37868.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (440).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f17bdb175c2769636e6a68d4e69ea1ffb0f37868",
+    "pixel_sha": "e05047e237b80f62b49dcd9db6d6cc43ec0cd51340b24c7b89ebedcfaf2e4d8d",
+    "dhash": "a89c2d736060e6e5",
+    "split": "train"
+  },
+  {
+    "path": "healthy/6319cf49b5a2a9c089d995200864a01a7c0f3132.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (392).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6319cf49b5a2a9c089d995200864a01a7c0f3132",
+    "pixel_sha": "7320a0aca9cb404dc2027c38ddfe91660bbd027bc974892543174fe562b0053c",
+    "dhash": "66ebd8f0d8a1ce8e",
+    "split": "train"
+  },
+  {
+    "path": "healthy/1182614995ce8ec605267475949601bc0cdcc57e.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (220).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1182614995ce8ec605267475949601bc0cdcc57e",
+    "pixel_sha": "c208d9d6ad1e12ec9761ba77c058461e26cf66c0eb2eea7a686cfb05960ab1ff",
+    "dhash": "969bf16c647c4819",
+    "split": "train"
+  },
+  {
+    "path": "healthy/86c40456a9ee2df334df33987f3b94be4250e3a6.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (203).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "86c40456a9ee2df334df33987f3b94be4250e3a6",
+    "pixel_sha": "78d78fb7f9291510ce484e42b3fd2c00c900e1a5ca84dd0b6d941c57505995e4",
+    "dhash": "c8e4e0784c929480",
+    "split": "train"
+  },
+  {
+    "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (50).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a441418d134bc72d28f1041349646cca0f197d4b",
+    "pixel_sha": "d8ff076ffab95a49d57ed808a1b8fc9d4ab76b9cf9e531f9b5d6373274b81b43",
+    "dhash": "af7edcde92755ddb",
+    "split": "train"
+  },
+  {
+    "path": "healthy/f618d48c63cb6ddd8c97e8aa652171e64668397c.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (86).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f618d48c63cb6ddd8c97e8aa652171e64668397c",
+    "pixel_sha": "070a6bac52c0b7d5e0d3a8eed2822c046763b6d6aec5eb9f65943c8ffc9189da",
+    "dhash": "89b163c9c1cb92b1",
+    "split": "train"
+  },
+  {
+    "path": "healthy/a73df136cec4f55620b177014711f1268441ac53.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (119).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a73df136cec4f55620b177014711f1268441ac53",
+    "pixel_sha": "a2af83f32cb9d207c1b2af02717b0e3a0cc9bd12def5b5975da61bd6b739f1f2",
+    "dhash": "63d0c0c06490082b",
+    "split": "train"
+  },
+  {
+    "path": "healthy/feac9badfb21880fd5b39a3926a680bdd998f258.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (352).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "feac9badfb21880fd5b39a3926a680bdd998f258",
+    "pixel_sha": "32f86af32ec48eccc7734bec6105b23a97d89fdf918be26ba2378acf7f00d0a9",
+    "dhash": "c1c993222c3939c4",
+    "split": "train"
+  },
+  {
+    "path": "healthy/084d9361a588dd2a276bd63fdab96c10ef7c554b.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (435).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "084d9361a588dd2a276bd63fdab96c10ef7c554b",
+    "pixel_sha": "407b0ac707d8dd908dbd88bf165dc80a3ceb8e8e8e9457d304edf9430646ed14",
+    "dhash": "58703060c9d1e424",
+    "split": "train"
+  },
+  {
+    "path": "healthy/3163c88039f8fef500cfb30055952c47314a15a8.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (141).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3163c88039f8fef500cfb30055952c47314a15a8",
+    "pixel_sha": "6e26855d085fbf74ff8f006a744769dcc904fe4cd517eb9de6e9d6d615921aab",
+    "dhash": "3f6f73797cbcadbd",
+    "split": "train"
+  },
+  {
+    "path": "healthy/1c709620e0f80d2428c35e08467405db96c6968a.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (410).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1c709620e0f80d2428c35e08467405db96c6968a",
+    "pixel_sha": "de3e5184455daf1c1c7fa920da11c6cb4866d8642a4296172e38ddaf51c4d74d",
+    "dhash": "b5b68bc78e53e323",
+    "split": "train"
+  },
+  {
+    "path": "healthy/787df28361cf20367c33e9613ad9767d54ee2db4.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (49).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "787df28361cf20367c33e9613ad9767d54ee2db4",
+    "pixel_sha": "c84b423c2bee1d5518fc321a16a859e82a4f1032ce54e058303da996ae8cc689",
+    "dhash": "c3401c50dcdc7076",
+    "split": "train"
+  },
+  {
+    "path": "healthy/2fe56b774cf7fcbc1b14cfafbdaf3192346ea10b.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (145).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2fe56b774cf7fcbc1b14cfafbdaf3192346ea10b",
+    "pixel_sha": "3db201bed52859fd9c7ae5c97511a27e1003ce64a2d617106d73909b6d451ec5",
+    "dhash": "9737879f1b9a3e2d",
+    "split": "train"
+  },
+  {
+    "path": "healthy/903dbadf3923c7cc208f412964b578e476a08019.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (170).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "903dbadf3923c7cc208f412964b578e476a08019",
+    "pixel_sha": "414a6c02933bbd2edec030764b3f47bdff0ff683a9c9cdb08f891cf861c2ecc7",
+    "dhash": "1311998041c2fcb2",
+    "split": "train"
+  },
+  {
+    "path": "healthy/c00b912dde735fa84d9a37e36777698116852f69.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (206).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c00b912dde735fa84d9a37e36777698116852f69",
+    "pixel_sha": "0cc5a3dd5e3f6573796cf3cabad92fe60d6de4a785b3185f9f63e742768e0b71",
+    "dhash": "96c4d83e2c784e06",
+    "split": "train"
+  },
+  {
+    "path": "healthy/1e8bbce303b684213c539c02231c4a51e5d0a72e.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (227).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1e8bbce303b684213c539c02231c4a51e5d0a72e",
+    "pixel_sha": "bbb93467e83a28d49022f98cce9e44dad71e721ebdffbeb09f63e9da49d02415",
+    "dhash": "1bafe7e9d27a76b6",
+    "split": "train"
+  },
+  {
+    "path": "healthy/3186e1c8642d6d5c3667147c22615e82a900bbed.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (256).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3186e1c8642d6d5c3667147c22615e82a900bbed",
+    "pixel_sha": "37e86650c7b625f8175d0f1285448694eaa523cde55a28c9d1eddd28491ae4c8",
+    "dhash": "2e50c424646c2836",
+    "split": "train"
+  },
+  {
+    "path": "healthy/366c3d2edf948890aeda8b2cdaee089c4ebd3f36.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (74).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "366c3d2edf948890aeda8b2cdaee089c4ebd3f36",
+    "pixel_sha": "3256280113d5d56385d9089dd7031f6a2177b782ad6278486286b2f3c1f18966",
+    "dhash": "9383a169f16decd8",
+    "split": "train"
+  },
+  {
+    "path": "healthy/222ccf87e45642347272339d29f54cfaad931ab9.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (113).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "222ccf87e45642347272339d29f54cfaad931ab9",
+    "pixel_sha": "3626ba449b7d01c7419819296931fa7e75febeabd5d9644e6711945a38228c88",
+    "dhash": "2c2444c64cbc9e9e",
+    "split": "train"
+  },
+  {
+    "path": "healthy/95da14f2854d5460f0f4eb57e4b865e1cbff2f7c.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (146).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "95da14f2854d5460f0f4eb57e4b865e1cbff2f7c",
+    "pixel_sha": "f29d5ee9961bb881820c28d2d8ed90574f15d2b7b8f6aa647168d5fd903dc8c9",
+    "dhash": "3139796ac6f53d2c",
+    "split": "train"
+  },
+  {
+    "path": "healthy/f4508dd9ffa9b59fe0b2b85a23a5b5863276c2c8.jpg",
+    "label": "healthy",
+    "source_path": "Health/Health (470).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f4508dd9ffa9b59fe0b2b85a23a5b5863276c2c8",
+    "pixel_sha": "d1ed14d05575e3f7042a346ef68c9b4300f44e177867f3208bef8f105451fe20",
+    "dhash": "b92864c643c58c87",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/654912f205bda47606b3ec9c5a3733a5eccff6e4.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2158).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "654912f205bda47606b3ec9c5a3733a5eccff6e4",
+    "pixel_sha": "fdf03b46b28c8e8670d9fdc17880db0895edd829640edc58926405e7017b561a",
+    "dhash": "b626270207c3c7cc",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/97edaba59f4996f97c4456d4a043baec617f2883.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (295).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "97edaba59f4996f97c4456d4a043baec617f2883",
+    "pixel_sha": "ee054a1fbfbc688368f98308d5f623deb533f108da3bfac1c4d89431a63807c4",
+    "dhash": "1393b4644845272d",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/1740b504d71d357b098ac2482121667346ca7be2.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2457).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1740b504d71d357b098ac2482121667346ca7be2",
+    "pixel_sha": "275100a74951e35c1d9b82bbb94371a123907f54b41473d88519d104db742785",
+    "dhash": "3c1237b1a8667732",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/4e456e3c413a92cf6155b3c1b22c695179c09df2.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1807).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4e456e3c413a92cf6155b3c1b22c695179c09df2",
+    "pixel_sha": "3be55437ce5a9364a3b5cd0c5791be6788e9911e4d0a48dee4f3635da7c76da6",
+    "dhash": "baa6241e1e4f1691",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/4ae7f0607fc9da1bdf634c5b5b8fec5a6d96a4cc.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1402).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4ae7f0607fc9da1bdf634c5b5b8fec5a6d96a4cc",
+    "pixel_sha": "1d80c4c8a3c6160fc27d2c01a7d28a248890e20fb7bb8a90cbbf910ab3925e0d",
+    "dhash": "3104e4c0c189a1e5",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1508).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6c34ce7db0da966e08af68da32aa0ea790ff9785",
+    "pixel_sha": "6446995fbb59e9d79631ec96acfaa467ba4dde2ecd8fae1b6ef0615d59a6a9a4",
+    "dhash": "647d3e2e4f376e0d",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2194).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4114a60a38a100e155ef866e06624e37ae8fdd31",
+    "pixel_sha": "56cf1d257285a327a4b720f75ecd4d12403ac467217e1923a562d7d6067a706c",
+    "dhash": "dee6c3c48cafbfec",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/f186daf27c375834c2fad57a8fdddee1f0aa0363.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (331).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f186daf27c375834c2fad57a8fdddee1f0aa0363",
+    "pixel_sha": "96d28054f6d48165786cae54ae6e74048eb11c82a257e157f8ca2532ee5ba093",
+    "dhash": "32160ec2d2c32329",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/265544aec1b40a6de75ad9bd5d1a679e2da61f38.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (97).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "265544aec1b40a6de75ad9bd5d1a679e2da61f38",
+    "pixel_sha": "12e97fc4797d237d3d08a4b54bae3e88c4bab7aad714ec9c15b1eacb8aff3489",
+    "dhash": "c6c585c20bc6c3c3",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/74319ff96daa9ee87aceb9c45dd8f86f94732e49.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (882).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "74319ff96daa9ee87aceb9c45dd8f86f94732e49",
+    "pixel_sha": "5555a61e4eb5c9c25b9c065ef143c0083b960dff38ff0f9b59d4c7990ef29510",
+    "dhash": "606074383974f9d0",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/a36e794b9d3ac18bfff233cc61e762d059baa225.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (381).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a36e794b9d3ac18bfff233cc61e762d059baa225",
+    "pixel_sha": "5e5ce5145808928a56d42f090a26148d66537e6062ee88e43e5417dcbd596ffd",
+    "dhash": "84949e2b0e163b67",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/74276286350b1d435a41c77cf70616889b6e69dc.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (505).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "74276286350b1d435a41c77cf70616889b6e69dc",
+    "pixel_sha": "8c51aa3efd252534744706aa1af460b4dcf013de9a68c8c688f71abb9d692952",
+    "dhash": "9e93133d2d2c2449",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/ac83aa801cc2c41a0f191c312bf1f15c2fd30d32.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1581).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ac83aa801cc2c41a0f191c312bf1f15c2fd30d32",
+    "pixel_sha": "08178a49843b33f21c05eeda00b387c80fee24ce6f8c2341f9d40a394a796556",
+    "dhash": "9b693d3e1d7d9d1b",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/710f77a34a935d3d21a552e5bf64d5d92b7f496e.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (3038).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "710f77a34a935d3d21a552e5bf64d5d92b7f496e",
+    "pixel_sha": "ae6f185f2577ff4955be44fdcb548d3973c8995264c60020199c16626829cc36",
+    "dhash": "53710144d4d6e6ee",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/9ce47451671f088408e6a24fd7505d42f232c1a6.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1968).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9ce47451671f088408e6a24fd7505d42f232c1a6",
+    "pixel_sha": "5a59ddffdd296a4724206273ff4863d0599c748fbf81a4ea4e6c1cc6b3b8a852",
+    "dhash": "6b4d363f69639191",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/673bf34bbf527cbfb09a6002af26170ce9302f4f.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1409).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "673bf34bbf527cbfb09a6002af26170ce9302f4f",
+    "pixel_sha": "218f8c9ec166f125d05153078b19c31e4c0cd3c0e164787a21bd96bb6db370fb",
+    "dhash": "cc0dd2c9ccbd9bcb",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/cb48105b9b5f19c79e3321381a4498a67b37dbe0.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (921).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cb48105b9b5f19c79e3321381a4498a67b37dbe0",
+    "pixel_sha": "2b46014882a52fa1302b0ae86ff347a4e8948a830a6cb26ba076cb707a95a62f",
+    "dhash": "e0cc93ce8cac9812",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (793).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a77c9f5d6399419dcc82148f6647faf6dbcb953e",
+    "pixel_sha": "ad0c72bcb9a0012411337187abeb07329c6475363f28db731859c0141900e08c",
+    "dhash": "103468706d6b7264",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/591c127f24deea90bd788d738524f7075fb2aea9.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2839).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "591c127f24deea90bd788d738524f7075fb2aea9",
+    "pixel_sha": "b2cf79ae9a61adb470f7cacdaa12ef4c8efb4787f228162e2f661e0dc653ab5b",
+    "dhash": "79f9d9ccec5e7d7b",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/cf072edf3c4fc373587269123a78e827ab76c68a.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1777).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cf072edf3c4fc373587269123a78e827ab76c68a",
+    "pixel_sha": "6d555abee2f774e0f67e0e6b890447c959fb7e4175e5c78680328bf810e7bef8",
+    "dhash": "19346e4e1cb6b698",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/040605ea5776befc5ef59c5e2ec678c4fb42f820.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2332).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "040605ea5776befc5ef59c5e2ec678c4fb42f820",
+    "pixel_sha": "be326bdac388cbf84e43b3b8e512862891d7ecbfaf72aeed79865a1a3e7723e9",
+    "dhash": "4c623234367f5564",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/c55d404e11241ec26c3b983edf16c53d3a4c94a7.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (3068).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c55d404e11241ec26c3b983edf16c53d3a4c94a7",
+    "pixel_sha": "141515d3b46fca4d460d672077d91977b77aff5b643914987030982082b91e19",
+    "dhash": "2e3b8ecf7ff4d9df",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/44a9b3e96cdc1283b34763079b1d5ba5eb9f7896.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (476).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "44a9b3e96cdc1283b34763079b1d5ba5eb9f7896",
+    "pixel_sha": "cd3406930c4acefe846789782b1744990608b56c9f6461eccb8310dd525500d0",
+    "dhash": "32212d2423939353",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/e1be832bb3de17646868a1964480606e08c8765b.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (449).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e1be832bb3de17646868a1964480606e08c8765b",
+    "pixel_sha": "1531a8d326ee4f650adb40c3b6143dfb0cc980849d45572b2c8e88417c237479",
+    "dhash": "9b212529024a69b7",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/11c8ad587e577710b899a023497bae1ddba743f8.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1994).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "11c8ad587e577710b899a023497bae1ddba743f8",
+    "pixel_sha": "929fd006e3200103627f9ffc06242a7b532f2af7dbf2e6ac6fd8042f69d7bb00",
+    "dhash": "c1b3b6b23ba9cd9b",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/2c47e640e486a3a555f1a98e7221f31ecf261583.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (798).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2c47e640e486a3a555f1a98e7221f31ecf261583",
+    "pixel_sha": "a56b1f6dd9f129633a71091f27e6a63417ee053e036be2a6b4d7f309e2ea3ed1",
+    "dhash": "306064644960202e",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/ee93652bd8343bf091d75b655510818949378482.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1333).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ee93652bd8343bf091d75b655510818949378482",
+    "pixel_sha": "1ab848eaa834bc6b22ffa59a7230ee2288f7e904fb09bdcc43b0b55d765979d7",
+    "dhash": "446c6061c4cccaaa",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/6aae1a3312274295f5e873b8cbeef076fe970aaa.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (495).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6aae1a3312274295f5e873b8cbeef076fe970aaa",
+    "pixel_sha": "5661fc9d0e147bc6d932ec16efc4119f70e532978ffd1e9878af25f62de5c055",
+    "dhash": "2c293f7d7d394c50",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/f672f733d08498097875d54e2941b14dd20bd5ec.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2405).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f672f733d08498097875d54e2941b14dd20bd5ec",
+    "pixel_sha": "1368bed62a97965dbaeb13767c146a50a199a2cf2be87db25fac7cff1a9fb08c",
+    "dhash": "3c1930a9ebe9e461",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/9a56b1bf0e3e4ee323355e087237446365222608.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (101).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9a56b1bf0e3e4ee323355e087237446365222608",
+    "pixel_sha": "a68f00deb67340ba8424a65abc555611e7e9138da3dec6d4b886f44df51c3ea2",
+    "dhash": "e6b6a4644346c6cf",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/1ce60dfc32201b0aa08ad4b5cb20868c94d92d26.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2818).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1ce60dfc32201b0aa08ad4b5cb20868c94d92d26",
+    "pixel_sha": "b614cb3763683a0661c8dfc6a21d2ac434978331dbb68dad2c1d8a2659ad67ab",
+    "dhash": "b24bb1e3d385ddbb",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/60be268862650ee086c8a74eab630af0c6952e34.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2080).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "60be268862650ee086c8a74eab630af0c6952e34",
+    "pixel_sha": "940020e27112987aed325d5e8535f1d3a747613e77f8d68ac73bd14c6dc5623b",
+    "dhash": "7b756acbfb32b296",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/31032dd78b304212c0dd6fb43c9e78f5a32360ef.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2979).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "31032dd78b304212c0dd6fb43c9e78f5a32360ef",
+    "pixel_sha": "1f11280a80e7e03fb0c17ce9c64ca3532f6627bc6acdf751f1ae3dd4e80c7031",
+    "dhash": "63e4e4c183e27e9c",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/902b7d434b834a2836ce8c53a75319fad9dfd074.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1982).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "902b7d434b834a2836ce8c53a75319fad9dfd074",
+    "pixel_sha": "c527ead2838315930787ea9fa195b06fd6fb7a06b86393c18ba973699452b37b",
+    "dhash": "c94bfb9d5c5c0d15",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/9a9d6650b248440c207a03dd6fe3c5dd7dd88b01.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2878).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9a9d6650b248440c207a03dd6fe3c5dd7dd88b01",
+    "pixel_sha": "c67a427a5ecc6938665003845113dbdacf2d8ea0a85259854d02be690dc2dad0",
+    "dhash": "de57c3ece4f7373f",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/459014a8cb5ec29e29485754628786e7ac4fe4df.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2555).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "459014a8cb5ec29e29485754628786e7ac4fe4df",
+    "pixel_sha": "73d0c326fce97fe247ebf140e8fd84c56819e7d0121e80fc237029a92aa69082",
+    "dhash": "4971f97c7cb497cf",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/6482a3f89b56ce2655b46408cbd03251f606dc54.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2578).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6482a3f89b56ce2655b46408cbd03251f606dc54",
+    "pixel_sha": "198a23e07370139193f3d3895d24969f9021cfbef94a580ea42d80619ae61235",
+    "dhash": "3d3d4e426bbef8b0",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/f33c313403eb0fe6feedb78b8720fe6125259794.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1390).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f33c313403eb0fe6feedb78b8720fe6125259794",
+    "pixel_sha": "245b64e191fdb3bfdd9f921a8cb2acb7d2310b00a5f9b8ca1ef4cba72f9993a4",
+    "dhash": "b02a73cbc9c8e365",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/3c4604c75ee36ec1fe98ce969af08296a0a7ed09.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (551).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3c4604c75ee36ec1fe98ce969af08296a0a7ed09",
+    "pixel_sha": "1fa787b9642e14f14ef9de6625cc56e545b80f94f427f01b991a24d5d8fc7948",
+    "dhash": "7208084c8c89999b",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/9dda1378519d437079c0f9dee5a04d90ce4baa71.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1657).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9dda1378519d437079c0f9dee5a04d90ce4baa71",
+    "pixel_sha": "6bb7ce60c5591a794d5553a03f895d14e2fc3c9931de0a87ef66af5002b4b34a",
+    "dhash": "c25d2e8f63517b2b",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/84610b91c8594c27fbf8cbb3ec0516d1fc909f13.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1629).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "84610b91c8594c27fbf8cbb3ec0516d1fc909f13",
+    "pixel_sha": "627072ee462f33a7c34f9dd9a43c09211643d97e4a790bc2df57fabdca9be83a",
+    "dhash": "575fbcb437360fcf",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/135e88e984f4071783ebde0f95475ca2e95d7766.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1525).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "135e88e984f4071783ebde0f95475ca2e95d7766",
+    "pixel_sha": "4d4eedcda4f63faa14694dfb6ec649daee1bae6347521b48420ccb0795ab2ee8",
+    "dhash": "ba3177793c24c585",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/6de610dc6282981776b818e27ffe16c5503082bf.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1242).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6de610dc6282981776b818e27ffe16c5503082bf",
+    "pixel_sha": "54460aa8d85c6d31e1fdc1acf9e07265b51f5a72b57a1ba2a8faf0ba6efc689a",
+    "dhash": "1b72e7cdb2b0d465",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/6b92c784bd0b5a84646f52580942279993f83634.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1420).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6b92c784bd0b5a84646f52580942279993f83634",
+    "pixel_sha": "b7ba91cd759722e6cce3658dd09bea8bd0c825239819e2ef655708ef3514b05a",
+    "dhash": "a4a424c7c4a9d99a",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/7b4435f785b87c9cc9385ee63df4ce1efc081b7d.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (89).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "7b4435f785b87c9cc9385ee63df4ce1efc081b7d",
+    "pixel_sha": "446e5a585a7bf70675f2f1d9ce30211513b2a55374041882a6516e8d088f2c81",
+    "dhash": "e4aacac254548486",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/60c9597a886c08bd96c1ed22bd9134f2d50003a5.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (3051).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "60c9597a886c08bd96c1ed22bd9134f2d50003a5",
+    "pixel_sha": "bc06df550f6836eb1cb26e747447caa398e73819ebf46de8a197f1f4c6f4b7d6",
+    "dhash": "b6fadb8edebce4ec",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/72f2fb7e179ae82f9f48979eb8d81f0e77a1e044.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (782).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "72f2fb7e179ae82f9f48979eb8d81f0e77a1e044",
+    "pixel_sha": "c75643eab1bf65022391b4ddce217e3805891324f3c1e07b5100e8c211ea6a98",
+    "dhash": "60c048446429b1c9",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/198db10a0df9529f127d4f57d3a39bb61f770d0b.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1925).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "198db10a0df9529f127d4f57d3a39bb61f770d0b",
+    "pixel_sha": "94c2537dbff8b455a866e282087a55a5d8b7d94a81c3b380802120d1cc994e79",
+    "dhash": "a73747e66ce6e6eb",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/1071dbbc96869f9e0332d1aa9caedaba6e7ecef7.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2470).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1071dbbc96869f9e0332d1aa9caedaba6e7ecef7",
+    "pixel_sha": "0140be9673fde82564165d0b14f1530931ca0b0c1231c6835852ff873815df5f",
+    "dhash": "f2796d7cdc39395f",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/a57fb0eaeb2b8ccbe8d97169157169d6f64154bd.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2671).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a57fb0eaeb2b8ccbe8d97169157169d6f64154bd",
+    "pixel_sha": "531dfa36feb15c338d51f5e72bd6c08f5c431fa3fba8da60ed9229aabf81cc9f",
+    "dhash": "38e4e08e8e69319c",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (969).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "24a6035e0df4f974a5f035b0052b2b47a2fb3749",
+    "pixel_sha": "672c072f6aa76809af6f324d864db0b0a69f12a56ad9a02398302f982eae338a",
+    "dhash": "484c3c3420248c91",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/799b156e0b766a598cd79cdec37b4c445d6e2d02.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2724).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "799b156e0b766a598cd79cdec37b4c445d6e2d02",
+    "pixel_sha": "f3bbb5d551356d924c9badb3b06460039db6c227e8be539e091c3b2573b62730",
+    "dhash": "69abb63e7e6c74d5",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/1736412be48be1d7e6c273969802761872ee1d32.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (440).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1736412be48be1d7e6c273969802761872ee1d32",
+    "pixel_sha": "3894c724bac88303c16582f2b67f56fd9ab00a4ca7812b9c97bfb3f317336415",
+    "dhash": "d6168d8dc9793317",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/c5c36aa15b9e828553a86dae077c4379f6bef3bd.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (789).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c5c36aa15b9e828553a86dae077c4379f6bef3bd",
+    "pixel_sha": "54bc34686f40b4966afd5f6a52e7ece1f226330cb776d31f0579e26f206dc16c",
+    "dhash": "e2f1f93818895961",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/9697da37bf63a1112ad56d04c770f8d6cf9105ee.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (315).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9697da37bf63a1112ad56d04c770f8d6cf9105ee",
+    "pixel_sha": "8ed47aaba0ec5976e5b11dfabe6f4ecdc52e56a920df0809df76b7a5845f6f68",
+    "dhash": "11c1c599e9353391",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/af9d8b6d403903dd128345c530fac82be8ba72d6.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (333).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "af9d8b6d403903dd128345c530fac82be8ba72d6",
+    "pixel_sha": "ab8aa305bc3de6f4f80854b6ac044bbd1e9e0b1f8607ddee31c917b2c7085e67",
+    "dhash": "9d1a13c3c2733330",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/1064a68b7c71cf9fd4aff2f3f5363cf8e6c7ef09.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1975).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1064a68b7c71cf9fd4aff2f3f5363cf8e6c7ef09",
+    "pixel_sha": "3cac544f24225dec5b9ca6a0a6f609f3dcf7fd591099b293a532558de7348194",
+    "dhash": "7d72f75f5bdd5c1d",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/128d7b1546b786077abc87ef8613454199a0da51.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1589).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "128d7b1546b786077abc87ef8613454199a0da51",
+    "pixel_sha": "44034755cdb94dfbb8844c731bb1979082fe8218497aee25794375f5e6a18107",
+    "dhash": "8e1e3e1f3f3f0d8d",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/09f6930fd2304d36213ee5d8d31e543ce87463d4.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1986).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "09f6930fd2304d36213ee5d8d31e543ce87463d4",
+    "pixel_sha": "3a7dc129f474b87290b6ea7aa49ccaab376249578bab50bc7f5238979ea1cb8c",
+    "dhash": "69db536169ab3333",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/25bff9e163d2d418101c6a2688ebe542b4765b23.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1600).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "25bff9e163d2d418101c6a2688ebe542b4765b23",
+    "pixel_sha": "54842243296859697c77113deca4f8891ce8bda83dd9f2f8eb2fcf28425c360b",
+    "dhash": "8c9e124f0d352b23",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/14fe0f812c5bc581f1126a056905dcbf26091699.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2870).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "14fe0f812c5bc581f1126a056905dcbf26091699",
+    "pixel_sha": "d6f72477e808a506158f9356d867aea2bfcb743b7cb185d45ba8ba3131733cd6",
+    "dhash": "5d6cec61e3e36767",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/4d04594c572e863a254f77acb1b6cf6901d73e7e.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (643).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4d04594c572e863a254f77acb1b6cf6901d73e7e",
+    "pixel_sha": "4cafdcd09ebd5b8540aa8b58f740faae668e1caec5faa6954e1df10375590d1e",
+    "dhash": "d833705cc9d1739a",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/b3faa1a38a808c765461e723cc32e57f4e76c5dd.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2600).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b3faa1a38a808c765461e723cc32e57f4e76c5dd",
+    "pixel_sha": "86d49d4d9cc084ccaf34f393c2f3a57e8ec39b7f3f686e920319aebba673ebb5",
+    "dhash": "9490bc6c7c78fcf4",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/2ac808d41edc8db50d58bd07bea65904e35e1182.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2986).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2ac808d41edc8db50d58bd07bea65904e35e1182",
+    "pixel_sha": "9fa8ecd94b2cf4b13f71cacfbd622d694dc7763b877c70659add287c5ae17e64",
+    "dhash": "7b675bdbcbb9dc7a",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/cab4c93d3793a0564c1de618d6db848f2fde47fb.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (644).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cab4c93d3793a0564c1de618d6db848f2fde47fb",
+    "pixel_sha": "7fea5794e29c9637f8602036acd803d4685b4e4679e68c70cf5f0e6cb248bceb",
+    "dhash": "1b198949592b6565",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/d7386001b7dd8eb6cbe11f911391b7a297e019a0.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (997).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d7386001b7dd8eb6cbe11f911391b7a297e019a0",
+    "pixel_sha": "4b7015904b656e37c7641351514962e5246a11eaf14f2664fb5af2e4e8d7edf4",
+    "dhash": "3029edc4c8c93212",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/8b66adab9bfc23727af89479dc3b9bb11c6d3c9f.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (2252).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8b66adab9bfc23727af89479dc3b9bb11c6d3c9f",
+    "pixel_sha": "c79921c5a502a83d02317e2cdcbc9178908505dbc50300617e2fb938a8806fdd",
+    "dhash": "990e070b0b968cbc",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/0574eb049ebbfb8260892f64c03cbc45884b5bb6.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (823).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0574eb049ebbfb8260892f64c03cbc45884b5bb6",
+    "pixel_sha": "528451bf7464e9ca8371b6b6e3a9eb653a237043ceb68c521dfe58b603999785",
+    "dhash": "3f3d6c8c883c3a58",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/76ea4954ea3181da360ac055150424b4ae4d2b13.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (380).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "76ea4954ea3181da360ac055150424b4ae4d2b13",
+    "pixel_sha": "a9e6cff26c9804c7b03e8c14f25179e31e6373c4b8a8c84a9e9e2a8d153a8bc4",
+    "dhash": "971326060f0b6113",
+    "split": "train"
+  },
+  {
+    "path": "black_rot/6d365dc5b3803a84277cd54b19367bb6ab47e4e0.jpg",
+    "label": "black_rot",
+    "source_path": "Frogeye leaf spot/Frogeye leaf spot (1908).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6d365dc5b3803a84277cd54b19367bb6ab47e4e0",
+    "pixel_sha": "7e9ec1e769bca4cd13cd27bac0d00d562e84ed55465ec27c0a880f0fafbf7a23",
+    "dhash": "7373376ec9d9b7cc",
+    "split": "train"
+  },
+  {
+    "path": "rust/2f98cf09734b27edaa9987711b241a3c73e08650.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2131).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2f98cf09734b27edaa9987711b241a3c73e08650",
+    "pixel_sha": "6cc1ed4a97f94a332a668fa08d3b8ae4e41954496cb6cb01b498fef468b22895",
+    "dhash": "ccd2dc703a8ccb32",
+    "split": "train"
+  },
+  {
+    "path": "rust/09be0a1e06da863946d5a78b66a651a5bfb57991.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1876).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "09be0a1e06da863946d5a78b66a651a5bfb57991",
+    "pixel_sha": "12c4d54c7ab41d98e2ad428bf78cddd46694c7a24edd501731cc0cc2df127ea9",
+    "dhash": "b68f432b2d6f2c2e",
+    "split": "train"
+  },
+  {
+    "path": "rust/029744b98d6ac24560defec7da603b1e63651a3c.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (484).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "029744b98d6ac24560defec7da603b1e63651a3c",
+    "pixel_sha": "257d31a5e1e9adbcc49ee21271abe2df7e6900130838cfe3440dfea476f724e7",
+    "dhash": "79292101c49236d6",
+    "split": "train"
+  },
+  {
+    "path": "rust/f7be2edb0f4767ab51eea4125efc33fd4a466070.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2588).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f7be2edb0f4767ab51eea4125efc33fd4a466070",
+    "pixel_sha": "8284cc3cb9207d88b8d61871761d2ab9dce7688ff85e74c97cd03bdf5767eefe",
+    "dhash": "fedeff3ebff7f7fb",
+    "split": "train"
+  },
+  {
+    "path": "rust/541ec56e2d9b3632073d87c21685b55ee5a3273e.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2375).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "541ec56e2d9b3632073d87c21685b55ee5a3273e",
+    "pixel_sha": "03652425c02d14495e49c359ada2b670d63da1912aca6a61f118bf689e432872",
+    "dhash": "cbc5a6360e86e561",
+    "split": "train"
+  },
+  {
+    "path": "rust/c4bff79e03463b9e381a4b48572ab6afcb49375e.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1361).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c4bff79e03463b9e381a4b48572ab6afcb49375e",
+    "pixel_sha": "924c8701907aaafa93b927734d39f77aff847c12ec9781a214e622062d188173",
+    "dhash": "f3e1814926361c12",
+    "split": "train"
+  },
+  {
+    "path": "rust/5bed5acb73a1e08f57fdca961ac72fd834179d4d.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1253).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5bed5acb73a1e08f57fdca961ac72fd834179d4d",
+    "pixel_sha": "80259f228670ac27f39d133b8875d4025a0825117a9edea8409cc827dc519763",
+    "dhash": "794ccc63f1dc4c91",
+    "split": "train"
+  },
+  {
+    "path": "rust/f3ed11bb8fe46b7e0beb119c0b84bc3e81ea74c1.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (953).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f3ed11bb8fe46b7e0beb119c0b84bc3e81ea74c1",
+    "pixel_sha": "e64d2d067efcd18087a2fe7c85dd0a8ebaffdf18c2bc039b6ed25685a24dd611",
+    "dhash": "582d95c93324098a",
+    "split": "train"
+  },
+  {
+    "path": "rust/f4a741dfe04a7fac9831ddfd2407a35ea9478f95.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (498).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f4a741dfe04a7fac9831ddfd2407a35ea9478f95",
+    "pixel_sha": "85a87000cefa623ece94e886e5c81bd281613860f159d91e7d75f9299f99e1fa",
+    "dhash": "4b393c6c1c18201c",
+    "split": "train"
+  },
+  {
+    "path": "rust/9a13e7b2de4388a51e843a83e0c2cf9ed37c89f6.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (625).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9a13e7b2de4388a51e843a83e0c2cf9ed37c89f6",
+    "pixel_sha": "ec0101e0d400a5bf53b15b0a0c8520f2bbbd648fab33aa6c68dc78ae91a5593f",
+    "dhash": "568600386c584656",
+    "split": "train"
+  },
+  {
+    "path": "rust/8b6a9b5ff90d61932e3adde0875fb992af2be137.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1789).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8b6a9b5ff90d61932e3adde0875fb992af2be137",
+    "pixel_sha": "1e3c38a447eeaf6f520d8a15a28867fe857b9a827848017a1c36b07d995c4106",
+    "dhash": "2d0f3972c6666653",
+    "split": "train"
+  },
+  {
+    "path": "rust/569fc9c48058b01cbae3fd18d764963ded5a540d.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (321).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "569fc9c48058b01cbae3fd18d764963ded5a540d",
+    "pixel_sha": "bf68dd09acbe6846daab77299abffb99c1b977eee62c1cbaf613b10ae587e09b",
+    "dhash": "4848038323268acb",
+    "split": "train"
+  },
+  {
+    "path": "rust/d35a88141cc53d1bb3229f91a1ece6316a0a2c44.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (126).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d35a88141cc53d1bb3229f91a1ece6316a0a2c44",
+    "pixel_sha": "443b10587f62c2d04b1cb2564f998452f1b2675ebf10b082f6ddf2e5a787cfb3",
+    "dhash": "c243c38ed2d2c08c",
+    "split": "train"
+  },
+  {
+    "path": "rust/7b37c06212dcc8deb860ebad437299c0638c3e34.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (950).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "7b37c06212dcc8deb860ebad437299c0638c3e34",
+    "pixel_sha": "8a335be8e9f63d2cb489a987ce4b10fdb1d94f7cfa0083866e8c22e53d1b6288",
+    "dhash": "3515048000871631",
+    "split": "train"
+  },
+  {
+    "path": "rust/632f1f3ff4e3861f686603658ca4160d929e1950.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2193).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "632f1f3ff4e3861f686603658ca4160d929e1950",
+    "pixel_sha": "c0566ae01d2961e0a5aa0ad0a148ee586334973a9693842682dcb29717a592d2",
+    "dhash": "e2bf98bd3324d4d8",
+    "split": "train"
+  },
+  {
+    "path": "rust/ed6a5686d7c69de96f26bc949930adefc705132f.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1462).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ed6a5686d7c69de96f26bc949930adefc705132f",
+    "pixel_sha": "76a360df8c508f4801425a7532c2009792b0784bbcdd198800f5926ebb7baa97",
+    "dhash": "666769a4c6962c60",
+    "split": "train"
+  },
+  {
+    "path": "rust/92a8dde951ce075aa18d942eb675eb6e8fd0f2e8.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2336).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "92a8dde951ce075aa18d942eb675eb6e8fd0f2e8",
+    "pixel_sha": "13e2dba79133a57dc7ed113426081c82dbd625960df4ada195ffa26cf2b26ef5",
+    "dhash": "e1f764a6a3d384b7",
+    "split": "train"
+  },
+  {
+    "path": "rust/7e33158be53d5571268e2271df9ff805ed99eb8a.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1562).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "7e33158be53d5571268e2271df9ff805ed99eb8a",
+    "pixel_sha": "0d88a26f256c7c437444d7144f2f239e05c231dde7d752e14539ace6861caa1f",
+    "dhash": "d3d28682c025250a",
+    "split": "train"
+  },
+  {
+    "path": "rust/f836b688efcd22d04e35746b6f5cd84e41157751.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2304).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f836b688efcd22d04e35746b6f5cd84e41157751",
+    "pixel_sha": "6b29cf2d0f8b66257707a1fb1a3db6a9a731bd72d49146329e20a437c8f1eaf1",
+    "dhash": "65cbdbf3fade72bb",
+    "split": "train"
+  },
+  {
+    "path": "rust/fd1a1bcf8a0ea8bd12b2193f3ef86a8e8145fed7.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2554).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "fd1a1bcf8a0ea8bd12b2193f3ef86a8e8145fed7",
+    "pixel_sha": "5943c1bf6fa07613869293e225e8150377b46ddf1e3014b79a668dd896db9d4e",
+    "dhash": "12c0c08090c02800",
+    "split": "train"
+  },
+  {
+    "path": "rust/1a10c1e15bef959689cc08cf6474be0c6ef2ae08.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2244).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1a10c1e15bef959689cc08cf6474be0c6ef2ae08",
+    "pixel_sha": "c3eb5cfa373292325e36f9c4e70b9e586806ef5da507f23640b53ae74039661a",
+    "dhash": "ac3db9f6f2f0eb69",
+    "split": "train"
+  },
+  {
+    "path": "rust/4175c2555be75bafc3a10cc3998869f5a03ec5a5.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1887).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4175c2555be75bafc3a10cc3998869f5a03ec5a5",
+    "pixel_sha": "40a3bade85d871c0a2d7a85f0680ed6f9b26d532cf67b705ab13fa95036fa67f",
+    "dhash": "2349992b3b6fcc85",
+    "split": "train"
+  },
+  {
+    "path": "rust/186f39c5cc42c7d1fb3db3ed5b62cb3da7f956ef.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (847).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "186f39c5cc42c7d1fb3db3ed5b62cb3da7f956ef",
+    "pixel_sha": "df3433c1b2baf63bf298d86de65a27767317cad88db6b018982d8d12f77de3e8",
+    "dhash": "9b4b4f1ba1c1c131",
+    "split": "train"
+  },
+  {
+    "path": "rust/29e748bded6a5d4ae7e16f9bd5bebcf4c8a75e44.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1076).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "29e748bded6a5d4ae7e16f9bd5bebcf4c8a75e44",
+    "pixel_sha": "d77fdde09f17ae554ed65b589817d854db4448792e125b8e5065ed3a9ec9169f",
+    "dhash": "71c9231099b1a888",
+    "split": "train"
+  },
+  {
+    "path": "rust/09303d558252fee5b2416b004511ef48d164a09e.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2024).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "09303d558252fee5b2416b004511ef48d164a09e",
+    "pixel_sha": "c512ac6a2b8eb9fcbb6772ff4b33dddfa26fc9fb47222a37b184d7ad1742d01a",
+    "dhash": "f69e3d3ccce951dd",
+    "split": "train"
+  },
+  {
+    "path": "rust/b6ef42e3cc7a88faae2ee7cd95e4e69ee0455173.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (508).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b6ef42e3cc7a88faae2ee7cd95e4e69ee0455173",
+    "pixel_sha": "9a81bdbcd6831cf4bd098d314e316a608227596392a95c44dc05f58fd497f763",
+    "dhash": "e1c58f393f3f0706",
+    "split": "train"
+  },
+  {
+    "path": "rust/300ae06066870a9f4ce085c5daa3d18bbcfa5264.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1594).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "300ae06066870a9f4ce085c5daa3d18bbcfa5264",
+    "pixel_sha": "ee59f72807a948c77d4ffed77d20715313b69a2b4e5df07a48a6bc85aae34dee",
+    "dhash": "4d13ab4b4e1c4cce",
+    "split": "train"
+  },
+  {
+    "path": "rust/9f8c9cab34138e1ddbca93c0f16ce8fc9b0a0c6e.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (25).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9f8c9cab34138e1ddbca93c0f16ce8fc9b0a0c6e",
+    "pixel_sha": "02c15faf277cc50e569ccbbdc0ba831db782f27f1e9719bfeca1471c406b475f",
+    "dhash": "dcdcc29e74e6caeb",
+    "split": "train"
+  },
+  {
+    "path": "rust/124fa5bd51007ac2fcdb5aa4b7eac1a8ea497f2b.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1471).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "124fa5bd51007ac2fcdb5aa4b7eac1a8ea497f2b",
+    "pixel_sha": "beeb7dd9df5a2a891078db57ccee72147c9484034ca10eb50ba26e0f8a3dcfd9",
+    "dhash": "2640108484c6c6e4",
+    "split": "train"
+  },
+  {
+    "path": "rust/52814e4fae1e38c4107115fa8247bbd9af5cc70b.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (690).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "52814e4fae1e38c4107115fa8247bbd9af5cc70b",
+    "pixel_sha": "dedb122413fbeca05890a0c985ec440f8496cd1c0b6b9d16b47ed0bf4f9b1bfe",
+    "dhash": "6652c3c7218dc626",
+    "split": "train"
+  },
+  {
+    "path": "rust/a433e003186cf2c237a20fedd7271f68bb052074.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (428).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a433e003186cf2c237a20fedd7271f68bb052074",
+    "pixel_sha": "7e38833fd55601f61b7ac1580976f24259887d88bbd15be1f7f18b2628faf175",
+    "dhash": "4e4a39bd19534387",
+    "split": "train"
+  },
+  {
+    "path": "rust/b38cff036be9ed37352b47abd7bc90e852cec5a2.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2750).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b38cff036be9ed37352b47abd7bc90e852cec5a2",
+    "pixel_sha": "bde424737a5f75866fcc3d04202ae454fce2030904d9afcd3cbb93bb99857cc5",
+    "dhash": "c8848880068c4000",
+    "split": "train"
+  },
+  {
+    "path": "rust/d8d8dce5f8828a70aa004f54374741ec21223f8c.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1211).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d8d8dce5f8828a70aa004f54374741ec21223f8c",
+    "pixel_sha": "5a9ec7cbdfb408e18ab435a43494d0f81b8942bd80691b75c98b54f839707046",
+    "dhash": "626c393c70d3c4d2",
+    "split": "train"
+  },
+  {
+    "path": "rust/6abb39102f02c05f1e1b9a10571a6143edfd77ba.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1515).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6abb39102f02c05f1e1b9a10571a6143edfd77ba",
+    "pixel_sha": "4aebdee9a79dc744a705057e000921da0abe78b5d4c4ebe6d61117e532047aa6",
+    "dhash": "8d6c64c4c5cf8c8a",
+    "split": "train"
+  },
+  {
+    "path": "rust/8dbed9e672772bc926b9da90d1bd5107f4d546f5.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2249).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8dbed9e672772bc926b9da90d1bd5107f4d546f5",
+    "pixel_sha": "8c2346a07f418482f6c18a4bb3af2624c6cd2b9284ccafdb2e3495f507a230c2",
+    "dhash": "bc31b1f960cca1b1",
+    "split": "train"
+  },
+  {
+    "path": "rust/5e9fdb3ee5c58970f25e06a84186224f2549828f.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2663).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5e9fdb3ee5c58970f25e06a84186224f2549828f",
+    "pixel_sha": "060656fcb0823d132290a7e0916be78a66ada7bdc2226ff202bbef92cd2f310d",
+    "dhash": "5e9a39041c9c1910",
+    "split": "train"
+  },
+  {
+    "path": "rust/72bb4bce8bc5f58c52cfbfc8e66db32ac00acad4.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (93).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "72bb4bce8bc5f58c52cfbfc8e66db32ac00acad4",
+    "pixel_sha": "c1f2861e3708a6096c99790e0ccc0dfc1be01d8dcda2f607a7ae848a8b55b2b6",
+    "dhash": "93ba8b82c9d1e58f",
+    "split": "train"
+  },
+  {
+    "path": "rust/f9bf6b5364e4b779012e696882100b5845a0b37c.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2513).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f9bf6b5364e4b779012e696882100b5845a0b37c",
+    "pixel_sha": "4caea54838ea32802ae789151e28d40bd1aee11b7c9f507e514e68aaa53831c7",
+    "dhash": "011381818d4c090d",
+    "split": "train"
+  },
+  {
+    "path": "rust/b05368d85bff479f440cec1cfcb5217a932a84ec.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1356).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b05368d85bff479f440cec1cfcb5217a932a84ec",
+    "pixel_sha": "8368ce1d4f5a0f3c38957b62c4900ceb7fe3257474065aa18c0f6a87c93f391c",
+    "dhash": "6666d3b42e0cb492",
+    "split": "train"
+  },
+  {
+    "path": "rust/52beddd777dc8674550af73dd489e195f942c0b8.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2741).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "52beddd777dc8674550af73dd489e195f942c0b8",
+    "pixel_sha": "d20c9645892fe84daa8b9248562d9f42d3fe1daf8a29c51a87dada5a363927c1",
+    "dhash": "40a0909888803010",
+    "split": "train"
+  },
+  {
+    "path": "rust/edd871de37c305521da0bd0953114542cee6cd7c.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1607).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "edd871de37c305521da0bd0953114542cee6cd7c",
+    "pixel_sha": "31e2708c41633000b38a4fe281a72fd33e857d83a634f27ccf8327a4c6646f71",
+    "dhash": "1719185a1c191e9e",
+    "split": "train"
+  },
+  {
+    "path": "rust/f9c3e2c32acd543c7f9463f260f4a57d2ff33101.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2559).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f9c3e2c32acd543c7f9463f260f4a57d2ff33101",
+    "pixel_sha": "037f86ff736cd0b31b04ab012d5bb5f468480fefbe36c95b58bd9e38486c8030",
+    "dhash": "fefedecedcb9e3e6",
+    "split": "train"
+  },
+  {
+    "path": "rust/99aaadb1df21a165a791fa3159bd361d609a1b19.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1810).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "99aaadb1df21a165a791fa3159bd361d609a1b19",
+    "pixel_sha": "b8b77d0a546d9d984a19f9fd3b6fd818f191164bef0cbfa7b167eeb93b83bad9",
+    "dhash": "73f592f2d6cf8b93",
+    "split": "train"
+  },
+  {
+    "path": "rust/d94c5663f5cf32e873797cd6139adfe48fa32788.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1704).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d94c5663f5cf32e873797cd6139adfe48fa32788",
+    "pixel_sha": "9d425f3215f1e5412dc3d2229eee28357c4e24d0b993a904ed5c50ca5333dec3",
+    "dhash": "6766ce3c3c2e9af2",
+    "split": "train"
+  },
+  {
+    "path": "rust/0162eb0b89212d62727aa2d7f7517a8bd6372909.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2613).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0162eb0b89212d62727aa2d7f7517a8bd6372909",
+    "pixel_sha": "902ad3a259bfd1de7d2fcf73d06e6ddff7205b139a452e8fdbe4aa6dce481b63",
+    "dhash": "0110d89880c44c60",
+    "split": "train"
+  },
+  {
+    "path": "rust/96e815f460849dab5d6d876ad793affd7106eb52.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (562).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "96e815f460849dab5d6d876ad793affd7106eb52",
+    "pixel_sha": "05e29b09df159e4fcf84282c887006187542bf615a36cdc5e3386a9ccfffd003",
+    "dhash": "c46570361c0f4299",
+    "split": "train"
+  },
+  {
+    "path": "rust/2fbe6a2ac8984bac3e6b83d9d020d4048c1b216e.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1895).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2fbe6a2ac8984bac3e6b83d9d020d4048c1b216e",
+    "pixel_sha": "fdddddbb5c0850b4118537380e063f19530bcca334cf2f1f23583e5fadef1e68",
+    "dhash": "d18d8d189acf6967",
+    "split": "train"
+  },
+  {
+    "path": "rust/f0485d449a8857fe3f24b323e9bf4ce6ebcdd576.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1113).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f0485d449a8857fe3f24b323e9bf4ce6ebcdd576",
+    "pixel_sha": "93a1060a8f0686b3521f6cda4f2174e7ffb5ff06d320767c7762fa5afd9e7479",
+    "dhash": "2969c95864643492",
+    "split": "train"
+  },
+  {
+    "path": "rust/e0749315fd070ad6fedc21cfc9a6b55a04b0d666.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (902).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e0749315fd070ad6fedc21cfc9a6b55a04b0d666",
+    "pixel_sha": "389bbb990ff582e8e5e167c7cd6c4c286d850836d882fdc11685f71e4dcc42b7",
+    "dhash": "17078591c169271f",
+    "split": "train"
+  },
+  {
+    "path": "rust/dabf10373e8b41275da0e03913d675c090969a1d.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (69).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "dabf10373e8b41275da0e03913d675c090969a1d",
+    "pixel_sha": "7a251f1ff86c84568e1f463390bd3d1c4a4e8a0b8800bcf46b6c7d16f4efc9a7",
+    "dhash": "e47188cc06160162",
+    "split": "train"
+  },
+  {
+    "path": "rust/442881700e3825bf642358273466fcdc3d43c4fb.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1215).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "442881700e3825bf642358273466fcdc3d43c4fb",
+    "pixel_sha": "fa33b29dc9ee5b55156660ff470aac936fb571400232b55d6362fbfb8259c481",
+    "dhash": "a0a06040c040004c",
+    "split": "train"
+  },
+  {
+    "path": "rust/af675308160c868c156d50d1c78e782ea561b7bf.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (509).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "af675308160c868c156d50d1c78e782ea561b7bf",
+    "pixel_sha": "9511fa4252a94762ac4fdcf99ea04858e5bce95be3602dfb48e26f0b48504473",
+    "dhash": "97972b035fca4334",
+    "split": "train"
+  },
+  {
+    "path": "rust/c2d19eaef5a90d69d158df95ffeddbf7635d248d.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1234).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c2d19eaef5a90d69d158df95ffeddbf7635d248d",
+    "pixel_sha": "2340a0544a485bd3995c6e89fba622fc3e67a2d135ae06693e27174bea1f6208",
+    "dhash": "c85cccd48727e4bc",
+    "split": "train"
+  },
+  {
+    "path": "rust/6df40f7832fcd78399333f9a71db2d1aca5cc555.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (100).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6df40f7832fcd78399333f9a71db2d1aca5cc555",
+    "pixel_sha": "7c9155335ffefcd38bf8c643abe799c6ae7755f0183cacc6ba586c7704a52670",
+    "dhash": "ac3e8fee8ecc6d75",
+    "split": "train"
+  },
+  {
+    "path": "rust/5d1f063a96b2f6f494bade6b787830aaa9c09c69.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (916).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5d1f063a96b2f6f494bade6b787830aaa9c09c69",
+    "pixel_sha": "763c70aa84ededde2fd5a660a69497738505e2541e56f8eb3413a809658d4f7e",
+    "dhash": "42163666292d2d8b",
+    "split": "train"
+  },
+  {
+    "path": "rust/fc6d86ee431b6c45f73252b4652354d7ef564f3a.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (729).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "fc6d86ee431b6c45f73252b4652354d7ef564f3a",
+    "pixel_sha": "85260d8d51068b39d3ee06282942951f8d622cfe5574994a9015521150b83b24",
+    "dhash": "4663858cc69399ad",
+    "split": "train"
+  },
+  {
+    "path": "rust/e071b18abcabe76aafdcc773ce615ca679c41768.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (170).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e071b18abcabe76aafdcc773ce615ca679c41768",
+    "pixel_sha": "61af5bea161d31c1faff7e8b48ab666496b5776ecaff4c2f147009d69855315e",
+    "dhash": "a1e99c1c2539d6d2",
+    "split": "train"
+  },
+  {
+    "path": "rust/ff6818d2c909906eae0fb5dad66fca78e2c76d93.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2742).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ff6818d2c909906eae0fb5dad66fca78e2c76d93",
+    "pixel_sha": "7fea7540c013fd0d5646f3c3036f25a1e785390d564d025bf778ce98ac20bcfd",
+    "dhash": "5691393034313208",
+    "split": "train"
+  },
+  {
+    "path": "rust/15395d4012c6d4f98b125262907868042a7403d1.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (415).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "15395d4012c6d4f98b125262907868042a7403d1",
+    "pixel_sha": "5be09ee35edc444ecf49419f4db2a9eee08ab1719e5568e9975de9aa3a430153",
+    "dhash": "9f0fc6aefdd3c7a6",
+    "split": "train"
+  },
+  {
+    "path": "rust/baab99aa19a7c29f934b0db060f8a970eb7f7a1c.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (107).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "baab99aa19a7c29f934b0db060f8a970eb7f7a1c",
+    "pixel_sha": "c32474d8dab13a111303c2806ef2a52001c79baa2a43e8dcab30f7f36c47e215",
+    "dhash": "498dd1cc87749694",
+    "split": "train"
+  },
+  {
+    "path": "rust/b8975f3e39b5dd28b45f346476e24a98684f9c9c.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1912).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b8975f3e39b5dd28b45f346476e24a98684f9c9c",
+    "pixel_sha": "44eee0573ef14cd3b29bed09faa0bbe58a1f8023789aa5656e1856a37e532ebd",
+    "dhash": "23c6dc070e185063",
+    "split": "train"
+  },
+  {
+    "path": "rust/5cc7fe60b481965ba4df88b4c6bf0b7c7437dd6a.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1221).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5cc7fe60b481965ba4df88b4c6bf0b7c7437dd6a",
+    "pixel_sha": "6e0a12c3473d10f40ee63c43dbfa8e40c1b1b0049472ef9c188f0f1d822fb450",
+    "dhash": "41e1383c5e8e9090",
+    "split": "train"
+  },
+  {
+    "path": "rust/374f21efd54b311862cbd417ce15dd6435b80db1.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1675).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "374f21efd54b311862cbd417ce15dd6435b80db1",
+    "pixel_sha": "d82cc65512723ef3a9b4fe79d9c7ea890946d00cf03dc20ba0f0a77f1f050f43",
+    "dhash": "67b2313b3f0fdcbe",
+    "split": "train"
+  },
+  {
+    "path": "rust/61321798a24b18aa85007a0ae839f00415b924bf.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1731).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "61321798a24b18aa85007a0ae839f00415b924bf",
+    "pixel_sha": "0c708f7106ce7d6cfafd5d24c92a60983f8af229a38147124b986417b60219a5",
+    "dhash": "93c4eb8f1c395974",
+    "split": "train"
+  },
+  {
+    "path": "rust/ed8923d67d9c4dded1a1c330b4c56d6d016ebd77.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (1346).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ed8923d67d9c4dded1a1c330b4c56d6d016ebd77",
+    "pixel_sha": "9b6b1e59e093ffeb75270d9c7816aa693d200775e1065420704f49aeca8f0853",
+    "dhash": "292d7961e7a53030",
+    "split": "train"
+  },
+  {
+    "path": "rust/5881f1e353106f31b3cd2cee1ac605b4a72a80ce.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (247).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5881f1e353106f31b3cd2cee1ac605b4a72a80ce",
+    "pixel_sha": "aad090b01843af4bf82479fa86b1509212fd32ad42a8b2c0c0180f6a4f517b5a",
+    "dhash": "184c4b0bfbcec3a3",
+    "split": "train"
+  },
+  {
+    "path": "rust/ab367fd0b612e8828524c4d422e53982b8a54b5f.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2652).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ab367fd0b612e8828524c4d422e53982b8a54b5f",
+    "pixel_sha": "eeb6c19c82bdcf807d738f8856625065dfb63159c50bf19e1591c40004637150",
+    "dhash": "20488c8ce8200808",
+    "split": "train"
+  },
+  {
+    "path": "rust/81a9e7068abfa9aa8ffb9b0e0530759e88fcc214.jpg",
+    "label": "rust",
+    "source_path": "Rust/Rust (2377).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "81a9e7068abfa9aa8ffb9b0e0530759e88fcc214",
+    "pixel_sha": "ea6decc2fe9d4ed4737c154e018b93a7ca14ade8ebd48237962547a5d1912c96",
+    "dhash": "9fdbfffefd7777e6",
+    "split": "train"
+  },
+  {
+    "path": "scab/1eff28cb8ad6bdf88806a6e4d96022a8c046b619.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4706).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1eff28cb8ad6bdf88806a6e4d96022a8c046b619",
+    "pixel_sha": "420c2a2c3e24616bb79a554af488492592a3b3ba70580abc139eedbb12460a2a",
+    "dhash": "3ddc552f8e4c7834",
+    "split": "train"
+  },
+  {
+    "path": "scab/b7caf5be0be0b8f967d3f39575073ec7fae2b4fb.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (437).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b7caf5be0be0b8f967d3f39575073ec7fae2b4fb",
+    "pixel_sha": "d5919568a9ce805e8b163a25eee74d0467a8a0dfc1efc76540c463fe4200a2e5",
+    "dhash": "e148d4c0c4416f2d",
+    "split": "train"
+  },
+  {
+    "path": "scab/490a4fe7c5164c795dd643f253f35fb0d3eb1517.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3314).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "490a4fe7c5164c795dd643f253f35fb0d3eb1517",
+    "pixel_sha": "ea461fdf43d413b49fe150156daf4ed939e9e2789026abf3ba4a60819663c733",
+    "dhash": "e753393d9cdc697b",
+    "split": "train"
+  },
+  {
+    "path": "scab/b5392ae049e8a334089bd3b34602700f18cba2ed.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3793).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b5392ae049e8a334089bd3b34602700f18cba2ed",
+    "pixel_sha": "0071c03b9cfbcc6e7d5bfd914e6de9a3ee93d71b0c68c2360d65f6685b821f41",
+    "dhash": "77777b29e1d99b33",
+    "split": "train"
+  },
+  {
+    "path": "scab/22bf6c45f4e00a42395d9f4e968706d2ade14536.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (31).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "22bf6c45f4e00a42395d9f4e968706d2ade14536",
+    "pixel_sha": "6a313fb5e5d70428397721573fd383483ef20ad2c2099535c5d6f6e13ba71b07",
+    "dhash": "35309bd783632e0a",
+    "split": "train"
+  },
+  {
+    "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2211).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2",
+    "pixel_sha": "eb65996e154abc1a3101074eca12bad7535d6a9ab390df6c44979f8c795632bc",
+    "dhash": "40d0480d09030306",
+    "split": "train"
+  },
+  {
+    "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4409).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "649d2dc1fade4675848a377c7c00839b03acd8df",
+    "pixel_sha": "b3b1e90714c099de84528005b7398628f301fe84be5e73c9ba950f620512d700",
+    "dhash": "da6b66343575657f",
+    "split": "train"
+  },
+  {
+    "path": "scab/da00513409640bcc8211a66345e02595eb68b1f8.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1602).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "da00513409640bcc8211a66345e02595eb68b1f8",
+    "pixel_sha": "20812bb405c1ab68c04b1dc90087db96e02760ede387b96cdc071d5ed89fd1e8",
+    "dhash": "0617a6c6c74b86a4",
+    "split": "train"
+  },
+  {
+    "path": "scab/cff1004f1bfaf1dba85f983471f37798a8b32fce.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4963).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cff1004f1bfaf1dba85f983471f37798a8b32fce",
+    "pixel_sha": "45762e4c276789d327f52a9f2e634495af9dc6d0861b5795373e9c0a42a34599",
+    "dhash": "bcc5c6cef7361b1b",
+    "split": "train"
+  },
+  {
+    "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5199).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "53aac6c209c6338658071da01b6bfdd502c66778",
+    "pixel_sha": "d718047325d8f7f4f54091e726494b36e8dd98554b81e225c8992673cb4f3133",
+    "dhash": "696dcdee8f4b676c",
+    "split": "train"
+  },
+  {
+    "path": "scab/06d35dd363f92c3e46bfa35c63eaa8b91e08a489.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3100).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "06d35dd363f92c3e46bfa35c63eaa8b91e08a489",
+    "pixel_sha": "f68bca0bfa6356b861383613a8b3049e5af0c3fe2058bc75e0fba5ff87b6630e",
+    "dhash": "971b6f2d3d74f1c3",
+    "split": "train"
+  },
+  {
+    "path": "scab/0ae1f9fedd011e3957b206cce9e87c8af20591b3.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1883).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0ae1f9fedd011e3957b206cce9e87c8af20591b3",
+    "pixel_sha": "30c8fd677eb142e37716580c6c7a319dafb5cff944805c8da3864e32ea2f8c15",
+    "dhash": "d9f9b2e2404c6c74",
+    "split": "train"
+  },
+  {
+    "path": "scab/c0f0d471f501902c2f9e0ee0fad6a40e0d860e4e.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3956).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c0f0d471f501902c2f9e0ee0fad6a40e0d860e4e",
+    "pixel_sha": "a5c8eeb0ad3d8090697c7899ef64e7d324f65806bad2478b173402c0039f761f",
+    "dhash": "e90d05070ec6e69e",
+    "split": "train"
+  },
+  {
+    "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3996).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "de6395a96580261b21e70e865f476542123ff1a6",
+    "pixel_sha": "183fe22b5ab7ca5f532e72207966e9832781c03a88ad7db1ef447ece691563ba",
+    "dhash": "295bb3bf0f95898f",
+    "split": "train"
+  },
+  {
+    "path": "scab/826b02fdc6c6eab2b8b55253fcd4b3080abc1e53.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2504).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "826b02fdc6c6eab2b8b55253fcd4b3080abc1e53",
+    "pixel_sha": "46d5239ff6e0e13ea5c826835e4c1f3d69ccccce227eca8df14dc27870eb505e",
+    "dhash": "34e460626343c5a1",
+    "split": "train"
+  },
+  {
+    "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1505).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6",
+    "pixel_sha": "eef53e792ccea37c09fb8fc725681835aa76bb9af6730be16fcfe1bacff50b20",
+    "dhash": "1245851483d9d969",
+    "split": "train"
+  },
+  {
+    "path": "scab/8aee169f74ad1533c1a238a2e5479b50d9ab2a9d.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2575).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8aee169f74ad1533c1a238a2e5479b50d9ab2a9d",
+    "pixel_sha": "662c4a480092fee3f3841dbc4fe931be6d9a1fd73758806ad7e2a20423e38c92",
+    "dhash": "c3d073c0626e99d9",
+    "split": "train"
+  },
+  {
+    "path": "scab/7710bf41e168374d3ac35a442a933ced016583c8.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5382).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "7710bf41e168374d3ac35a442a933ced016583c8",
+    "pixel_sha": "165b982672de45d9c760f42288a64d8e79b1a91abeae2234f323b57ec4f08738",
+    "dhash": "3473ebddce8a9a8c",
+    "split": "train"
+  },
+  {
+    "path": "scab/4379366c2b5ca2b30e71805c4cc7a6b37f71545d.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5267).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4379366c2b5ca2b30e71805c4cc7a6b37f71545d",
+    "pixel_sha": "e23c879b3323691c2fb54303f9df9170f40be5fb645e02218b2ef4fcb9399214",
+    "dhash": "7161ecccfcfcfdde",
+    "split": "train"
+  },
+  {
+    "path": "scab/e23eef8e825d1d1fbe7cdafd7c182a6183b72ee8.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2732).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e23eef8e825d1d1fbe7cdafd7c182a6183b72ee8",
+    "pixel_sha": "57a8c158bd8638f5fe3f95c3f86d1b01961b17bd47c499b7c68a1d1a2dbb3894",
+    "dhash": "b6e1eccac80684cd",
+    "split": "train"
+  },
+  {
+    "path": "scab/b5d572a5da55edfb56445d83d1f607a9d109a286.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (280).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b5d572a5da55edfb56445d83d1f607a9d109a286",
+    "pixel_sha": "247d4b53acef9a9d97d4d82a0a09d783b9922274451a5100723822c26e11f1fe",
+    "dhash": "191834ffdb676b29",
+    "split": "train"
+  },
+  {
+    "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3723).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ee7854d787242d388846bee7f52745b495e752d1",
+    "pixel_sha": "72a987e162327d3c267511ec6d6e287ed07a0067d45b11f468fddc326230154b",
+    "dhash": "73e64c6de5333716",
+    "split": "train"
+  },
+  {
+    "path": "scab/99d768ba258b16ee5a4d2cd26c57d7117a8233a0.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1013).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "99d768ba258b16ee5a4d2cd26c57d7117a8233a0",
+    "pixel_sha": "6af8a6281583c1846929a4a3ce14abdcdaa9ee9ecf98cf2f14d2009809909b92",
+    "dhash": "3434312d145c7b37",
+    "split": "train"
+  },
+  {
+    "path": "scab/f3529e1db4cf9edcdc7941a85f68a7d0af958d4a.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1368).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f3529e1db4cf9edcdc7941a85f68a7d0af958d4a",
+    "pixel_sha": "0285a567a4af0263fb6da859d44fdd1de90a3bbd5e8ef847daae807a858e7469",
+    "dhash": "63d3993c9e9f3334",
+    "split": "train"
+  },
+  {
+    "path": "scab/2eb6a531e048a40c3145ce26ac712876a4a93ba6.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3186).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2eb6a531e048a40c3145ce26ac712876a4a93ba6",
+    "pixel_sha": "688df247e585851553cdca84c556325309d4196aa82cdd8f456daf4d7088bc67",
+    "dhash": "8f1bed065e552c44",
+    "split": "train"
+  },
+  {
+    "path": "scab/74a80841b01784647d80ec2bc0dcfe66d9b703c0.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5056).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "74a80841b01784647d80ec2bc0dcfe66d9b703c0",
+    "pixel_sha": "086ba95a5fb7268ba454941eb6e4e0c6fbf9027484e7421d7b61eb0ffdabb057",
+    "dhash": "5dcccbeb7f67f8d3",
+    "split": "train"
+  },
+  {
+    "path": "scab/b68198382f4b9832e0b398a624e62e425810e168.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2224).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b68198382f4b9832e0b398a624e62e425810e168",
+    "pixel_sha": "7af031bbcf72f15df7f72a8a09c529c5d707ae916b5b6a968eb0d93f81ea86a8",
+    "dhash": "6149d9ec6c1a9819",
+    "split": "train"
+  },
+  {
+    "path": "scab/5b76159d2ed7c63618afa823612a8bddb3a72274.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (977).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5b76159d2ed7c63618afa823612a8bddb3a72274",
+    "pixel_sha": "6d72a319400c5470f1c700fdea322de9f0e8f95cae224b539217bd1f919b4b7d",
+    "dhash": "26647433195e3765",
+    "split": "train"
+  },
+  {
+    "path": "scab/e19b1d0b1247e46ee59bb09506e0c57542ad600f.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2840).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e19b1d0b1247e46ee59bb09506e0c57542ad600f",
+    "pixel_sha": "c1c622b7c3f3fec2307e09c38133be49744bbe6e383ccbc4ca2a878d74570b05",
+    "dhash": "87e3e12c8ce458da",
+    "split": "train"
+  },
+  {
+    "path": "scab/ac568df404f46c65bc947b4823bc9e1a0b7780eb.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2921).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ac568df404f46c65bc947b4823bc9e1a0b7780eb",
+    "pixel_sha": "f72f9ba822dee8fd78e221e3f284f7ad1a8430ea08544fddf323b58a55f2306e",
+    "dhash": "cbf3393c3c0f4765",
+    "split": "train"
+  },
+  {
+    "path": "scab/7d6ff533fe3f9cd4300420e62b705b655847e169.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4743).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "7d6ff533fe3f9cd4300420e62b705b655847e169",
+    "pixel_sha": "4b972b4d039febaad543c47a709200fcb0b09d0bfc7f873e0cc242ef7b8fe8bc",
+    "dhash": "a94ad29e987c7cb9",
+    "split": "train"
+  },
+  {
+    "path": "scab/dbf7e3616fc5156d722a2cf061995435944bc599.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (214).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "dbf7e3616fc5156d722a2cf061995435944bc599",
+    "pixel_sha": "e5989eb12efa4ddc0b7b6d99c3219ee278c670fb9af35da7fa785452ff4c585e",
+    "dhash": "dcd898960b8c13c3",
+    "split": "train"
+  },
+  {
+    "path": "scab/d2277113386226eba8666330bc9f59df3eb2bd2e.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1554).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d2277113386226eba8666330bc9f59df3eb2bd2e",
+    "pixel_sha": "39d5a33812462884b9c31e20dd009b8785cbb7e14fc75d066bedd657868baf75",
+    "dhash": "1b7467076e283346",
+    "split": "train"
+  },
+  {
+    "path": "scab/b6c9eea369eabe5b3666edcdd22fe847c0ebc2af.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4853).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b6c9eea369eabe5b3666edcdd22fe847c0ebc2af",
+    "pixel_sha": "87b21ba9f76d6738c5629e465615dc276dfae413248ece8c0199ba4522f787d8",
+    "dhash": "b37bedee8e922035",
+    "split": "train"
+  },
+  {
+    "path": "scab/3cdb7cc35e1c17f5e22ec8702e08bee54c67ca3c.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5096).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3cdb7cc35e1c17f5e22ec8702e08bee54c67ca3c",
+    "pixel_sha": "34d750b75639dcca227b215ad7b59b7c2d8a7dc61c24120cbc8614bdd76c1db6",
+    "dhash": "4ace3927e3d1f3f2",
+    "split": "train"
+  },
+  {
+    "path": "scab/ef51bc49a3d6c084e360f2015f7d4dc28891aaa6.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2159).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ef51bc49a3d6c084e360f2015f7d4dc28891aaa6",
+    "pixel_sha": "0c956504de86c2dd11c208e6bbda767a5418ccc6402b3376380c2ed2283a6ad1",
+    "dhash": "a396b8828c1c1892",
+    "split": "train"
+  },
+  {
+    "path": "scab/23e4acb7e379d32445a10a9fd73e5c5db07fc5d6.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2570).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "23e4acb7e379d32445a10a9fd73e5c5db07fc5d6",
+    "pixel_sha": "d92872aa1c460cbd805b1e779cc70d2000027024eec71b52b39989bd5810a590",
+    "dhash": "36bcc8ec9c616327",
+    "split": "train"
+  },
+  {
+    "path": "scab/26c8502db4661e3f15ff84016576270fb6839b6a.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5301).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "26c8502db4661e3f15ff84016576270fb6839b6a",
+    "pixel_sha": "1601dc4cf9dce4272b656a406d8522b9c51da17ecb572c611e1ab78e438c8c2d",
+    "dhash": "edd1c9e4e8f8d969",
+    "split": "train"
+  },
+  {
+    "path": "scab/6e7f522f66cb4f44f227ec3edc1825aad195ed2a.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4266).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6e7f522f66cb4f44f227ec3edc1825aad195ed2a",
+    "pixel_sha": "5466336ffc9d460a9e24779685eb4029ec90451a11d31b39a3232f9036379eb1",
+    "dhash": "b632696c4cc8e0e1",
+    "split": "train"
+  },
+  {
+    "path": "scab/571dbcdca66a5603bfaceb46fb8de93ba9fae494.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (333).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "571dbcdca66a5603bfaceb46fb8de93ba9fae494",
+    "pixel_sha": "dab0d2848e0e18dd04c1fd51b095a67ceb53765cd13a77480a98b4eecc5dd0d4",
+    "dhash": "c7e0696ca8a9f1b8",
+    "split": "train"
+  },
+  {
+    "path": "scab/849c1aff6ff6e23c6f00e49031766f78eab37f71.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4985).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "849c1aff6ff6e23c6f00e49031766f78eab37f71",
+    "pixel_sha": "6bff063d88b10782d8213d74b031b54a72b671c723c0eaedf73bdeac6073b867",
+    "dhash": "2e2361cdcf4fc561",
+    "split": "train"
+  },
+  {
+    "path": "scab/658ce9b5c187d61187030dc4366911392a01bb24.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1371).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "658ce9b5c187d61187030dc4366911392a01bb24",
+    "pixel_sha": "d01be08a95c5ddc076c9cffa6bebb3f988ed92a848efde1fb4444cf4f1d3f334",
+    "dhash": "c646464515464699",
+    "split": "train"
+  },
+  {
+    "path": "scab/f0992dc89dcb30413684e24f93b804501a7e8712.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2399).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f0992dc89dcb30413684e24f93b804501a7e8712",
+    "pixel_sha": "89a21c7a5ad14093b18173bb23c0df58dc57ff3999785bd703f0baa04b100b9c",
+    "dhash": "81c1a08c8f42666c",
+    "split": "train"
+  },
+  {
+    "path": "scab/d57a1186624fa5d6bf55d4ec47b2e5726a021e69.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4548).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d57a1186624fa5d6bf55d4ec47b2e5726a021e69",
+    "pixel_sha": "4e7d1431829575f57281859c02eddea4e6719635382354519ed5fbd066acfbd7",
+    "dhash": "f32b2b33f3ecbc9c",
+    "split": "train"
+  },
+  {
+    "path": "scab/536271c1dee3f6615a2fdfdd2b1ba8756abfa296.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1539).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "536271c1dee3f6615a2fdfdd2b1ba8756abfa296",
+    "pixel_sha": "aced7be9ec6d9672476655c9d5aebc1b0fdaf31e8a06a86f0b27689f309df9bf",
+    "dhash": "a5cecd0d0a0a8667",
+    "split": "train"
+  },
+  {
+    "path": "scab/b17a0be90cef3ec798be6b1e1122e82530f4720b.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3310).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b17a0be90cef3ec798be6b1e1122e82530f4720b",
+    "pixel_sha": "3d2135af7cacba2f05b215c53f14b0584b772bae0a06ac193807c1ede2b3376f",
+    "dhash": "43217c3f3fbc3dcd",
+    "split": "train"
+  },
+  {
+    "path": "scab/5bce6e4ed7fb9f0cbda135909149cbc6a0e1d03a.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2369).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5bce6e4ed7fb9f0cbda135909149cbc6a0e1d03a",
+    "pixel_sha": "8ba02746b80f9534639a69817a518f2230956fe46e8e7567f15acd40eb9f796e",
+    "dhash": "87811c9cb090189c",
+    "split": "train"
+  },
+  {
+    "path": "scab/6da99f084757f073ce89fda02d967dbf6f1dc57e.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4914).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6da99f084757f073ce89fda02d967dbf6f1dc57e",
+    "pixel_sha": "9ddc353d67eee641ec431686127ca046ac1c55c1883b7500dd92e26d2f3b099c",
+    "dhash": "f2d245c9a7cb8b0f",
+    "split": "train"
+  },
+  {
+    "path": "scab/a7a78cb63438e78f3f34d2de161d9769c8444fb6.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4729).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a7a78cb63438e78f3f34d2de161d9769c8444fb6",
+    "pixel_sha": "365730ad8528189c35505f64765cc62a4ac18ae404727ebbfaa23d689fae6f0c",
+    "dhash": "ce1e1a8c8ecacb99",
+    "split": "train"
+  },
+  {
+    "path": "scab/cca088777050bd897b8b7c7aefb614d8a4bf65f7.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (143).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cca088777050bd897b8b7c7aefb614d8a4bf65f7",
+    "pixel_sha": "ffde811d8123ba89de8c7b7351c4348da117ec1c3d143e3c5d2b142b630f7789",
+    "dhash": "636b6343c38fe6e4",
+    "split": "train"
+  },
+  {
+    "path": "scab/121481d0647d2731853568d0fb4c901d4d7d8e85.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1964).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "121481d0647d2731853568d0fb4c901d4d7d8e85",
+    "pixel_sha": "d719485d1c5b3996fc13bb62b68330c7ae00828ef6b84c643e874e2fc46a9b58",
+    "dhash": "1a1d2c0c3d912260",
+    "split": "train"
+  },
+  {
+    "path": "scab/612c7ce3d8e7deeb216bea1de618a3053195e2e9.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1448).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "612c7ce3d8e7deeb216bea1de618a3053195e2e9",
+    "pixel_sha": "ff6c175f8c2f6b8d2318a4866ce2b12a867ec780f708625b406f25e3ac39a6e2",
+    "dhash": "9495989b878561e3",
+    "split": "train"
+  },
+  {
+    "path": "scab/6c691be6e6a81e6b81e25ffcda72331c4ebef00b.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4229).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6c691be6e6a81e6b81e25ffcda72331c4ebef00b",
+    "pixel_sha": "252954f95d970c0490c8af196969ece7d0921bba5d9d666fd57d2b9ece6054bb",
+    "dhash": "a581848e8ecfde1e",
+    "split": "train"
+  },
+  {
+    "path": "scab/6cfa2a839ca348d0c14a8db97cf54c53126be049.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5269).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6cfa2a839ca348d0c14a8db97cf54c53126be049",
+    "pixel_sha": "06bafe8e328c5601b730f3c5d74b44fc275ecf16c0d3f762e9e2137cf03711fd",
+    "dhash": "8bcbd198d8d9ecad",
+    "split": "train"
+  },
+  {
+    "path": "scab/a40aeba9a3fc6d0087993f78498f77121543de54.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1720).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a40aeba9a3fc6d0087993f78498f77121543de54",
+    "pixel_sha": "1bfaaa701998bda8f3cb2c404722d1525c068af3b4bd5707af80abf408cd6b10",
+    "dhash": "2725571b071dc9ca",
+    "split": "train"
+  },
+  {
+    "path": "scab/0972691bb0d8e0282ef7bc68d7ef9f170649343c.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4353).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0972691bb0d8e0282ef7bc68d7ef9f170649343c",
+    "pixel_sha": "26f6b8dddc497c138e69bab98ae61981f8fc86ed9a788c267d8251ec818bc21b",
+    "dhash": "cc3631cd24295979",
+    "split": "train"
+  },
+  {
+    "path": "scab/1da969c60056f52a7ee7141a11b3e8bcf9a23a6b.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4117).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1da969c60056f52a7ee7141a11b3e8bcf9a23a6b",
+    "pixel_sha": "2753d0be11ea175e26d238b1409b21cb7728d7ab736a9cdfd05c20b46d83650a",
+    "dhash": "8daf4b434bdf4b36",
+    "split": "train"
+  },
+  {
+    "path": "scab/67e5ed71e327c41f3d8671eae28e5d653135cc15.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (3976).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "67e5ed71e327c41f3d8671eae28e5d653135cc15",
+    "pixel_sha": "a5ac7729bcc2452aa9290dd1f732319cfa270c5957b03642e1a69f7e8525fd1d",
+    "dhash": "9117636b63763999",
+    "split": "train"
+  },
+  {
+    "path": "scab/8e52a29c6ddd6aff373ce7a732fe3f8055f15f1f.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5386).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8e52a29c6ddd6aff373ce7a732fe3f8055f15f1f",
+    "pixel_sha": "4220b0c4236f52a6150363d2d00faff763129c7badeec4373f674477af98c564",
+    "dhash": "e1f97cfef6de9cb4",
+    "split": "train"
+  },
+  {
+    "path": "scab/c485ac355498d2196667fde1909b6ae1cdc19ef2.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1417).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c485ac355498d2196667fde1909b6ae1cdc19ef2",
+    "pixel_sha": "832b356ae5629757e222e60b777c8dac5f24301bc10c049117565cf4afe0956f",
+    "dhash": "0a0c2581a6452535",
+    "split": "train"
+  },
+  {
+    "path": "scab/a4b31c7db72b861263b343b75fa4f1fe5e13b8c2.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (5305).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a4b31c7db72b861263b343b75fa4f1fe5e13b8c2",
+    "pixel_sha": "1ab7a1c429b12a8c98807792d2687ba0648a0a01fc0f6dba8bfd7b1a07a6e4dc",
+    "dhash": "a7edc7cff699cdcd",
+    "split": "train"
+  },
+  {
+    "path": "scab/37b274079f8636f34230bde8263ef3cd0d05835a.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2813).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "37b274079f8636f34230bde8263ef3cd0d05835a",
+    "pixel_sha": "c2338cf596f8f092e379668517f38a13bf666d5a345a8abc8e07f0e69e0ed442",
+    "dhash": "c0c4848d85a0c0e1",
+    "split": "train"
+  },
+  {
+    "path": "scab/f3f920471638e9e5d5754dc108ac20147bae706c.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (696).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f3f920471638e9e5d5754dc108ac20147bae706c",
+    "pixel_sha": "31e17937833ec96c8dc68f4947da1b289edf562462b4b67386241984130ccd00",
+    "dhash": "7294927a09930f0d",
+    "split": "train"
+  },
+  {
+    "path": "scab/14dfd998cb87096d95c9222c3b2a79ae974958b0.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4378).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "14dfd998cb87096d95c9222c3b2a79ae974958b0",
+    "pixel_sha": "b5eed3ecbe1f9d03598619873ccb086133e3e41b74bce56358358ef17536ac02",
+    "dhash": "d9d8dcfc666f6f6d",
+    "split": "train"
+  },
+  {
+    "path": "scab/93da6401878fb0f06da9b43e6855b9dc4ac29fa3.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (4587).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "93da6401878fb0f06da9b43e6855b9dc4ac29fa3",
+    "pixel_sha": "28010917ebf87658f30bbebf095a10bdcbab64923aa29c7e1a6b48e9ecfb3ddb",
+    "dhash": "7860e2e16cfcb45a",
+    "split": "train"
+  },
+  {
+    "path": "scab/86c6c3d0461c4133bc90f5e44177c34433480fa3.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (142).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "86c6c3d0461c4133bc90f5e44177c34433480fa3",
+    "pixel_sha": "e3b75024bf1c46b31a123ee764b0e0b7dbef54aeffc0807d431aeaa19cd9fdd2",
+    "dhash": "9cc88a361783c701",
+    "split": "train"
+  },
+  {
+    "path": "scab/b4ce1aeca7715c0fcc87bdd01afce830fc8af81b.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2161).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b4ce1aeca7715c0fcc87bdd01afce830fc8af81b",
+    "pixel_sha": "bffe65d799b87536b9aa3adbbd06422c677449fe56ff5b52476b3f6af9959117",
+    "dhash": "c6e088cc66263692",
+    "split": "train"
+  },
+  {
+    "path": "scab/a4fae58c2dfec3be5ac68d736bcde59045d157f1.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (2741).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a4fae58c2dfec3be5ac68d736bcde59045d157f1",
+    "pixel_sha": "3c8c92b64d660e6b1b7611b53e53f00cf7cb60bfe71467005f0bcbd2fef903f8",
+    "dhash": "65e6a781602caaca",
+    "split": "train"
+  },
+  {
+    "path": "scab/cc49fc5a027df0dbc7523ef43aa653105899dcf8.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1976).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cc49fc5a027df0dbc7523ef43aa653105899dcf8",
+    "pixel_sha": "57500cb8bee125ecb8a320d4be3073490051ba5e8ce1536e916ba0b45c2c3ff2",
+    "dhash": "0989b4b566623878",
+    "split": "train"
+  },
+  {
+    "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+    "label": "scab",
+    "source_path": "Scab/Scab (1687).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80",
+    "pixel_sha": "bd710874a6d26a4ef0d675249b911db21748a74736a20b4bccd6476c4a2503ad",
+    "dhash": "216cc00b0b86c6c2",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/ebadaec337b2d3520505018fb29a5b6e40915d26.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1720).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ebadaec337b2d3520505018fb29a5b6e40915d26",
+    "pixel_sha": "8c4e2ddea7ca2ea47017eac59ea72cda53aa1922ce216e90ae933a9b00b84aab",
+    "dhash": "d3d98dc4c46d51dd",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/c973a2861e28a4d48b594e26ed0ac4adab6137ea.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1600).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c973a2861e28a4d48b594e26ed0ac4adab6137ea",
+    "pixel_sha": "c282cafc356229ba62b3cc57da675dc3ab75f987ec775d23f893b300467ea864",
+    "dhash": "18316141c0408880",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/0c3ab67643d39c03a66ba7b37b2cc195fa5070ce.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2051).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0c3ab67643d39c03a66ba7b37b2cc195fa5070ce",
+    "pixel_sha": "be65c4b895bfbd5b706e71e7a9c4a41b3aaae07c8f39e47afe7c88ef5cc10f38",
+    "dhash": "32ab8bf95f468ccc",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/6d6f898de73c90c59f68597410c4449e480a39d4.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1516).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6d6f898de73c90c59f68597410c4449e480a39d4",
+    "pixel_sha": "6baf3bb55d39b6df8ea12f516f09fbc38f924adc2f457893aacf6a5d5cf3f361",
+    "dhash": "2642c98d17153430",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/651e07d6a22b34d9cd94165f59c35cd607d4e1cb.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2147).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "651e07d6a22b34d9cd94165f59c35cd607d4e1cb",
+    "pixel_sha": "ff72d92fb5461a27f089ed00f9f418c0f3cb78615a41758fe170fe643e50d9d2",
+    "dhash": "2762d8c8599d592b",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/11dcf91f54817e5ff4a396eac73f9baab140a998.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1592).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "11dcf91f54817e5ff4a396eac73f9baab140a998",
+    "pixel_sha": "395ba80dce9cb4f72f3166df9aae40b185e269e341526e98c665cce0e1110ad8",
+    "dhash": "4bbbe9c2063e2aac",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/a7a08a390c725baaa8bfcfccb705d25aaaf0af90.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2219).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a7a08a390c725baaa8bfcfccb705d25aaaf0af90",
+    "pixel_sha": "96fbd25394c9b8dec68de3d99f9b8ef43dbf67eede7fd6ec8f7b567e6fdc0ce1",
+    "dhash": "d965e6ea7252b8b8",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/3d85a572923849bb782d5141592a0a0fc1b05196.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1754).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3d85a572923849bb782d5141592a0a0fc1b05196",
+    "pixel_sha": "21a1be7fc9dcb3903ece6e702c8db48ee2fae9146e7661a098ff0f05b4cf99d8",
+    "dhash": "6d7e3e26131d67d1",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/ad36850288cf4d8d50705ad56e9566ad8365a084.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1413).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ad36850288cf4d8d50705ad56e9566ad8365a084",
+    "pixel_sha": "99a2efdeb03718203a219b52db9899d2c35f327961e9b8a48afe398577b29259",
+    "dhash": "d434161e0e6a4b5b",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/060a14af8f8c0be767fd11e586ae3be127574196.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1459).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "060a14af8f8c0be767fd11e586ae3be127574196",
+    "pixel_sha": "bbea8d9053d3d83437faf0a91eb9256420ec17cfccedeca060914325064398c3",
+    "dhash": "0d66ccc93d496d67",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/00873a15a723e4ce6c66b7549423a588e1ffeb35.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1797).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "00873a15a723e4ce6c66b7549423a588e1ffeb35",
+    "pixel_sha": "bcfb5e5e05d048efab2834ee84624080166e29c34c388d0de290f29377ad50e0",
+    "dhash": "2f072532da797d77",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/c3a15ced03c9de8059e72f8c4c1ece3a38b60ced.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2315).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c3a15ced03c9de8059e72f8c4c1ece3a38b60ced",
+    "pixel_sha": "f6e40df7d62b749c462679b8f937cd412796142e761c85af7c1d650a6574b0e5",
+    "dhash": "c44572a337b2a939",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/c19c7dc72d48ae63d3468dfcab2b2ebc0b0ecfef.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1650).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c19c7dc72d48ae63d3468dfcab2b2ebc0b0ecfef",
+    "pixel_sha": "5cf2641c8791c99d55aea67b7a7efc1c6e00d498a9ad715ab6b258d543f15d40",
+    "dhash": "534362329999999b",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/542cff2ab6fa2be4deed793398cc2d603d8be861.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1718).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "542cff2ab6fa2be4deed793398cc2d603d8be861",
+    "pixel_sha": "c437f23793e7e08eb073e44188c0e35ae0b6a11cea468cf9f733d69b4044799f",
+    "dhash": "ed58d0848971614a",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/02e2eb7f4a1ce40f2b449004f6323189cbb30c52.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1930).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "02e2eb7f4a1ce40f2b449004f6323189cbb30c52",
+    "pixel_sha": "d6e18e5f1840b900e3ca35895c731963e8f3b000f3f304dd093431fe7cb742bd",
+    "dhash": "95953c383c929a9c",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/50d58168b7a6ba552e0a75fc0187c6e293e103d1.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1864).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "50d58168b7a6ba552e0a75fc0187c6e293e103d1",
+    "pixel_sha": "6a6e02330ecd7140f1bbba2c371fbcea152e2cca97f3e8ac93773c09e1241ca8",
+    "dhash": "434f1956991c389c",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/0210283bd36a05a5f25af0db36b6888f13c7c1aa.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1502).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0210283bd36a05a5f25af0db36b6888f13c7c1aa",
+    "pixel_sha": "dcb5a5ee79f1c5803c7dbbf4fc1f969fb368c99f625c587107a46388f51da800",
+    "dhash": "e5e26363c3b3969a",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/3091f0cc0531ce4faddf0bfe415c79d395dfb121.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1288).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3091f0cc0531ce4faddf0bfe415c79d395dfb121",
+    "pixel_sha": "b4c09288a8239c082baff74ef76245200a4a0f432e74fd585c700d5538ea486d",
+    "dhash": "d8928bc79185a294",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/13edf5d382ef984f4b02fffc5bc4e788d913f7f4.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2313).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "13edf5d382ef984f4b02fffc5bc4e788d913f7f4",
+    "pixel_sha": "ce0c857e7f076d669d5a4741b8ca13ddae6488bbdf32eecadc69b0fca7d2c73a",
+    "dhash": "882c2c6ccdc1d1d2",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/5ea7fc25c61c1b617d2083d922d54458a812992d.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2126).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5ea7fc25c61c1b617d2083d922d54458a812992d",
+    "pixel_sha": "d18519ef54ef442442a5b2bd2ff3e7d7be028f23ac1dd090039aee779e37dcb2",
+    "dhash": "1c1e97f164a52b83",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/e40c637d39df72e80d707d760814249edddae0b8.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1203).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e40c637d39df72e80d707d760814249edddae0b8",
+    "pixel_sha": "5036ae30fe4050c28d7e184d6022d3c382814d541cb22060697030ca76e70c38",
+    "dhash": "8f4c4c0db8591167",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/9adf7cffa1d8bf411f9737e6e3040625898abc19.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1451).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9adf7cffa1d8bf411f9737e6e3040625898abc19",
+    "pixel_sha": "0341e85a2e5a2e8e42bf64c4a99afa24494835c00974f8f1107f74241179877d",
+    "dhash": "8f0c53b3b5f5e563",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/3d643684a40a6bf4f031cfa4477311ea3112fcee.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1257).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3d643684a40a6bf4f031cfa4477311ea3112fcee",
+    "pixel_sha": "ba56cafd3321012d7613d19e978cf401c25fe0c3047a131e051797e91b4ab609",
+    "dhash": "86878f1b17460d14",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/8e34dbd04d3e03887ab8dee266e94a53044088cf.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1668).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8e34dbd04d3e03887ab8dee266e94a53044088cf",
+    "pixel_sha": "2109ae25e5fc0266f2f8e6dd0c51be02c125375b4f0ed058d504435fdc921e18",
+    "dhash": "d5bb2261d1d2626b",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/12eb647d8fe71e16cf96ea4ea3496f2823561179.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1724).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "12eb647d8fe71e16cf96ea4ea3496f2823561179",
+    "pixel_sha": "444c61cfd1d26f4a5acb8cd71c4076857f1dd69c091f2850fb20a474e0ebbf61",
+    "dhash": "2de6910918d1e92d",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/6a4e2947b9b3f4c02deee4c43d6e6fd3aa3c4edd.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1269).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6a4e2947b9b3f4c02deee4c43d6e6fd3aa3c4edd",
+    "pixel_sha": "2470316559e6ee9722218e438e3294902ce04b71f2a901926c5364de9eed8cca",
+    "dhash": "73934bcd89cb8e8d",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/d18f8775fed277b3c2d496277f3e4118fdd4eea4.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1396).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d18f8775fed277b3c2d496277f3e4118fdd4eea4",
+    "pixel_sha": "7bf6bdb7474811b1d567f1ee9f409359f674b5202b3ac4da0eda665fe1dd8af4",
+    "dhash": "f98b263f1f8771c9",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/bd08350f6f31648de326a57069c88d3469acc156.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1373).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "bd08350f6f31648de326a57069c88d3469acc156",
+    "pixel_sha": "c4732c540f85e40b3ca83fd3300c793b29a60f4bbc057c119ae2468b2a8fb128",
+    "dhash": "13121e37b3932e4e",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/7680b4f49ea1e86e002234885be2e59b25ab9864.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1826).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "7680b4f49ea1e86e002234885be2e59b25ab9864",
+    "pixel_sha": "2c887d53df66290507d1e6bc98d988fb0b95f290bb3b7cea98a0efc63473cbea",
+    "dhash": "5f5772605c5c4833",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/3f3bf19d5600defdefcead03b6a6463170766c35.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2282).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3f3bf19d5600defdefcead03b6a6463170766c35",
+    "pixel_sha": "fc294fddd3c1838e82f635f0a87c5c246e783a189b7c4b6c6dacf49ddfcbd23f",
+    "dhash": "50727868c1617ec7",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/4dc40f1837b922449116788a207676d75beaeb4f.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2073).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4dc40f1837b922449116788a207676d75beaeb4f",
+    "pixel_sha": "1246f9bbaa34fb4240e36e746548308635877617471c8a64b749b90d7e5796e7",
+    "dhash": "e7eece0ecf86eee7",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/afbb7a712f052b049e5a42a06ce2bcad766d52ef.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1862).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "afbb7a712f052b049e5a42a06ce2bcad766d52ef",
+    "pixel_sha": "8670ea103976b0f35e86fa9efe24e2797a090e8752d69f5d3fb12774c82f7e67",
+    "dhash": "373731fc7f3a9b9d",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/8d25c8e9d10e085c68fd71051d3d02f75ffe5fbf.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1725).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8d25c8e9d10e085c68fd71051d3d02f75ffe5fbf",
+    "pixel_sha": "11af9069ec08f7d2a0150f8756a25bbfebce6ca2faf676320a8a8bbd567c35af",
+    "dhash": "79cdc682c38089a9",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/14514243ac6d2db481336d807d1dadab79a1d798.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1886).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "14514243ac6d2db481336d807d1dadab79a1d798",
+    "pixel_sha": "595f3bc29126d7bc65955b987cba3586f4cd4557df87f605802dea1b2e6c5b41",
+    "dhash": "34144d845eca2a37",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/4ec5bb02cf7902a1d5e99f9822e169de6ab99034.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1640).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4ec5bb02cf7902a1d5e99f9822e169de6ab99034",
+    "pixel_sha": "d8ba3d863c958fcd875973311e2aebd5fad814d01e37c88d8cb2f2728cdd1cd1",
+    "dhash": "f373614180a93973",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/21414b3c62616b8bf607674e30ca854a31750a63.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1891).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "21414b3c62616b8bf607674e30ca854a31750a63",
+    "pixel_sha": "7b45634e3c286ed0d126f9d6a9c51e0732b1131ccd08b74f78427c6c98007c5d",
+    "dhash": "34242c2ed3068e8d",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/07937c235ba786576dfee96605ae486edc5abfe4.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1232).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "07937c235ba786576dfee96605ae486edc5abfe4",
+    "pixel_sha": "ea5961111da13b7ae36e0cf37f7f2cedda9bc5d9ffca284767067921f27bdda3",
+    "dhash": "9819919426389d9e",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/1a83e40a2559e64c761911a3ba80ad44d1c82728.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1916).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1a83e40a2559e64c761911a3ba80ad44d1c82728",
+    "pixel_sha": "0be8d7b2861b300e7bb243afa21480e7a17a786211c39321b535a21646f641b6",
+    "dhash": "899d1b1a2b93caca",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/126fe3d5958d51da4c6d87646ce37cd33be74e39.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1420).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "126fe3d5958d51da4c6d87646ce37cd33be74e39",
+    "pixel_sha": "7e9de8d9593351f13450829a2df8108b85c5a180cdd43baaabe859a071038a8a",
+    "dhash": "0aaab41c25343961",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/d5a3bacdbaa64a8e731cd406d2596f93094301e9.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1406).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d5a3bacdbaa64a8e731cd406d2596f93094301e9",
+    "pixel_sha": "fd17efa4c7885110695e7c8b5aa1fdfef43fdec2281c1610e72c3710e27e8c39",
+    "dhash": "8e8e8e626928078b",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/c7e2fdd6d6350825c5552fe88b6285d32688b451.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1510).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c7e2fdd6d6350825c5552fe88b6285d32688b451",
+    "pixel_sha": "cb004d64a96d7fd927955aeefaa074e4a8a0a029cdb9a9de41d3aec5acbb5a00",
+    "dhash": "3372264f1b316486",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/c7c425c973a58e493b768f09c370f89832e0c191.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2267).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c7c425c973a58e493b768f09c370f89832e0c191",
+    "pixel_sha": "2aa2cc863bdfa239f99b9aa59965bea793cf0019f3e12a0f83703d749dcdfe07",
+    "dhash": "b33b2be3fbe9e7f3",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/e369ca4406c12b89620ee26b0001797f29e7f86f.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1727).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e369ca4406c12b89620ee26b0001797f29e7f86f",
+    "pixel_sha": "bb90c9091a9407e93fc74cd850a009a1a513fd1dddc9887e376dd6bee86d7712",
+    "dhash": "4b03b6c6cedac9cc",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/617c7464914dede9c74b0c124601088aee36c607.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2317).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "617c7464914dede9c74b0c124601088aee36c607",
+    "pixel_sha": "62597149cbd3a3206dbf57c3fd641c718cbdaeb80351457a8356c9cca9bed836",
+    "dhash": "b3e9b5bbc9c666c4",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/05e76538d0c4885a639c772b59a8b8635289cb1a.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2016).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "05e76538d0c4885a639c772b59a8b8635289cb1a",
+    "pixel_sha": "bf2c9bac598141f4b6ac31a41a0360d3af24e77d2969fe903fe857e973e10d20",
+    "dhash": "56373f7f5e1f1733",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/6b6647af29ef2319639dfd9619d4734e62103e21.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1326).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6b6647af29ef2319639dfd9619d4734e62103e21",
+    "pixel_sha": "59f8e6b73ef094e9d03266063d4fc9fd5f1b9ff303fc21599e9f2222b7bbb4b4",
+    "dhash": "23534152bb651292",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/5e11cf0b9c4912d53440e45cdcda1bbf77138077.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1514).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5e11cf0b9c4912d53440e45cdcda1bbf77138077",
+    "pixel_sha": "e57823c0d7b67f1cc6d9f19aee30c75ab8cbc838d6a8efdb4ee80f509bebe3d3",
+    "dhash": "4783250e0b431f93",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/42b83548f4cc365ee94702fe6790d21f754a111d.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1487).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "42b83548f4cc365ee94702fe6790d21f754a111d",
+    "pixel_sha": "6c03809b1ee61a25565c708c3e40cc3f89cc115e4c5dbb3f453a70b1d5caf76e",
+    "dhash": "ca0c66436c653956",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/0d92ef95c9baaa16054a811e61315b8309b2ef49.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1692).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0d92ef95c9baaa16054a811e61315b8309b2ef49",
+    "pixel_sha": "cca7c4228dc760d74c386a2de59a28bd39cca3c5e5b206d717fa3787944b84c0",
+    "dhash": "431343e17198d963",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/4d9a290418b3bdf006d1912d4c303a807a23f580.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2059).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4d9a290418b3bdf006d1912d4c303a807a23f580",
+    "pixel_sha": "b58e81d5eabd7b4efde7420f2c182abf0f73163778951d03f16c25002f84cfcd",
+    "dhash": "b16dbdadcdcd4549",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/2f284784e3933799ed90feaefccb909512d65af4.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1695).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2f284784e3933799ed90feaefccb909512d65af4",
+    "pixel_sha": "b742153f88fbb91eceb61969a905affd0418f56939a13e71cb9b192855847a13",
+    "dhash": "d3f38583b273a64e",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/36399cdacd2a5167dfcae9a60d3214e80e29f6a8.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1614).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "36399cdacd2a5167dfcae9a60d3214e80e29f6a8",
+    "pixel_sha": "38f6a9cf5b8a12a439429488be49f5c47a7f139a0c03126b8c0435cb80a60042",
+    "dhash": "3d8c1c3dbdb24049",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/34e9cfd461221b466d3b3c2e217b05db4e42b4e5.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1240).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "34e9cfd461221b466d3b3c2e217b05db4e42b4e5",
+    "pixel_sha": "5ec8c9645feb325401afd7f5d27b7edf8cdc23d5a7c8bee7dd3db8318261b7aa",
+    "dhash": "636183862644d6c4",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/dd746501d946e1572aef7fb22b7fe1587588a3c1.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1394).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "dd746501d946e1572aef7fb22b7fe1587588a3c1",
+    "pixel_sha": "1aeb701cf88fa1c4d5d69d45ae170d88889a0638c4e6250fc512324cf0751cdd",
+    "dhash": "6bcb93bda2a343cf",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/a560962dc138425ed9b0a2a3ce04dfa7c4da07e2.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1750).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a560962dc138425ed9b0a2a3ce04dfa7c4da07e2",
+    "pixel_sha": "33150ff81bbb67ff9117298a9872cca147508d16c21c2f2c1b62570b55b73c66",
+    "dhash": "284869793c7c7387",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/dfe6cf12233c2e31df1093b562eb8eefff49d66c.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1403).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "dfe6cf12233c2e31df1093b562eb8eefff49d66c",
+    "pixel_sha": "ce88d9ab3d610b678169612a6f0227f06ce2101c0da5346e31d9378cc2756d16",
+    "dhash": "4907c47e1e87e746",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/86909c18525fd4e9002af458b14af29c5c709f06.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2332).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "86909c18525fd4e9002af458b14af29c5c709f06",
+    "pixel_sha": "1d895236ef6a6e4db8739685e757252ea0e73c53b0da1aa6666fa2677be36340",
+    "dhash": "df3363c3c68ed4c5",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/86946922e0655398ff69c42b60f3f706fe734223.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1940).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "86946922e0655398ff69c42b60f3f706fe734223",
+    "pixel_sha": "6cc0ce1a17b4e13b8567320ac06e8ad3c27572d271f55a5923172d3e2f546519",
+    "dhash": "52ec5d1f3b556267",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1698).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "fe99c60e82e4156b86a4d45f0962958f23901436",
+    "pixel_sha": "9f87191963b13ae6915b9743152464e955d806231f2dea83b67a50e50cda29cb",
+    "dhash": "1703cad0c694343c",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/28589d4fe885e7f947121be670b7803d0df809a0.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1234).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "28589d4fe885e7f947121be670b7803d0df809a0",
+    "pixel_sha": "215f1f0a337a9b44232ea3ccacbaedcb6734742c7d7dd7da081431f1694eec57",
+    "dhash": "161d15160c84c062",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1900).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80",
+    "pixel_sha": "1ce5fa981945e7f387ead62db721d149e7eea84d277a6923ade415eef364fa6d",
+    "dhash": "accec7cd4c391717",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/f12fbd1f948892c3b690882c608a8b3255254cfd.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1405).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f12fbd1f948892c3b690882c608a8b3255254cfd",
+    "pixel_sha": "3e4edc3653a864cd166ef40cb94c5325ee95ca763c96304675bb3376d351fde3",
+    "dhash": "234c1e4ec2c99126",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/aea61775499365c7dcb9156a89dfb7b8b9030f23.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2184).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "aea61775499365c7dcb9156a89dfb7b8b9030f23",
+    "pixel_sha": "c62296a5cda82c2e47108d737894dc25e7997d782e31e87e655f54cb612492c7",
+    "dhash": "4d3693a3786cb4de",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/5b680de5684f04d44f8ef95ea35cfc2afb4880ec.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1265).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5b680de5684f04d44f8ef95ea35cfc2afb4880ec",
+    "pixel_sha": "79ca82e0ddc15a5a9c56df54e840086f9203d57f2148aa44b54030836ac723f9",
+    "dhash": "4f0bebd19eb7232f",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/ca8a33059365b9162076d1c9ff709f5498ffde73.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1338).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ca8a33059365b9162076d1c9ff709f5498ffde73",
+    "pixel_sha": "48a955d38f7ab5b53062ca2ede388bcbe50ebe09e2b90db8af5c8482acafe5ad",
+    "dhash": "e090919796894739",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/51a76d364ca5ce11f2716751f8f7ddef24124d04.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1200).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "51a76d364ca5ce11f2716751f8f7ddef24124d04",
+    "pixel_sha": "ebef2b7e5e88e02a4de84b2deeede6d63be828b5fc404c2bfdf8a339de646c80",
+    "dhash": "a89d8c0a173122c3",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1908).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "57a455de022cdfed1087ba634d00eefc5a370dd5",
+    "pixel_sha": "b192cac9e98c7b706133cdd16b76d8c8cadb127570a664c914dcb29c6000ed31",
+    "dhash": "4d2c9d9f8c8d3db5",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/76ec65b0616004f4434a15240d25a50c4a7b8ca7.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1741).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "76ec65b0616004f4434a15240d25a50c4a7b8ca7",
+    "pixel_sha": "c23c3da0f67771fc20b4e0d65eda57c4e005e642bc8e92c78f63fe53ed62f55b",
+    "dhash": "585c4c090f1756b2",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/0d1df60b5475010b2c69d3d188003af3e1c1c4e8.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (2227).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0d1df60b5475010b2c69d3d188003af3e1c1c4e8",
+    "pixel_sha": "98de7d388634d810413b0afc94345c9bacf8a543b7ff165efdf1082f8d663fe9",
+    "dhash": "eeb974fd9f9cdc91",
+    "split": "train"
+  },
+  {
+    "path": "powdery_mildew/a6a624193544361144ca779a43dd35f7749ebe83.jpg",
+    "label": "powdery_mildew",
+    "source_path": "Powdery mildew/Powdery mildew (1903).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a6a624193544361144ca779a43dd35f7749ebe83",
+    "pixel_sha": "f179a6e359049192506a8c0b37f7ea27b92ba08e58ff0afce414a871690d24cf",
+    "dhash": "1d0f2fadcf4d583c",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/927874b1412702e993701234fbb77d183fdd743d.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (55).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "927874b1412702e993701234fbb77d183fdd743d",
+    "pixel_sha": "85cb40cd8de6daca65fea1d2c19bd3ee834a329365e5507a783c1399a930408b",
+    "dhash": "b2f8e4e0e0f175f0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/cecc3f9e9517acfa649f1e0812668b53eb396fe5.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (132).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cecc3f9e9517acfa649f1e0812668b53eb396fe5",
+    "pixel_sha": "f54e41623d91636e151c03004b1512ab9f1c2b66435bb1e803e750ba2b778eaa",
+    "dhash": "5ab1f878b8b8b859",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/3bbd62478a1f9847d02c941fa983a464f36a3ea9.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (400).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "3bbd62478a1f9847d02c941fa983a464f36a3ea9",
+    "pixel_sha": "8f9ff977c067fad1146f7d985826c237de64ed72907f85780d838341b02a27ea",
+    "dhash": "dbc3cb4040113930",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/d0cc24574f547fb284684a76f46b72832be71742.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (317).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d0cc24574f547fb284684a76f46b72832be71742",
+    "pixel_sha": "2f1330b55eae701b9811e268d5e87544bd6a2f6d459f64832f2a10557a38049c",
+    "dhash": "24879b03958bc684",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/ac85d880fddb0712ac5f413af7e7c97b17e62ec6.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (286).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ac85d880fddb0712ac5f413af7e7c97b17e62ec6",
+    "pixel_sha": "cc0e525ceef605a3896259f0aa576f466afd7530b63a48c3326126c12f2938ad",
+    "dhash": "9c6e6c6bccec65be",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/774220b23c4ffae8439c193d9afda41ae5709e67.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (211).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "774220b23c4ffae8439c193d9afda41ae5709e67",
+    "pixel_sha": "3f90f94db4e89bd7ec291490fc32efe1a2ac34d8465d983a223c1de3fb0c9f57",
+    "dhash": "763a6d58f2617152",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/483c08a88ef15ee0fce1380e56f5b1a8a1ef453a.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (238).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "483c08a88ef15ee0fce1380e56f5b1a8a1ef453a",
+    "pixel_sha": "09bcd5e401ed82e8f273ae241de84adc12c6ab5eaf9ddd005577a4d3b3004541",
+    "dhash": "9b2771fefef842c7",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/97a43e80f39b4a0e2238a1e6f1f22aac8cf9f813.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (78).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "97a43e80f39b4a0e2238a1e6f1f22aac8cf9f813",
+    "pixel_sha": "342592a9a2fff4e389b06f79dac117468a9322582c718c19ebbebf1f8ffb802d",
+    "dhash": "0664d1d9c0d0b224",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/9a82ad6a133b56cc7939088a9d6a9b73b96a2b7d.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (298).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9a82ad6a133b56cc7939088a9d6a9b73b96a2b7d",
+    "pixel_sha": "a299e8a137f29175ddd93eadf2918afa5e6f0d0e4ea6b96fa3c9bb3de2bb1315",
+    "dhash": "04068525250f0c00",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/d1fbe37cd75bb30854e982943f11f876803da813.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (391).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d1fbe37cd75bb30854e982943f11f876803da813",
+    "pixel_sha": "9acd4bb99e28b9dad8cf814d5f90582473ed647ff7042ad93eb73dfb7271d010",
+    "dhash": "0e0f2b491ef94644",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/0c57d0e046741b3c42c36d5f68ef578fb144b42b.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (39).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0c57d0e046741b3c42c36d5f68ef578fb144b42b",
+    "pixel_sha": "450a84971befddfcf55f7cc1779d422325e14c913072c26100374ccdf4f0748b",
+    "dhash": "b6b32bf5d4545d61",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/d2e480f47f95cd6b70dc258faa5d3d83f58548c0.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (235).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "d2e480f47f95cd6b70dc258faa5d3d83f58548c0",
+    "pixel_sha": "2ff3e4e2c927578e92b5b2ac35bb6b151f9f286374104512e3aab5699a9db493",
+    "dhash": "2726785eee9c8d4f",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/0a6c5c1a69aac0f520c0565e1543e760b710110d.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (12).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0a6c5c1a69aac0f520c0565e1543e760b710110d",
+    "pixel_sha": "ee57cb925d220c99bf98ec1e807a14689742958f5ad090e33724129d6a18116f",
+    "dhash": "ce6eecd973e4f636",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/f44290a65a506c97576e53932bd1015738113f20.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (334).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f44290a65a506c97576e53932bd1015738113f20",
+    "pixel_sha": "e7294ebfeaf084cd482d307c1b5e6aa06be4a14f322b4572b99e8efa4607c316",
+    "dhash": "0d1c2e0e2e0e8c00",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/652f7288ed725d355339f51f80e417bf3c57c062.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (237).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "652f7288ed725d355339f51f80e417bf3c57c062",
+    "pixel_sha": "79c566900e9cc237ab9f43d62507c0b16fac6def1039c79d7431a68776bb11c6",
+    "dhash": "1cbd6844a9f91b0b",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/ba6f169a9598cd22dcce692373f56f7f13bf3584.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (99).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "ba6f169a9598cd22dcce692373f56f7f13bf3584",
+    "pixel_sha": "4996b15ecc26ca0d78811afd30f0a18d27edab03db2460086baaf2cf2f67c6bb",
+    "dhash": "07f1d0c4e8390440",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/32d329d3c9ceba06c8e77076ae9bbb899dfbf24a.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (11).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "32d329d3c9ceba06c8e77076ae9bbb899dfbf24a",
+    "pixel_sha": "455afafb2aa3cf5b6918408585a53c5c34478bcbf84d7377677626c96a76bbc1",
+    "dhash": "138082c9dbcbe9e0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/24672aa1c166128c92143a4f98aed599361e56f0.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (100).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "24672aa1c166128c92143a4f98aed599361e56f0",
+    "pixel_sha": "e515b78ea417ce70f4c6724dc8e7996d1c9fd5259fd47f17c11cf281326565c2",
+    "dhash": "2046cec2c8d46073",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/9c973a02c3bc94901aca1f18929a2371c71ab9b8.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (152).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9c973a02c3bc94901aca1f18929a2371c71ab9b8",
+    "pixel_sha": "be3cff8a913f0b2d505e03f6872fc68705aa94748c9e5273443567124175a635",
+    "dhash": "91904069e9b87336",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/76dd243c57b8bcf33d94f9cd5f104a7f7a0f03a7.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (167).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "76dd243c57b8bcf33d94f9cd5f104a7f7a0f03a7",
+    "pixel_sha": "eecc74f1e2391938e9e2723eeb61dcc0c16b537c93bec4b56ceb23a6da3c2ef0",
+    "dhash": "664889b83e8f869c",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/b5b0e0a973387ba45c0b3eb1f2cdc6795d4f978b.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (18).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "b5b0e0a973387ba45c0b3eb1f2cdc6795d4f978b",
+    "pixel_sha": "b07f08c274a29f97412281542a30014e965a0a1d3482b41d4f7b6e77c3114794",
+    "dhash": "489af658981c8892",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/1ad0a94e5da9107093d5521d5d7bf4d8037b219b.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (190).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1ad0a94e5da9107093d5521d5d7bf4d8037b219b",
+    "pixel_sha": "12abbf8a617c8008a13ed87f0df4cd0e10eddd77681c82192a73f98565e11ad7",
+    "dhash": "9860e0d1e0f80c40",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/1f841b0a4425d7d4a23e9dbc85debf8d0a091906.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (283).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1f841b0a4425d7d4a23e9dbc85debf8d0a091906",
+    "pixel_sha": "e72a4640709c6994f534a0f0ae3e513f748231b3a54653b7066d10e7e589cf82",
+    "dhash": "0eb6b6b53969637c",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/a812dea6a4815641ceb4c1261218575d963a5800.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (98).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a812dea6a4815641ceb4c1261218575d963a5800",
+    "pixel_sha": "7dfb3562d3669f40d0366794229fe61c249f6c518d9533a4fe5c27f0fa71e5d3",
+    "dhash": "22326ae2e064bef6",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/10b2a21ea3e7105c0a505b925a4d10f90eac3fdf.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (410).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "10b2a21ea3e7105c0a505b925a4d10f90eac3fdf",
+    "pixel_sha": "43802162ab5f20f13b4b2321d36a8e1496f70b1db93cffd21a716131546e99b0",
+    "dhash": "bdac9a3d84968783",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/145e8ee975912f8b32001533b30ad897a2d2f21f.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (97).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "145e8ee975912f8b32001533b30ad897a2d2f21f",
+    "pixel_sha": "5e6e6a8e079a7bbda10fdc7a7a6208f275f9c4a1bb9c83f042e8882017bc5040",
+    "dhash": "00e1c0c4d0e04601",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/68b7080c984a4fe421a1542b009d13f0c46cf8da.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (130).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "68b7080c984a4fe421a1542b009d13f0c46cf8da",
+    "pixel_sha": "235379527b33a1b11a06eeac7b303ece81d811308175a83a3d1b171ddde0e5b1",
+    "dhash": "64e0e0c2c2c0e408",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/8641b6fb3c115817e463dacaae5ea4f53bb45a70.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (85).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8641b6fb3c115817e463dacaae5ea4f53bb45a70",
+    "pixel_sha": "310f3d84ee4a72ade86348365e81f25d43722e784c619aa1c525db930363cbd5",
+    "dhash": "ef7d7c6c94dadcbd",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/62de998014a0431fa6df3f65f76945b13c5cdaf1.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (8).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "62de998014a0431fa6df3f65f76945b13c5cdaf1",
+    "pixel_sha": "56a62e09eed3ea46e7ba03f0aee8b970dab76c0ae87d772a6793d089f501d053",
+    "dhash": "d46586c62686c664",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/c3c46f56d7df7ad89a5e59ddc7eab9f696a7c44b.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (274).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c3c46f56d7df7ad89a5e59ddc7eab9f696a7c44b",
+    "pixel_sha": "a01ec4c5724e67114db8184bc6bbf3e61ed1894c75f09c5ef608d8c6f2544018",
+    "dhash": "53d3fdfcdf5c7b2b",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/c6ec6a50fd5ee28ae332235a809cedf4b22e7ee0.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (277).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c6ec6a50fd5ee28ae332235a809cedf4b22e7ee0",
+    "pixel_sha": "324a50f790584c3cadd0112aac020c68356abd7c4534c91715e4f6a6d4f504a8",
+    "dhash": "9d9ceecedefef5e9",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/f566861b9a088c2a283e2b9e1813e24ead32d330.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (239).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f566861b9a088c2a283e2b9e1813e24ead32d330",
+    "pixel_sha": "c7d9f5f4651369fd2b903478c84427c283ffcc83b6cea5928719f2c646318167",
+    "dhash": "acec99342a6e6cf4",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/0e45564a220bc2f57c83561bc3cd53110c008dcc.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (19).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "0e45564a220bc2f57c83561bc3cd53110c008dcc",
+    "pixel_sha": "16de4710cbd26abb302587fcea5d13e63288817332d33c0cf0ea45655e5dd097",
+    "dhash": "0fab9bb8b9a3a623",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/9e3d0a637bc506d1ef4fa9c8bdfd25f303acc16d.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (156).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "9e3d0a637bc506d1ef4fa9c8bdfd25f303acc16d",
+    "pixel_sha": "0e7f816b3e092ee0a43d9d2614fe1c2fd0f37cb922c18f3e592d57db1c5dde5d",
+    "dhash": "dc94262935170e06",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/4b27b47702c5380b7d47b38a131e389a303a1aff.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (198).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "4b27b47702c5380b7d47b38a131e389a303a1aff",
+    "pixel_sha": "0dede23197886a93ac051fa653d765cdaff5e4540a1511c546c6f33bd0d3f9b8",
+    "dhash": "070d183434180909",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/2615e55dae21fe3a1638d4c5d2d40d072f905fd5.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (339).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "2615e55dae21fe3a1638d4c5d2d40d072f905fd5",
+    "pixel_sha": "77ed3859376199158a6e1e05d0b5657ce2d24fef414abe536f8ca22d5c89006a",
+    "dhash": "050f1e0f2f1687e0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/c4c3125baaee680fb6d905a85167498424e1ac25.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (364).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c4c3125baaee680fb6d905a85167498424e1ac25",
+    "pixel_sha": "07819918ff9d86506a72e3b54498c6d65fb1828671e98b38a69a4304bc28b66a",
+    "dhash": "0444061e8e060200",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/8005cc5f8de161dfb6187275b5ac00c3346da0a5.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (23).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8005cc5f8de161dfb6187275b5ac00c3346da0a5",
+    "pixel_sha": "3dad129227d13775eb355f0f40498fd521c842637d4f3f9c61ea11b5ba70966e",
+    "dhash": "a6ce48306a4460b0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/833bd8c4c795a05cf449f4b6d5a32066f3159f42.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (380).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "833bd8c4c795a05cf449f4b6d5a32066f3159f42",
+    "pixel_sha": "c0a74976d04a5333cc4d73d6b72c80a25ae5b9834f44644dc91a43de3fcddec7",
+    "dhash": "9f97e3cb19397d25",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/63692f2b71536d1a55b0fc4fdc08750ce88ddf68.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (327).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "63692f2b71536d1a55b0fc4fdc08750ce88ddf68",
+    "pixel_sha": "65c20b9e4354447a51797cb8a1af9ca7f8ebe1eab2b49cf95fa14f90e8989e77",
+    "dhash": "4e870d050d8f8eec",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/e9bdd445a313ed743e1fdac6c5f63e3f4625fdef.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (336).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "e9bdd445a313ed743e1fdac6c5f63e3f4625fdef",
+    "pixel_sha": "406dff041238cc4f8c5fda34401aa361fc8559660239a8ebbe1bc048cf250085",
+    "dhash": "1e1a3a38398c4c00",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/878d44b33a5091a48514391032de59057d7b2af8.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (7).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "878d44b33a5091a48514391032de59057d7b2af8",
+    "pixel_sha": "f7e73bf03d1759fe0f6f9fdcc71a7239a191fd2f0bfc7b8eecfbb8d79b880297",
+    "dhash": "ecea6667e7e363d2",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/506c059d0bb73fc7153c42c93b6bf7dcc8cc4385.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (318).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "506c059d0bb73fc7153c42c93b6bf7dcc8cc4385",
+    "pixel_sha": "a91a5bce73f02170dfa3f8f2a31c3c357f184dca95925ae76f419b9566cf5ad1",
+    "dhash": "cc8e9f9f959fcee0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/8ad533e590d1fafffe562dd4710d299c36118838.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (216).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8ad533e590d1fafffe562dd4710d299c36118838",
+    "pixel_sha": "1e55e11894a31b6ca0eea10ccfbcdc3e1fe9b02325df8290f29acb5f6e95f56a",
+    "dhash": "3b63c9dcdc39391b",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/84ce70b88c6921ea76d64880fef5c65e88bc83f8.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (25).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "84ce70b88c6921ea76d64880fef5c65e88bc83f8",
+    "pixel_sha": "421fef80d4fb35e8aa7c207050929b8b36b2408aa15ef22988176c85df4f48c7",
+    "dhash": "d393a27a33795898",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/adb7d909568f40130b22bc156f9595a2423b9987.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (405).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "adb7d909568f40130b22bc156f9595a2423b9987",
+    "pixel_sha": "c612f2e8c2131ce218b557b567a58ecbc951993d6dc673b068518faea657c8db",
+    "dhash": "e4e1d07023232804",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/a34cc4ec3d08fe9efeb0cd0acb8fef9550c32dc6.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (1).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a34cc4ec3d08fe9efeb0cd0acb8fef9550c32dc6",
+    "pixel_sha": "015a718a7664ec201e78b54d198c2b420eb5fc2145435b1e258f56e49349e148",
+    "dhash": "a184ecee2c3c6c25",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/6964cd16b69f8c5889a1faae4a3cfe47472db3b8.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (5).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6964cd16b69f8c5889a1faae4a3cfe47472db3b8",
+    "pixel_sha": "f85a774c470eac7604792dbef51f4800dbbbd18756f3da9dde4e76911c683fae",
+    "dhash": "e72727276636b8d8",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/087a85c286c670bf4f1d0434f140d2043ca846ca.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (65).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "087a85c286c670bf4f1d0434f140d2043ca846ca",
+    "pixel_sha": "6ee164fcaa0ded44f8555cc42684f4971c18e23f6cf168845cc6e34ee9224f90",
+    "dhash": "656696f05c56d2f5",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/f8e95881b8d4a1e86d21863ddbf8073c9bcf5408.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (89).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "f8e95881b8d4a1e86d21863ddbf8073c9bcf5408",
+    "pixel_sha": "ceaebe78b14bb6d5033669c476bced9bc4942d0bb907f0af42f10912814b9fb7",
+    "dhash": "6d3c305415d18313",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/c22e2b7fa029142049a0e30ebbbdce8857ee762e.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (387).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c22e2b7fa029142049a0e30ebbbdce8857ee762e",
+    "pixel_sha": "c6e27cddf1006da84c8fb13e60080900f2775edc147d800fb8e81137c5acc15a",
+    "dhash": "e141c39345455f37",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/833067edaf2b10d29f0fc20fb8f62401b4245eaf.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (404).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "833067edaf2b10d29f0fc20fb8f62401b4245eaf",
+    "pixel_sha": "bbe647fb7efd5219a7e9decb7840a6ba9c9215ccdf414740f2ef7257582b0579",
+    "dhash": "1e182dde8e2ccc2f",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/c815f2ad3314235a461b03f763a124a61fb6532f.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (202).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c815f2ad3314235a461b03f763a124a61fb6532f",
+    "pixel_sha": "e65872f0dd7134cfe57cea8c29d9693bb4e126eddf66f677d8305ba719f6becc",
+    "dhash": "5a1e767c3c9e38b0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/809f04641cab1e089ddcb44010d230e450d118da.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (293).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "809f04641cab1e089ddcb44010d230e450d118da",
+    "pixel_sha": "4d1139389a7ef0949452d0258bc2b52bf0137a09f8219efa1fe7f2b1ed5999e4",
+    "dhash": "cdfcf9fcf574cdc6",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/1b90cc987342980bd9b820bba5db923ee4df4fa0.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (313).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1b90cc987342980bd9b820bba5db923ee4df4fa0",
+    "pixel_sha": "3e08709a0a821efa656ebba85e1713853c45810e2bbdb8a279af287b4b161505",
+    "dhash": "0c0e9b2f0e8e8ce0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/bf74f04c7cd29e65442ecb7db5de2b13afcd42ec.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (210).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "bf74f04c7cd29e65442ecb7db5de2b13afcd42ec",
+    "pixel_sha": "3a6dff1e3c45304fd042969a78e3892b2237d89b38f35d7348390ae5cf571aa8",
+    "dhash": "8db972fe9c8cb254",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/8c546d89b82da90228ba8d950d2e462e0f62d713.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (188).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8c546d89b82da90228ba8d950d2e462e0f62d713",
+    "pixel_sha": "0cf5a46b06b1ea58e95c6f6f32a720f7587ecf0415373238b9f798dbc7d88f07",
+    "dhash": "0661f0e4e4647112",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/827accc19d488b6b7f9ea28acf17235a10e6b30b.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (383).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "827accc19d488b6b7f9ea28acf17235a10e6b30b",
+    "pixel_sha": "e406c384edd50060dcba63b93bb11066fb4c678c93b8603d5ef0c559826a0488",
+    "dhash": "d179d2c2c9993567",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/c09fbd68690c0d14ce452937a40bb9ed58e1f1a0.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (251).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "c09fbd68690c0d14ce452937a40bb9ed58e1f1a0",
+    "pixel_sha": "6e48209def994be3835fb4060841286f8a9e3a1e473cbc6ec12a27bfe3ca4968",
+    "dhash": "93dd4c69d1fce453",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/15eda47ff70575ffaf7d04514d9970b4b7b26bc1.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (63).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "15eda47ff70575ffaf7d04514d9970b4b7b26bc1",
+    "pixel_sha": "e276a231afedd0a17ce9eb07408255e29625756a1fd165e73c6cf79061ae5ee5",
+    "dhash": "6c5eddb5f4c86b9a",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/8adb1135e9a5f20f4d596cafb7a39dc6312999f9.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (302).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "8adb1135e9a5f20f4d596cafb7a39dc6312999f9",
+    "pixel_sha": "b9f5a7bd13e24bbc36eac0bf1aee4a451db9aa0b84c087423fcba3cc072f681d",
+    "dhash": "0b9f1f3d3f9ac480",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/1dc35f7737cbc82794cae7252ada60c6b7839d31.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (276).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "1dc35f7737cbc82794cae7252ada60c6b7839d31",
+    "pixel_sha": "c0357ba7fd16182302fc2fb82fbb56f8c287d19c8f6e47c71d08fb73470f0e67",
+    "dhash": "46ce6a7cfeddcbef",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/653080c12510b0284412de8989617f5879f44734.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (309).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "653080c12510b0284412de8989617f5879f44734",
+    "pixel_sha": "2b3c808c38eccfb3aaab3ebf18ada93936baf8550c3b14896e038b44e7dad142",
+    "dhash": "cfcf9f8d9dceecb0",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/5b100f75ebba8ac7a2ccaa166567d37196348e3c.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (42).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "5b100f75ebba8ac7a2ccaa166567d37196348e3c",
+    "pixel_sha": "aaadc976023372d032b1d13610e76c2341830c32ff2057036f31eb2e4af02ba8",
+    "dhash": "e1c1518a666c7d97",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/cebc3a9d841edbe969341610fb51ddc7e4729e92.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (267).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "cebc3a9d841edbe969341610fb51ddc7e4729e92",
+    "pixel_sha": "3f07383c8a760cd203f1a4c56338318c7f3fc9884c1e317dd53fc78c433d631a",
+    "dhash": "889a1644e052d494",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/6ac3fb40aa79681a8f7f2ff5a14e7a1d4a4e10f9.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (361).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "6ac3fb40aa79681a8f7f2ff5a14e7a1d4a4e10f9",
+    "pixel_sha": "107caaf0712013e5979d5aa9f182d4cb0b1c9037c1f6db41a2cd814fa1446794",
+    "dhash": "0d0c0e0f011f4ea4",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/a4c0827542de799b231c9613061c7898f4c1f953.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (253).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "a4c0827542de799b231c9613061c7898f4c1f953",
+    "pixel_sha": "7da3616b3a7efe2cfcd9cdc24ef14ccc65c50431dd759834c1997b0117a1653b",
+    "dhash": "652dba2e26384e86",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/754b84d92aae503674c7a54a65c631241c20cd0f.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (74).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "754b84d92aae503674c7a54a65c631241c20cd0f",
+    "pixel_sha": "f695955dbcf62aa4d7e4f15580a268376a2e3683f7c284f2bcde520c3cf82ed2",
+    "dhash": "9c3c2002069c55e4",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/20335d754c4f17188803992bba6bc66c61d8b846.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (187).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "20335d754c4f17188803992bba6bc66c61d8b846",
+    "pixel_sha": "cf934be772af8cf2c535889a879b89bc018c046801d75a3a0f1df1f4de6d4a61",
+    "dhash": "0307316969310301",
+    "split": "train"
+  },
+  {
+    "path": "alternaria_leaf_spot/365f95a84616b4a1b5b0d2d2c8db6d09388c1286.jpg",
+    "label": "alternaria_leaf_spot",
+    "source_path": "Alternaria leaf spot/Alternaria leaf spot (415).jpg",
+    "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "blob_sha": "365f95a84616b4a1b5b0d2d2c8db6d09388c1286",
+    "pixel_sha": "20a2741fc64bb048f55df02689a570c95b29792b05dffb766804776168d432c8",
+    "dhash": "0d0c0e2e1c3f87c4",
+    "split": "train"
+  }
+]

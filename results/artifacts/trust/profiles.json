@@ -1,0 +1,66 @@
+{
+  "efficientnet_b0": {
+    "healthy": {
+      "correct": 15,
+      "predicted": 17,
+      "trust": 0.8421052631578947
+    },
+    "black_rot": {
+      "correct": 15,
+      "predicted": 18,
+      "trust": 0.8
+    },
+    "rust": {
+      "correct": 13,
+      "predicted": 14,
+      "trust": 0.875
+    },
+    "scab": {
+      "correct": 13,
+      "predicted": 13,
+      "trust": 0.9333333333333333
+    },
+    "powdery_mildew": {
+      "correct": 15,
+      "predicted": 15,
+      "trust": 0.9411764705882353
+    },
+    "alternaria_leaf_spot": {
+      "correct": 13,
+      "predicted": 13,
+      "trust": 0.9333333333333333
+    }
+  },
+  "resnet18": {
+    "healthy": {
+      "correct": 14,
+      "predicted": 22,
+      "trust": 0.625
+    },
+    "black_rot": {
+      "correct": 12,
+      "predicted": 14,
+      "trust": 0.8125
+    },
+    "rust": {
+      "correct": 9,
+      "predicted": 10,
+      "trust": 0.8333333333333334
+    },
+    "scab": {
+      "correct": 10,
+      "predicted": 12,
+      "trust": 0.7857142857142857
+    },
+    "powdery_mildew": {
+      "correct": 14,
+      "predicted": 17,
+      "trust": 0.7894736842105263
+    },
+    "alternaria_leaf_spot": {
+      "correct": 14,
+      "predicted": 15,
+      "trust": 0.8823529411764706
+    }
+  }
+}

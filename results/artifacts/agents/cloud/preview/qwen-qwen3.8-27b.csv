@@ -1,0 +1,2 @@
+path,split,true_label,predicted_label,confidence,probabilities,rationale
+healthy/b5664dd262240d90d018cc273eff329e3e8bf3d9.jpg,validation,healthy,healthy,0.85,"{""healthy"": 0.85, ""black_rot"": 0.05, ""rust"": 0.02, ""scab"": 0.01, ""powdery_mildew"": 0.02, ""alternaria_leaf_spot"": 0.05}","The apple leaf appears healthy with no visible signs of disease such as spots, discoloration, or lesions."

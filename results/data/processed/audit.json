@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "source_rows": 600,
+  "removed": {
+    "exact_duplicates": 0,
+    "near_duplicates_or_conflicts": 2
+  },
+  "counts": {
+    "train": {
+      "healthy": 70,
+      "black_rot": 70,
+      "rust": 68,
+      "scab": 70,
+      "powdery_mildew": 70,
+      "alternaria_leaf_spot": 70
+    },
+    "validation": {
+      "healthy": 15,
+      "black_rot": 15,
+      "rust": 15,
+      "scab": 15,
+      "powdery_mildew": 15,
+      "alternaria_leaf_spot": 15
+    },
+    "test": {
+      "healthy": 15,
+      "black_rot": 15,
+      "rust": 15,
+      "scab": 15,
+      "powdery_mildew": 15,
+      "alternaria_leaf_spot": 15
+    }
+  }
+}

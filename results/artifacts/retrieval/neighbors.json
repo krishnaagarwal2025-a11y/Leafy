@@ -1,0 +1,5762 @@
+[
+  {
+    "path": "healthy/34e38d75a90a9fad7962a9401dd650e639fd7bcc.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/8647884bed5d9a463d817982b52f930eb285742b.jpg",
+        "label": "healthy",
+        "similarity": 0.971627414226532
+      },
+      {
+        "path": "healthy/f9b1d03f44bfcea1c15bafd1b169c73850aa770c.jpg",
+        "label": "healthy",
+        "similarity": 0.9651715755462646
+      },
+      {
+        "path": "healthy/f991acd0c5625fde7f304df8ffd65c5090242691.jpg",
+        "label": "healthy",
+        "similarity": 0.9594323039054871
+      },
+      {
+        "path": "healthy/b36fa4773e996a53a82a47e50fcfc5cc08e8fc7f.jpg",
+        "label": "healthy",
+        "similarity": 0.9513741135597229
+      },
+      {
+        "path": "healthy/366c3d2edf948890aeda8b2cdaee089c4ebd3f36.jpg",
+        "label": "healthy",
+        "similarity": 0.9485965967178345
+      }
+    ]
+  },
+  {
+    "path": "healthy/762675df6dc1c17a833c2434e0089ab39afa44d8.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/dfd7ff108362500003cf95defcb5463afd4189e5.jpg",
+        "label": "healthy",
+        "similarity": 0.9751054048538208
+      },
+      {
+        "path": "healthy/2fe56b774cf7fcbc1b14cfafbdaf3192346ea10b.jpg",
+        "label": "healthy",
+        "similarity": 0.9738536477088928
+      },
+      {
+        "path": "healthy/1993daad623328f00847a9befc3d00f03d35cd1b.jpg",
+        "label": "healthy",
+        "similarity": 0.9692468643188477
+      },
+      {
+        "path": "healthy/f991acd0c5625fde7f304df8ffd65c5090242691.jpg",
+        "label": "healthy",
+        "similarity": 0.9683191776275635
+      },
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9648927450180054
+      }
+    ]
+  },
+  {
+    "path": "healthy/7daf6e600ae77784038533861b6e346376514054.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/feac9badfb21880fd5b39a3926a680bdd998f258.jpg",
+        "label": "healthy",
+        "similarity": 0.9763463139533997
+      },
+      {
+        "path": "healthy/390830367b0c6b2dda96975379629859d04489bd.jpg",
+        "label": "healthy",
+        "similarity": 0.9671053886413574
+      },
+      {
+        "path": "healthy/60075d67338689ea3450213bf748830d4f45c1a2.jpg",
+        "label": "healthy",
+        "similarity": 0.9668567776679993
+      },
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9668545126914978
+      },
+      {
+        "path": "healthy/dc3a64802436b1eeaa765b83b6235d7e46f26ccf.jpg",
+        "label": "healthy",
+        "similarity": 0.96652752161026
+      }
+    ]
+  },
+  {
+    "path": "healthy/eb1bf397fc5a4bc6d09270c97e0d55fd1310b85b.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/46f3ef90875130a6232f5f5427dd77e39bf2e20a.jpg",
+        "label": "healthy",
+        "similarity": 0.9459931254386902
+      },
+      {
+        "path": "healthy/135a0b8e31f271c1c038987d2e8b9bd29bf9ff75.jpg",
+        "label": "healthy",
+        "similarity": 0.9446397423744202
+      },
+      {
+        "path": "healthy/840cee2eec7bde7a385de77f7be250739ed8f929.jpg",
+        "label": "healthy",
+        "similarity": 0.9410678148269653
+      },
+      {
+        "path": "healthy/2e1612fc4943a183cbd25747d0b9cd5927b661b5.jpg",
+        "label": "healthy",
+        "similarity": 0.939471423625946
+      },
+      {
+        "path": "healthy/67ea9380b16dc3c85529bd09c31388eaf68cead6.jpg",
+        "label": "healthy",
+        "similarity": 0.9388836026191711
+      }
+    ]
+  },
+  {
+    "path": "healthy/57c366d576b5d37f89cd0f517099b12fdeb6afd2.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9619072079658508
+      },
+      {
+        "path": "healthy/1993daad623328f00847a9befc3d00f03d35cd1b.jpg",
+        "label": "healthy",
+        "similarity": 0.9554754495620728
+      },
+      {
+        "path": "healthy/60075d67338689ea3450213bf748830d4f45c1a2.jpg",
+        "label": "healthy",
+        "similarity": 0.9500243067741394
+      },
+      {
+        "path": "healthy/dfd7ff108362500003cf95defcb5463afd4189e5.jpg",
+        "label": "healthy",
+        "similarity": 0.9486784934997559
+      },
+      {
+        "path": "healthy/95da14f2854d5460f0f4eb57e4b865e1cbff2f7c.jpg",
+        "label": "healthy",
+        "similarity": 0.9458443522453308
+      }
+    ]
+  },
+  {
+    "path": "healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/86c40456a9ee2df334df33987f3b94be4250e3a6.jpg",
+        "label": "healthy",
+        "similarity": 0.9438667297363281
+      },
+      {
+        "path": "healthy/16bea22ae44ad6d7c354c91a6550d014c029015f.jpg",
+        "label": "healthy",
+        "similarity": 0.9397344589233398
+      },
+      {
+        "path": "healthy/dd31f86e78e0f1118cb65d9c08eabc278a7ff726.jpg",
+        "label": "healthy",
+        "similarity": 0.9334829449653625
+      },
+      {
+        "path": "healthy/1c709620e0f80d2428c35e08467405db96c6968a.jpg",
+        "label": "healthy",
+        "similarity": 0.9293180108070374
+      },
+      {
+        "path": "healthy/d3ae245bcbae58b465c3c483586b983e6b255331.jpg",
+        "label": "healthy",
+        "similarity": 0.9265739917755127
+      }
+    ]
+  },
+  {
+    "path": "healthy/b935a1fb3781df9ca21af23b1131fef14879c276.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/3186e1c8642d6d5c3667147c22615e82a900bbed.jpg",
+        "label": "healthy",
+        "similarity": 0.9764716029167175
+      },
+      {
+        "path": "healthy/feac9badfb21880fd5b39a3926a680bdd998f258.jpg",
+        "label": "healthy",
+        "similarity": 0.9741107225418091
+      },
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9687460660934448
+      },
+      {
+        "path": "healthy/222ccf87e45642347272339d29f54cfaad931ab9.jpg",
+        "label": "healthy",
+        "similarity": 0.9681625962257385
+      },
+      {
+        "path": "healthy/f618d48c63cb6ddd8c97e8aa652171e64668397c.jpg",
+        "label": "healthy",
+        "similarity": 0.9659523367881775
+      }
+    ]
+  },
+  {
+    "path": "healthy/854b200e3381e37ddd8c6a1a962234fd7c696837.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/f9b1d03f44bfcea1c15bafd1b169c73850aa770c.jpg",
+        "label": "healthy",
+        "similarity": 0.9767977595329285
+      },
+      {
+        "path": "healthy/a73df136cec4f55620b177014711f1268441ac53.jpg",
+        "label": "healthy",
+        "similarity": 0.9706963896751404
+      },
+      {
+        "path": "healthy/23ec58336a48059c4a547751ab9941324c5034e1.jpg",
+        "label": "healthy",
+        "similarity": 0.9703415632247925
+      },
+      {
+        "path": "healthy/dc3a64802436b1eeaa765b83b6235d7e46f26ccf.jpg",
+        "label": "healthy",
+        "similarity": 0.9703378677368164
+      },
+      {
+        "path": "healthy/222ccf87e45642347272339d29f54cfaad931ab9.jpg",
+        "label": "healthy",
+        "similarity": 0.9694842100143433
+      }
+    ]
+  },
+  {
+    "path": "healthy/983182cfe5874c8f9de0d6cba97daeaedf179b7c.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/9c3d8b5783d8b6d6898a911de7b25f7373645ab7.jpg",
+        "label": "healthy",
+        "similarity": 0.9587845802307129
+      },
+      {
+        "path": "healthy/135a0b8e31f271c1c038987d2e8b9bd29bf9ff75.jpg",
+        "label": "healthy",
+        "similarity": 0.9545239210128784
+      },
+      {
+        "path": "healthy/2d39d4902b78c38fff2e2cafa9135b3c3d0150fb.jpg",
+        "label": "healthy",
+        "similarity": 0.948611319065094
+      },
+      {
+        "path": "healthy/c00b912dde735fa84d9a37e36777698116852f69.jpg",
+        "label": "healthy",
+        "similarity": 0.9452863931655884
+      },
+      {
+        "path": "healthy/dd31f86e78e0f1118cb65d9c08eabc278a7ff726.jpg",
+        "label": "healthy",
+        "similarity": 0.9388408064842224
+      }
+    ]
+  },
+  {
+    "path": "healthy/e1c6d21c7fd3faef68de192b124a9e39cf67d995.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/8305cff580af2bee021b7897c3fcf81e81b52485.jpg",
+        "label": "healthy",
+        "similarity": 0.9352939128875732
+      },
+      {
+        "path": "healthy/135a0b8e31f271c1c038987d2e8b9bd29bf9ff75.jpg",
+        "label": "healthy",
+        "similarity": 0.9156069755554199
+      },
+      {
+        "path": "healthy/16bea22ae44ad6d7c354c91a6550d014c029015f.jpg",
+        "label": "healthy",
+        "similarity": 0.9147771596908569
+      },
+      {
+        "path": "healthy/2e1612fc4943a183cbd25747d0b9cd5927b661b5.jpg",
+        "label": "healthy",
+        "similarity": 0.9091429710388184
+      },
+      {
+        "path": "healthy/2d39d4902b78c38fff2e2cafa9135b3c3d0150fb.jpg",
+        "label": "healthy",
+        "similarity": 0.9033408761024475
+      }
+    ]
+  },
+  {
+    "path": "healthy/36f14445cbfb5a210ffed5ce41615a96cc1327a0.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/3d72fdbe2b978f3bcf5b7b5b80e1913a5c4143e2.jpg",
+        "label": "healthy",
+        "similarity": 0.9707515239715576
+      },
+      {
+        "path": "healthy/f4508dd9ffa9b59fe0b2b85a23a5b5863276c2c8.jpg",
+        "label": "healthy",
+        "similarity": 0.9623539447784424
+      },
+      {
+        "path": "healthy/1c709620e0f80d2428c35e08467405db96c6968a.jpg",
+        "label": "healthy",
+        "similarity": 0.9621538519859314
+      },
+      {
+        "path": "healthy/840cee2eec7bde7a385de77f7be250739ed8f929.jpg",
+        "label": "healthy",
+        "similarity": 0.9587861895561218
+      },
+      {
+        "path": "healthy/83e48fac5273045166fd7b30480ef20107fbd9d1.jpg",
+        "label": "healthy",
+        "similarity": 0.9583230018615723
+      }
+    ]
+  },
+  {
+    "path": "healthy/23607d90da8ea0be80dcb059cd3835b765fec65c.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/fa8ce7ac28a4c42a9d15749244223e37fb44843c.jpg",
+        "label": "healthy",
+        "similarity": 0.9574218392372131
+      },
+      {
+        "path": "healthy/dfd7ff108362500003cf95defcb5463afd4189e5.jpg",
+        "label": "healthy",
+        "similarity": 0.9511265158653259
+      },
+      {
+        "path": "healthy/1182614995ce8ec605267475949601bc0cdcc57e.jpg",
+        "label": "healthy",
+        "similarity": 0.9492601752281189
+      },
+      {
+        "path": "healthy/bdab9976400f6a7857a3e979d6e210891ca22c5f.jpg",
+        "label": "healthy",
+        "similarity": 0.9484489560127258
+      },
+      {
+        "path": "healthy/41c268d13fae22fa14959e0a3fddcd8a8713f680.jpg",
+        "label": "healthy",
+        "similarity": 0.946434497833252
+      }
+    ]
+  },
+  {
+    "path": "healthy/fed04e3d6a1d74f75477b6278a4b83d894209dcb.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/b82d1f4ff99929323d9c5589363c26dac1e22b92.jpg",
+        "label": "healthy",
+        "similarity": 0.9671164751052856
+      },
+      {
+        "path": "healthy/40abb6c0954da9166182830c98ba6dbfbd3f510a.jpg",
+        "label": "healthy",
+        "similarity": 0.965320348739624
+      },
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9645592570304871
+      },
+      {
+        "path": "healthy/903dbadf3923c7cc208f412964b578e476a08019.jpg",
+        "label": "healthy",
+        "similarity": 0.9619719982147217
+      },
+      {
+        "path": "healthy/f991acd0c5625fde7f304df8ffd65c5090242691.jpg",
+        "label": "healthy",
+        "similarity": 0.9616395235061646
+      }
+    ]
+  },
+  {
+    "path": "healthy/57fc4790b06c6a736e820ac1e99e9eee743658ea.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/40abb6c0954da9166182830c98ba6dbfbd3f510a.jpg",
+        "label": "healthy",
+        "similarity": 0.96247398853302
+      },
+      {
+        "path": "healthy/bdab9976400f6a7857a3e979d6e210891ca22c5f.jpg",
+        "label": "healthy",
+        "similarity": 0.9607992172241211
+      },
+      {
+        "path": "healthy/8647884bed5d9a463d817982b52f930eb285742b.jpg",
+        "label": "healthy",
+        "similarity": 0.9581190943717957
+      },
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9569637775421143
+      },
+      {
+        "path": "healthy/b82d1f4ff99929323d9c5589363c26dac1e22b92.jpg",
+        "label": "healthy",
+        "similarity": 0.9558948874473572
+      }
+    ]
+  },
+  {
+    "path": "healthy/c8059a2f016ebeb973f3bde736faffc0f5f41e32.jpg",
+    "split": "test",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/8647884bed5d9a463d817982b52f930eb285742b.jpg",
+        "label": "healthy",
+        "similarity": 0.9807597398757935
+      },
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9790213704109192
+      },
+      {
+        "path": "healthy/f9b1d03f44bfcea1c15bafd1b169c73850aa770c.jpg",
+        "label": "healthy",
+        "similarity": 0.976621150970459
+      },
+      {
+        "path": "healthy/390830367b0c6b2dda96975379629859d04489bd.jpg",
+        "label": "healthy",
+        "similarity": 0.9715980887413025
+      },
+      {
+        "path": "healthy/4f2a7fc14ea1636d8b20ad2c4bd2a2e615b7762a.jpg",
+        "label": "healthy",
+        "similarity": 0.9714913368225098
+      }
+    ]
+  },
+  {
+    "path": "healthy/b5664dd262240d90d018cc273eff329e3e8bf3d9.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/fd52a33b0858a3925073dceb2ed141a3d3720bbe.jpg",
+        "label": "healthy",
+        "similarity": 0.9513578414916992
+      },
+      {
+        "path": "healthy/13310d29290efe204d1c7e48818526540cd2c2a9.jpg",
+        "label": "healthy",
+        "similarity": 0.9497997164726257
+      },
+      {
+        "path": "healthy/86c40456a9ee2df334df33987f3b94be4250e3a6.jpg",
+        "label": "healthy",
+        "similarity": 0.9479403495788574
+      },
+      {
+        "path": "healthy/1c709620e0f80d2428c35e08467405db96c6968a.jpg",
+        "label": "healthy",
+        "similarity": 0.9429896473884583
+      },
+      {
+        "path": "healthy/83e48fac5273045166fd7b30480ef20107fbd9d1.jpg",
+        "label": "healthy",
+        "similarity": 0.9389289617538452
+      }
+    ]
+  },
+  {
+    "path": "healthy/df05c282ce1f6b5b27ec05dd2b4c63cdb0079e3d.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/dd31f86e78e0f1118cb65d9c08eabc278a7ff726.jpg",
+        "label": "healthy",
+        "similarity": 0.9514411687850952
+      },
+      {
+        "path": "healthy/3d72fdbe2b978f3bcf5b7b5b80e1913a5c4143e2.jpg",
+        "label": "healthy",
+        "similarity": 0.944425106048584
+      },
+      {
+        "path": "healthy/83e48fac5273045166fd7b30480ef20107fbd9d1.jpg",
+        "label": "healthy",
+        "similarity": 0.938371479511261
+      },
+      {
+        "path": "healthy/1c709620e0f80d2428c35e08467405db96c6968a.jpg",
+        "label": "healthy",
+        "similarity": 0.93834388256073
+      },
+      {
+        "path": "healthy/67ea9380b16dc3c85529bd09c31388eaf68cead6.jpg",
+        "label": "healthy",
+        "similarity": 0.9358651638031006
+      }
+    ]
+  },
+  {
+    "path": "healthy/447327b13d7de61d3e3f06b72d81f5df82f61d0d.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/feac9badfb21880fd5b39a3926a680bdd998f258.jpg",
+        "label": "healthy",
+        "similarity": 0.9733061790466309
+      },
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9646862745285034
+      },
+      {
+        "path": "healthy/f618d48c63cb6ddd8c97e8aa652171e64668397c.jpg",
+        "label": "healthy",
+        "similarity": 0.9645678400993347
+      },
+      {
+        "path": "healthy/903dbadf3923c7cc208f412964b578e476a08019.jpg",
+        "label": "healthy",
+        "similarity": 0.9585397243499756
+      },
+      {
+        "path": "healthy/1993daad623328f00847a9befc3d00f03d35cd1b.jpg",
+        "label": "healthy",
+        "similarity": 0.9581035375595093
+      }
+    ]
+  },
+  {
+    "path": "healthy/b0ade1e95f852de3c3446beac1b94dc7207a1ad4.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/46f3ef90875130a6232f5f5427dd77e39bf2e20a.jpg",
+        "label": "healthy",
+        "similarity": 0.9363527297973633
+      },
+      {
+        "path": "healthy/16bea22ae44ad6d7c354c91a6550d014c029015f.jpg",
+        "label": "healthy",
+        "similarity": 0.9316706657409668
+      },
+      {
+        "path": "healthy/f4508dd9ffa9b59fe0b2b85a23a5b5863276c2c8.jpg",
+        "label": "healthy",
+        "similarity": 0.929847776889801
+      },
+      {
+        "path": "healthy/0014d27a237ab87a98fd835e85cc02eeb7857b6c.jpg",
+        "label": "healthy",
+        "similarity": 0.9287206530570984
+      },
+      {
+        "path": "healthy/2e1612fc4943a183cbd25747d0b9cd5927b661b5.jpg",
+        "label": "healthy",
+        "similarity": 0.9286977052688599
+      }
+    ]
+  },
+  {
+    "path": "healthy/06da8ec2506ad8228db0b2c606f35ff7b361f06e.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.975608766078949
+      },
+      {
+        "path": "healthy/feac9badfb21880fd5b39a3926a680bdd998f258.jpg",
+        "label": "healthy",
+        "similarity": 0.9746310114860535
+      },
+      {
+        "path": "healthy/1993daad623328f00847a9befc3d00f03d35cd1b.jpg",
+        "label": "healthy",
+        "similarity": 0.9731253981590271
+      },
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9730252027511597
+      },
+      {
+        "path": "healthy/390830367b0c6b2dda96975379629859d04489bd.jpg",
+        "label": "healthy",
+        "similarity": 0.9701899290084839
+      }
+    ]
+  },
+  {
+    "path": "healthy/979168ec217da0acd3dfddd23bcb7619d1940fcf.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/222ccf87e45642347272339d29f54cfaad931ab9.jpg",
+        "label": "healthy",
+        "similarity": 0.974315345287323
+      },
+      {
+        "path": "healthy/090e7e32c961fc3255635598a37408c24831150f.jpg",
+        "label": "healthy",
+        "similarity": 0.9701124429702759
+      },
+      {
+        "path": "healthy/a73df136cec4f55620b177014711f1268441ac53.jpg",
+        "label": "healthy",
+        "similarity": 0.9695020914077759
+      },
+      {
+        "path": "healthy/23ec58336a48059c4a547751ab9941324c5034e1.jpg",
+        "label": "healthy",
+        "similarity": 0.9621369242668152
+      },
+      {
+        "path": "healthy/390830367b0c6b2dda96975379629859d04489bd.jpg",
+        "label": "healthy",
+        "similarity": 0.9594510197639465
+      }
+    ]
+  },
+  {
+    "path": "healthy/e38d5d751a06046f75be6424bfc83b2939b2c93b.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/3186e1c8642d6d5c3667147c22615e82a900bbed.jpg",
+        "label": "healthy",
+        "similarity": 0.9632254838943481
+      },
+      {
+        "path": "healthy/feac9badfb21880fd5b39a3926a680bdd998f258.jpg",
+        "label": "healthy",
+        "similarity": 0.9585336446762085
+      },
+      {
+        "path": "healthy/f618d48c63cb6ddd8c97e8aa652171e64668397c.jpg",
+        "label": "healthy",
+        "similarity": 0.9584968090057373
+      },
+      {
+        "path": "healthy/a81fffc2acca453285f2e589a0ba1b41ba076311.jpg",
+        "label": "healthy",
+        "similarity": 0.9577845931053162
+      },
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9570138454437256
+      }
+    ]
+  },
+  {
+    "path": "healthy/5f637f8487d764878df51da792ac99f0b3536ab5.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/feac9badfb21880fd5b39a3926a680bdd998f258.jpg",
+        "label": "healthy",
+        "similarity": 0.975402295589447
+      },
+      {
+        "path": "healthy/f618d48c63cb6ddd8c97e8aa652171e64668397c.jpg",
+        "label": "healthy",
+        "similarity": 0.9735445976257324
+      },
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9701064825057983
+      },
+      {
+        "path": "healthy/1993daad623328f00847a9befc3d00f03d35cd1b.jpg",
+        "label": "healthy",
+        "similarity": 0.9699630737304688
+      },
+      {
+        "path": "healthy/dfd7ff108362500003cf95defcb5463afd4189e5.jpg",
+        "label": "healthy",
+        "similarity": 0.9691265821456909
+      }
+    ]
+  },
+  {
+    "path": "healthy/ee4768641a08b2420523fafa0c0c927fcf586c25.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/bdab9976400f6a7857a3e979d6e210891ca22c5f.jpg",
+        "label": "healthy",
+        "similarity": 0.9508562088012695
+      },
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9495763778686523
+      },
+      {
+        "path": "healthy/135a0b8e31f271c1c038987d2e8b9bd29bf9ff75.jpg",
+        "label": "healthy",
+        "similarity": 0.9485280513763428
+      },
+      {
+        "path": "healthy/b82d1f4ff99929323d9c5589363c26dac1e22b92.jpg",
+        "label": "healthy",
+        "similarity": 0.9482349157333374
+      },
+      {
+        "path": "healthy/366c3d2edf948890aeda8b2cdaee089c4ebd3f36.jpg",
+        "label": "healthy",
+        "similarity": 0.9457250833511353
+      }
+    ]
+  },
+  {
+    "path": "healthy/608aca4c6603a29c41c953f5b9287b8d63fe35e4.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9693930745124817
+      },
+      {
+        "path": "healthy/bdab9976400f6a7857a3e979d6e210891ca22c5f.jpg",
+        "label": "healthy",
+        "similarity": 0.9682803750038147
+      },
+      {
+        "path": "healthy/1182614995ce8ec605267475949601bc0cdcc57e.jpg",
+        "label": "healthy",
+        "similarity": 0.968180775642395
+      },
+      {
+        "path": "healthy/f9b1d03f44bfcea1c15bafd1b169c73850aa770c.jpg",
+        "label": "healthy",
+        "similarity": 0.9675378799438477
+      },
+      {
+        "path": "healthy/41c268d13fae22fa14959e0a3fddcd8a8713f680.jpg",
+        "label": "healthy",
+        "similarity": 0.9634442329406738
+      }
+    ]
+  },
+  {
+    "path": "healthy/6c8678249d3db16e1b1d2be1e51a38985ebd1d70.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/83e48fac5273045166fd7b30480ef20107fbd9d1.jpg",
+        "label": "healthy",
+        "similarity": 0.9552341103553772
+      },
+      {
+        "path": "healthy/840cee2eec7bde7a385de77f7be250739ed8f929.jpg",
+        "label": "healthy",
+        "similarity": 0.9513738751411438
+      },
+      {
+        "path": "healthy/d3ae245bcbae58b465c3c483586b983e6b255331.jpg",
+        "label": "healthy",
+        "similarity": 0.9496055841445923
+      },
+      {
+        "path": "healthy/c00b912dde735fa84d9a37e36777698116852f69.jpg",
+        "label": "healthy",
+        "similarity": 0.9444161653518677
+      },
+      {
+        "path": "healthy/f4508dd9ffa9b59fe0b2b85a23a5b5863276c2c8.jpg",
+        "label": "healthy",
+        "similarity": 0.9443163275718689
+      }
+    ]
+  },
+  {
+    "path": "healthy/948464c779910a17f4beb02aaa09a5f046d5fa2a.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/dc3a64802436b1eeaa765b83b6235d7e46f26ccf.jpg",
+        "label": "healthy",
+        "similarity": 0.967294454574585
+      },
+      {
+        "path": "healthy/f618d48c63cb6ddd8c97e8aa652171e64668397c.jpg",
+        "label": "healthy",
+        "similarity": 0.9526803493499756
+      },
+      {
+        "path": "healthy/390830367b0c6b2dda96975379629859d04489bd.jpg",
+        "label": "healthy",
+        "similarity": 0.9518367648124695
+      },
+      {
+        "path": "healthy/a81fffc2acca453285f2e589a0ba1b41ba076311.jpg",
+        "label": "healthy",
+        "similarity": 0.9511423110961914
+      },
+      {
+        "path": "healthy/a097882ef3dbf0b686f3d149849dad74308581c8.jpg",
+        "label": "healthy",
+        "similarity": 0.9503976106643677
+      }
+    ]
+  },
+  {
+    "path": "healthy/a92fc45056cd3d55203738836cbdd9fb7ad89309.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/084d9361a588dd2a276bd63fdab96c10ef7c554b.jpg",
+        "label": "healthy",
+        "similarity": 0.965054988861084
+      },
+      {
+        "path": "healthy/41c268d13fae22fa14959e0a3fddcd8a8713f680.jpg",
+        "label": "healthy",
+        "similarity": 0.961664617061615
+      },
+      {
+        "path": "healthy/b41d396fe818ea6ab2c67df12f9077c3b0b11874.jpg",
+        "label": "healthy",
+        "similarity": 0.9578019380569458
+      },
+      {
+        "path": "healthy/366c3d2edf948890aeda8b2cdaee089c4ebd3f36.jpg",
+        "label": "healthy",
+        "similarity": 0.9565069675445557
+      },
+      {
+        "path": "healthy/b36fa4773e996a53a82a47e50fcfc5cc08e8fc7f.jpg",
+        "label": "healthy",
+        "similarity": 0.9526287317276001
+      }
+    ]
+  },
+  {
+    "path": "healthy/6ce860dbf500daa6df07f5ded4f297e104538b03.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/1c709620e0f80d2428c35e08467405db96c6968a.jpg",
+        "label": "healthy",
+        "similarity": 0.9706548452377319
+      },
+      {
+        "path": "healthy/13310d29290efe204d1c7e48818526540cd2c2a9.jpg",
+        "label": "healthy",
+        "similarity": 0.9677591919898987
+      },
+      {
+        "path": "healthy/2ff48deac2fdbb5c90ad01e6b94824d8abd625b6.jpg",
+        "label": "healthy",
+        "similarity": 0.9675291776657104
+      },
+      {
+        "path": "healthy/67ea9380b16dc3c85529bd09c31388eaf68cead6.jpg",
+        "label": "healthy",
+        "similarity": 0.9626109004020691
+      },
+      {
+        "path": "healthy/840cee2eec7bde7a385de77f7be250739ed8f929.jpg",
+        "label": "healthy",
+        "similarity": 0.960252583026886
+      }
+    ]
+  },
+  {
+    "path": "healthy/15c8791aa82390e32ae97f97e2592d94da0840de.jpg",
+    "split": "validation",
+    "true_label": "healthy",
+    "neighbors": [
+      {
+        "path": "healthy/d345742d8eb206c1513fa6ed72d53ff8d1944f05.jpg",
+        "label": "healthy",
+        "similarity": 0.9674820899963379
+      },
+      {
+        "path": "healthy/f9b1d03f44bfcea1c15bafd1b169c73850aa770c.jpg",
+        "label": "healthy",
+        "similarity": 0.9577738642692566
+      },
+      {
+        "path": "healthy/23ec58336a48059c4a547751ab9941324c5034e1.jpg",
+        "label": "healthy",
+        "similarity": 0.9548888206481934
+      },
+      {
+        "path": "healthy/8647884bed5d9a463d817982b52f930eb285742b.jpg",
+        "label": "healthy",
+        "similarity": 0.9543205499649048
+      },
+      {
+        "path": "healthy/dc3a64802436b1eeaa765b83b6235d7e46f26ccf.jpg",
+        "label": "healthy",
+        "similarity": 0.9522232413291931
+      }
+    ]
+  },
+  {
+    "path": "black_rot/c40970b79502319e72380e7a3f2563690b9cc06c.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/1740b504d71d357b098ac2482121667346ca7be2.jpg",
+        "label": "black_rot",
+        "similarity": 0.9569514989852905
+      },
+      {
+        "path": "black_rot/cf072edf3c4fc373587269123a78e827ab76c68a.jpg",
+        "label": "black_rot",
+        "similarity": 0.9534215927124023
+      },
+      {
+        "path": "scab/0ae1f9fedd011e3957b206cce9e87c8af20591b3.jpg",
+        "label": "scab",
+        "similarity": 0.9496767520904541
+      },
+      {
+        "path": "black_rot/09f6930fd2304d36213ee5d8d31e543ce87463d4.jpg",
+        "label": "black_rot",
+        "similarity": 0.9475300312042236
+      },
+      {
+        "path": "black_rot/a36e794b9d3ac18bfff233cc61e762d059baa225.jpg",
+        "label": "black_rot",
+        "similarity": 0.9467758536338806
+      }
+    ]
+  },
+  {
+    "path": "black_rot/53b421231a1e8fc94e6a6904b32d3d8f6eefc4f6.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/1064a68b7c71cf9fd4aff2f3f5363cf8e6c7ef09.jpg",
+        "label": "black_rot",
+        "similarity": 0.9623844623565674
+      },
+      {
+        "path": "black_rot/84610b91c8594c27fbf8cbb3ec0516d1fc909f13.jpg",
+        "label": "black_rot",
+        "similarity": 0.9605612754821777
+      },
+      {
+        "path": "black_rot/654912f205bda47606b3ec9c5a3733a5eccff6e4.jpg",
+        "label": "black_rot",
+        "similarity": 0.9545319080352783
+      },
+      {
+        "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+        "label": "black_rot",
+        "similarity": 0.9541828036308289
+      },
+      {
+        "path": "black_rot/c5c36aa15b9e828553a86dae077c4379f6bef3bd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9483048915863037
+      }
+    ]
+  },
+  {
+    "path": "black_rot/91f3d08c986ac24647fee77373f1347d17f68b74.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9657304286956787
+      },
+      {
+        "path": "black_rot/af9d8b6d403903dd128345c530fac82be8ba72d6.jpg",
+        "label": "black_rot",
+        "similarity": 0.9647364020347595
+      },
+      {
+        "path": "black_rot/84610b91c8594c27fbf8cbb3ec0516d1fc909f13.jpg",
+        "label": "black_rot",
+        "similarity": 0.9607465267181396
+      },
+      {
+        "path": "black_rot/3c4604c75ee36ec1fe98ce969af08296a0a7ed09.jpg",
+        "label": "black_rot",
+        "similarity": 0.9595133066177368
+      },
+      {
+        "path": "black_rot/9dda1378519d437079c0f9dee5a04d90ce4baa71.jpg",
+        "label": "black_rot",
+        "similarity": 0.9591147899627686
+      }
+    ]
+  },
+  {
+    "path": "black_rot/73941bda6e73603369510e8cf2fc515aea6773d6.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/c55d404e11241ec26c3b983edf16c53d3a4c94a7.jpg",
+        "label": "black_rot",
+        "similarity": 0.9467100501060486
+      },
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9457257986068726
+      },
+      {
+        "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+        "label": "black_rot",
+        "similarity": 0.9437050819396973
+      },
+      {
+        "path": "black_rot/a36e794b9d3ac18bfff233cc61e762d059baa225.jpg",
+        "label": "black_rot",
+        "similarity": 0.9396046996116638
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9395124912261963
+      }
+    ]
+  },
+  {
+    "path": "black_rot/ad1e068a349fd677f524c6139a65b01e68cf3118.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "rust/5bed5acb73a1e08f57fdca961ac72fd834179d4d.jpg",
+        "label": "rust",
+        "similarity": 0.9244518876075745
+      },
+      {
+        "path": "rust/7b37c06212dcc8deb860ebad437299c0638c3e34.jpg",
+        "label": "rust",
+        "similarity": 0.9120578169822693
+      },
+      {
+        "path": "black_rot/44a9b3e96cdc1283b34763079b1d5ba5eb9f7896.jpg",
+        "label": "black_rot",
+        "similarity": 0.9067437648773193
+      },
+      {
+        "path": "rust/5d1f063a96b2f6f494bade6b787830aaa9c09c69.jpg",
+        "label": "rust",
+        "similarity": 0.9050331711769104
+      },
+      {
+        "path": "black_rot/1ce60dfc32201b0aa08ad4b5cb20868c94d92d26.jpg",
+        "label": "black_rot",
+        "similarity": 0.9032991528511047
+      }
+    ]
+  },
+  {
+    "path": "black_rot/23a40c9e340623b53ffce987e6b30c4cf3b2f806.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/ac83aa801cc2c41a0f191c312bf1f15c2fd30d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.969865083694458
+      },
+      {
+        "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+        "label": "scab",
+        "similarity": 0.969497799873352
+      },
+      {
+        "path": "scab/5bce6e4ed7fb9f0cbda135909149cbc6a0e1d03a.jpg",
+        "label": "scab",
+        "similarity": 0.9632017612457275
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.9628268480300903
+      },
+      {
+        "path": "scab/8e52a29c6ddd6aff373ce7a732fe3f8055f15f1f.jpg",
+        "label": "scab",
+        "similarity": 0.962645947933197
+      }
+    ]
+  },
+  {
+    "path": "black_rot/6da9d4c22b406dc79eb4d9bb2f6d0141c5bf5e44.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "scab/6c691be6e6a81e6b81e25ffcda72331c4ebef00b.jpg",
+        "label": "scab",
+        "similarity": 0.9416143894195557
+      },
+      {
+        "path": "black_rot/799b156e0b766a598cd79cdec37b4c445d6e2d02.jpg",
+        "label": "black_rot",
+        "similarity": 0.9365119934082031
+      },
+      {
+        "path": "black_rot/ac83aa801cc2c41a0f191c312bf1f15c2fd30d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.934941291809082
+      },
+      {
+        "path": "black_rot/4ae7f0607fc9da1bdf634c5b5b8fec5a6d96a4cc.jpg",
+        "label": "black_rot",
+        "similarity": 0.9344868063926697
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.933628261089325
+      }
+    ]
+  },
+  {
+    "path": "black_rot/ef5be581b552e38aef83d8456ba4623fea78e1a7.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9658276438713074
+      },
+      {
+        "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+        "label": "black_rot",
+        "similarity": 0.9642587900161743
+      },
+      {
+        "path": "scab/0ae1f9fedd011e3957b206cce9e87c8af20591b3.jpg",
+        "label": "scab",
+        "similarity": 0.9606490135192871
+      },
+      {
+        "path": "black_rot/ac83aa801cc2c41a0f191c312bf1f15c2fd30d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.9582881331443787
+      },
+      {
+        "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+        "label": "black_rot",
+        "similarity": 0.9574524164199829
+      }
+    ]
+  },
+  {
+    "path": "black_rot/7191cd4add048f2b40ed3030df65d9cdbdba888d.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9707126617431641
+      },
+      {
+        "path": "black_rot/a36e794b9d3ac18bfff233cc61e762d059baa225.jpg",
+        "label": "black_rot",
+        "similarity": 0.9630305767059326
+      },
+      {
+        "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+        "label": "black_rot",
+        "similarity": 0.9604300260543823
+      },
+      {
+        "path": "scab/c485ac355498d2196667fde1909b6ae1cdc19ef2.jpg",
+        "label": "scab",
+        "similarity": 0.9591522812843323
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9578867554664612
+      }
+    ]
+  },
+  {
+    "path": "black_rot/8bf5a25cfd03ea1e4c391f14009729ee866288bc.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/cab4c93d3793a0564c1de618d6db848f2fde47fb.jpg",
+        "label": "black_rot",
+        "similarity": 0.957261323928833
+      },
+      {
+        "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+        "label": "black_rot",
+        "similarity": 0.9564024209976196
+      },
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9558636546134949
+      },
+      {
+        "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+        "label": "black_rot",
+        "similarity": 0.9521188735961914
+      },
+      {
+        "path": "black_rot/c5c36aa15b9e828553a86dae077c4379f6bef3bd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9517279863357544
+      }
+    ]
+  },
+  {
+    "path": "black_rot/d091de447af4dfc1adaa7799f4a3cd84d74f0eb8.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/02e2eb7f4a1ce40f2b449004f6323189cbb30c52.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9586855173110962
+      },
+      {
+        "path": "scab/b68198382f4b9832e0b398a624e62e425810e168.jpg",
+        "label": "scab",
+        "similarity": 0.9581261873245239
+      },
+      {
+        "path": "black_rot/b3faa1a38a808c765461e723cc32e57f4e76c5dd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9532026648521423
+      },
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.9465337991714478
+      },
+      {
+        "path": "powdery_mildew/11dcf91f54817e5ff4a396eac73f9baab140a998.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9449511766433716
+      }
+    ]
+  },
+  {
+    "path": "black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/af9d8b6d403903dd128345c530fac82be8ba72d6.jpg",
+        "label": "black_rot",
+        "similarity": 0.9526591300964355
+      },
+      {
+        "path": "black_rot/c55d404e11241ec26c3b983edf16c53d3a4c94a7.jpg",
+        "label": "black_rot",
+        "similarity": 0.9467644095420837
+      },
+      {
+        "path": "black_rot/74319ff96daa9ee87aceb9c45dd8f86f94732e49.jpg",
+        "label": "black_rot",
+        "similarity": 0.9423313140869141
+      },
+      {
+        "path": "black_rot/3c4604c75ee36ec1fe98ce969af08296a0a7ed09.jpg",
+        "label": "black_rot",
+        "similarity": 0.940287709236145
+      },
+      {
+        "path": "rust/72bb4bce8bc5f58c52cfbfc8e66db32ac00acad4.jpg",
+        "label": "rust",
+        "similarity": 0.9361667633056641
+      }
+    ]
+  },
+  {
+    "path": "black_rot/9719f3b66b26cb474d74f70676535bc5011c5ed5.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+        "label": "black_rot",
+        "similarity": 0.9659432172775269
+      },
+      {
+        "path": "black_rot/09f6930fd2304d36213ee5d8d31e543ce87463d4.jpg",
+        "label": "black_rot",
+        "similarity": 0.9656679630279541
+      },
+      {
+        "path": "black_rot/31032dd78b304212c0dd6fb43c9e78f5a32360ef.jpg",
+        "label": "black_rot",
+        "similarity": 0.9624932408332825
+      },
+      {
+        "path": "black_rot/76ea4954ea3181da360ac055150424b4ae4d2b13.jpg",
+        "label": "black_rot",
+        "similarity": 0.9610888361930847
+      },
+      {
+        "path": "black_rot/cf072edf3c4fc373587269123a78e827ab76c68a.jpg",
+        "label": "black_rot",
+        "similarity": 0.9580243229866028
+      }
+    ]
+  },
+  {
+    "path": "black_rot/c6ffe11b8cf1888b589253d4fe1bfe13cd6ca9aa.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "scab/3cdb7cc35e1c17f5e22ec8702e08bee54c67ca3c.jpg",
+        "label": "scab",
+        "similarity": 0.9628332853317261
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9568065404891968
+      },
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9567751288414001
+      },
+      {
+        "path": "black_rot/af9d8b6d403903dd128345c530fac82be8ba72d6.jpg",
+        "label": "black_rot",
+        "similarity": 0.9533606171607971
+      },
+      {
+        "path": "black_rot/6aae1a3312274295f5e873b8cbeef076fe970aaa.jpg",
+        "label": "black_rot",
+        "similarity": 0.9513396620750427
+      }
+    ]
+  },
+  {
+    "path": "black_rot/5b5a079e0834b7fa702f07850d6b32e147c05580.jpg",
+    "split": "test",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+        "label": "scab",
+        "similarity": 0.9565229415893555
+      },
+      {
+        "path": "scab/6e7f522f66cb4f44f227ec3edc1825aad195ed2a.jpg",
+        "label": "scab",
+        "similarity": 0.9524469375610352
+      },
+      {
+        "path": "black_rot/ac83aa801cc2c41a0f191c312bf1f15c2fd30d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.9517853260040283
+      },
+      {
+        "path": "black_rot/cf072edf3c4fc373587269123a78e827ab76c68a.jpg",
+        "label": "black_rot",
+        "similarity": 0.9512571096420288
+      },
+      {
+        "path": "scab/f3f920471638e9e5d5754dc108ac20147bae706c.jpg",
+        "label": "scab",
+        "similarity": 0.951156735420227
+      }
+    ]
+  },
+  {
+    "path": "black_rot/cb739fe652821d44e39baa9892ad741940ad3225.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/31032dd78b304212c0dd6fb43c9e78f5a32360ef.jpg",
+        "label": "black_rot",
+        "similarity": 0.9552414417266846
+      },
+      {
+        "path": "black_rot/09f6930fd2304d36213ee5d8d31e543ce87463d4.jpg",
+        "label": "black_rot",
+        "similarity": 0.942043662071228
+      },
+      {
+        "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+        "label": "black_rot",
+        "similarity": 0.9377038478851318
+      },
+      {
+        "path": "black_rot/9a56b1bf0e3e4ee323355e087237446365222608.jpg",
+        "label": "black_rot",
+        "similarity": 0.9372876882553101
+      },
+      {
+        "path": "rust/7b37c06212dcc8deb860ebad437299c0638c3e34.jpg",
+        "label": "rust",
+        "similarity": 0.9359649419784546
+      }
+    ]
+  },
+  {
+    "path": "black_rot/7e711a9de7e816a1055d5f1c95305a1f1c9b5eda.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/3c4604c75ee36ec1fe98ce969af08296a0a7ed09.jpg",
+        "label": "black_rot",
+        "similarity": 0.9388444423675537
+      },
+      {
+        "path": "black_rot/9dda1378519d437079c0f9dee5a04d90ce4baa71.jpg",
+        "label": "black_rot",
+        "similarity": 0.9370307326316833
+      },
+      {
+        "path": "black_rot/84610b91c8594c27fbf8cbb3ec0516d1fc909f13.jpg",
+        "label": "black_rot",
+        "similarity": 0.9362999796867371
+      },
+      {
+        "path": "black_rot/a57fb0eaeb2b8ccbe8d97169157169d6f64154bd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9324173331260681
+      },
+      {
+        "path": "black_rot/74319ff96daa9ee87aceb9c45dd8f86f94732e49.jpg",
+        "label": "black_rot",
+        "similarity": 0.9317339658737183
+      }
+    ]
+  },
+  {
+    "path": "black_rot/3a936fa9c81a3eb2503a0bdf0f9c4748366a1bc5.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/02e2eb7f4a1ce40f2b449004f6323189cbb30c52.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9542213678359985
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9494122266769409
+      },
+      {
+        "path": "powdery_mildew/0d92ef95c9baaa16054a811e61315b8309b2ef49.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9470751881599426
+      },
+      {
+        "path": "scab/a4b31c7db72b861263b343b75fa4f1fe5e13b8c2.jpg",
+        "label": "scab",
+        "similarity": 0.9464919567108154
+      },
+      {
+        "path": "powdery_mildew/7680b4f49ea1e86e002234885be2e59b25ab9864.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9437827467918396
+      }
+    ]
+  },
+  {
+    "path": "black_rot/4cac73f3dc649366965dad0093fde103a7afaaf4.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/74276286350b1d435a41c77cf70616889b6e69dc.jpg",
+        "label": "black_rot",
+        "similarity": 0.9473651051521301
+      },
+      {
+        "path": "black_rot/4e456e3c413a92cf6155b3c1b22c695179c09df2.jpg",
+        "label": "black_rot",
+        "similarity": 0.9324532151222229
+      },
+      {
+        "path": "black_rot/654912f205bda47606b3ec9c5a3733a5eccff6e4.jpg",
+        "label": "black_rot",
+        "similarity": 0.9271844625473022
+      },
+      {
+        "path": "black_rot/1736412be48be1d7e6c273969802761872ee1d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.92645263671875
+      },
+      {
+        "path": "black_rot/a57fb0eaeb2b8ccbe8d97169157169d6f64154bd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9253746867179871
+      }
+    ]
+  },
+  {
+    "path": "black_rot/3b73185659c88197c004d85b27b981963f61dca9.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "scab/b17a0be90cef3ec798be6b1e1122e82530f4720b.jpg",
+        "label": "scab",
+        "similarity": 0.961107611656189
+      },
+      {
+        "path": "scab/490a4fe7c5164c795dd643f253f35fb0d3eb1517.jpg",
+        "label": "scab",
+        "similarity": 0.9568449258804321
+      },
+      {
+        "path": "black_rot/902b7d434b834a2836ce8c53a75319fad9dfd074.jpg",
+        "label": "black_rot",
+        "similarity": 0.9533660411834717
+      },
+      {
+        "path": "black_rot/799b156e0b766a598cd79cdec37b4c445d6e2d02.jpg",
+        "label": "black_rot",
+        "similarity": 0.9530115723609924
+      },
+      {
+        "path": "black_rot/cf072edf3c4fc373587269123a78e827ab76c68a.jpg",
+        "label": "black_rot",
+        "similarity": 0.9526721239089966
+      }
+    ]
+  },
+  {
+    "path": "black_rot/311a1ed193b3b4ab9eea383f2e7c8876566f381b.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/902b7d434b834a2836ce8c53a75319fad9dfd074.jpg",
+        "label": "black_rot",
+        "similarity": 0.9547320604324341
+      },
+      {
+        "path": "scab/6e7f522f66cb4f44f227ec3edc1825aad195ed2a.jpg",
+        "label": "scab",
+        "similarity": 0.9494608640670776
+      },
+      {
+        "path": "black_rot/673bf34bbf527cbfb09a6002af26170ce9302f4f.jpg",
+        "label": "black_rot",
+        "similarity": 0.9461175203323364
+      },
+      {
+        "path": "black_rot/76ea4954ea3181da360ac055150424b4ae4d2b13.jpg",
+        "label": "black_rot",
+        "similarity": 0.9452255368232727
+      },
+      {
+        "path": "black_rot/1ce60dfc32201b0aa08ad4b5cb20868c94d92d26.jpg",
+        "label": "black_rot",
+        "similarity": 0.9450032711029053
+      }
+    ]
+  },
+  {
+    "path": "black_rot/ae84775289f90eaaa5240533a45baf0650182ba1.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/f672f733d08498097875d54e2941b14dd20bd5ec.jpg",
+        "label": "black_rot",
+        "similarity": 0.9363158941268921
+      },
+      {
+        "path": "black_rot/591c127f24deea90bd788d738524f7075fb2aea9.jpg",
+        "label": "black_rot",
+        "similarity": 0.9288803935050964
+      },
+      {
+        "path": "scab/1da969c60056f52a7ee7141a11b3e8bcf9a23a6b.jpg",
+        "label": "scab",
+        "similarity": 0.9253221750259399
+      },
+      {
+        "path": "black_rot/ee93652bd8343bf091d75b655510818949378482.jpg",
+        "label": "black_rot",
+        "similarity": 0.923957109451294
+      },
+      {
+        "path": "black_rot/31032dd78b304212c0dd6fb43c9e78f5a32360ef.jpg",
+        "label": "black_rot",
+        "similarity": 0.9228721857070923
+      }
+    ]
+  },
+  {
+    "path": "black_rot/d75e680318604b0dca278c6836d288335219f37e.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+        "label": "black_rot",
+        "similarity": 0.9575929045677185
+      },
+      {
+        "path": "black_rot/1736412be48be1d7e6c273969802761872ee1d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.9560789465904236
+      },
+      {
+        "path": "black_rot/31032dd78b304212c0dd6fb43c9e78f5a32360ef.jpg",
+        "label": "black_rot",
+        "similarity": 0.9551119804382324
+      },
+      {
+        "path": "black_rot/76ea4954ea3181da360ac055150424b4ae4d2b13.jpg",
+        "label": "black_rot",
+        "similarity": 0.954750120639801
+      },
+      {
+        "path": "black_rot/09f6930fd2304d36213ee5d8d31e543ce87463d4.jpg",
+        "label": "black_rot",
+        "similarity": 0.951811671257019
+      }
+    ]
+  },
+  {
+    "path": "black_rot/5dc2fa4a7f4136850b224fa7f2177ae03d5ead73.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+        "label": "black_rot",
+        "similarity": 0.9569399952888489
+      },
+      {
+        "path": "black_rot/a36e794b9d3ac18bfff233cc61e762d059baa225.jpg",
+        "label": "black_rot",
+        "similarity": 0.9555591940879822
+      },
+      {
+        "path": "black_rot/09f6930fd2304d36213ee5d8d31e543ce87463d4.jpg",
+        "label": "black_rot",
+        "similarity": 0.9511625170707703
+      },
+      {
+        "path": "black_rot/4e456e3c413a92cf6155b3c1b22c695179c09df2.jpg",
+        "label": "black_rot",
+        "similarity": 0.9491732120513916
+      },
+      {
+        "path": "black_rot/d7386001b7dd8eb6cbe11f911391b7a297e019a0.jpg",
+        "label": "black_rot",
+        "similarity": 0.9450650811195374
+      }
+    ]
+  },
+  {
+    "path": "black_rot/f9751e5062f91e108b8102e95115bb1d408e570c.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+        "label": "black_rot",
+        "similarity": 0.9593545794487
+      },
+      {
+        "path": "black_rot/1064a68b7c71cf9fd4aff2f3f5363cf8e6c7ef09.jpg",
+        "label": "black_rot",
+        "similarity": 0.952954113483429
+      },
+      {
+        "path": "black_rot/c55d404e11241ec26c3b983edf16c53d3a4c94a7.jpg",
+        "label": "black_rot",
+        "similarity": 0.9518725872039795
+      },
+      {
+        "path": "black_rot/d7386001b7dd8eb6cbe11f911391b7a297e019a0.jpg",
+        "label": "black_rot",
+        "similarity": 0.9489035606384277
+      },
+      {
+        "path": "black_rot/a36e794b9d3ac18bfff233cc61e762d059baa225.jpg",
+        "label": "black_rot",
+        "similarity": 0.9465334415435791
+      }
+    ]
+  },
+  {
+    "path": "black_rot/655c9029a4a5e6dd597eadb92efc10b2291d46f4.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/f672f733d08498097875d54e2941b14dd20bd5ec.jpg",
+        "label": "black_rot",
+        "similarity": 0.9464424848556519
+      },
+      {
+        "path": "scab/0ae1f9fedd011e3957b206cce9e87c8af20591b3.jpg",
+        "label": "scab",
+        "similarity": 0.9408077001571655
+      },
+      {
+        "path": "black_rot/4ae7f0607fc9da1bdf634c5b5b8fec5a6d96a4cc.jpg",
+        "label": "black_rot",
+        "similarity": 0.9357761144638062
+      },
+      {
+        "path": "black_rot/a57fb0eaeb2b8ccbe8d97169157169d6f64154bd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9349149465560913
+      },
+      {
+        "path": "black_rot/74276286350b1d435a41c77cf70616889b6e69dc.jpg",
+        "label": "black_rot",
+        "similarity": 0.9322320222854614
+      }
+    ]
+  },
+  {
+    "path": "black_rot/8370cf9f2f78e269ad38fda16a9fc4ba5c094e2d.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/a57fb0eaeb2b8ccbe8d97169157169d6f64154bd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9526875019073486
+      },
+      {
+        "path": "black_rot/9a56b1bf0e3e4ee323355e087237446365222608.jpg",
+        "label": "black_rot",
+        "similarity": 0.949148952960968
+      },
+      {
+        "path": "black_rot/654912f205bda47606b3ec9c5a3733a5eccff6e4.jpg",
+        "label": "black_rot",
+        "similarity": 0.947028636932373
+      },
+      {
+        "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+        "label": "black_rot",
+        "similarity": 0.9468511343002319
+      },
+      {
+        "path": "black_rot/74276286350b1d435a41c77cf70616889b6e69dc.jpg",
+        "label": "black_rot",
+        "similarity": 0.9423249363899231
+      }
+    ]
+  },
+  {
+    "path": "black_rot/2fcc1bdce0fa37d81dedf98f8a5916bb80394e41.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/74276286350b1d435a41c77cf70616889b6e69dc.jpg",
+        "label": "black_rot",
+        "similarity": 0.9333103895187378
+      },
+      {
+        "path": "black_rot/1736412be48be1d7e6c273969802761872ee1d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.922894299030304
+      },
+      {
+        "path": "black_rot/198db10a0df9529f127d4f57d3a39bb61f770d0b.jpg",
+        "label": "black_rot",
+        "similarity": 0.9195807576179504
+      },
+      {
+        "path": "scab/6c691be6e6a81e6b81e25ffcda72331c4ebef00b.jpg",
+        "label": "scab",
+        "similarity": 0.9175501465797424
+      },
+      {
+        "path": "black_rot/591c127f24deea90bd788d738524f7075fb2aea9.jpg",
+        "label": "black_rot",
+        "similarity": 0.9172810316085815
+      }
+    ]
+  },
+  {
+    "path": "black_rot/bc5324dfad2137f4839d4e3da9b9108fc14a76b0.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/4ec5bb02cf7902a1d5e99f9822e169de6ab99034.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9633328914642334
+      },
+      {
+        "path": "black_rot/0574eb049ebbfb8260892f64c03cbc45884b5bb6.jpg",
+        "label": "black_rot",
+        "similarity": 0.9611433744430542
+      },
+      {
+        "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+        "label": "scab",
+        "similarity": 0.9597635269165039
+      },
+      {
+        "path": "powdery_mildew/a560962dc138425ed9b0a2a3ce04dfa7c4da07e2.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9594780802726746
+      },
+      {
+        "path": "powdery_mildew/c19c7dc72d48ae63d3468dfcab2b2ebc0b0ecfef.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9592260718345642
+      }
+    ]
+  },
+  {
+    "path": "black_rot/528f64940eb2a89115c63fd94d8bdb86819b8b69.jpg",
+    "split": "validation",
+    "true_label": "black_rot",
+    "neighbors": [
+      {
+        "path": "black_rot/9ce47451671f088408e6a24fd7505d42f232c1a6.jpg",
+        "label": "black_rot",
+        "similarity": 0.9407892227172852
+      },
+      {
+        "path": "black_rot/d7386001b7dd8eb6cbe11f911391b7a297e019a0.jpg",
+        "label": "black_rot",
+        "similarity": 0.9391502141952515
+      },
+      {
+        "path": "black_rot/673bf34bbf527cbfb09a6002af26170ce9302f4f.jpg",
+        "label": "black_rot",
+        "similarity": 0.9390894174575806
+      },
+      {
+        "path": "black_rot/a77c9f5d6399419dcc82148f6647faf6dbcb953e.jpg",
+        "label": "black_rot",
+        "similarity": 0.9383862018585205
+      },
+      {
+        "path": "black_rot/128d7b1546b786077abc87ef8613454199a0da51.jpg",
+        "label": "black_rot",
+        "similarity": 0.9379426836967468
+      }
+    ]
+  },
+  {
+    "path": "rust/13d74df52f594f6b3e2f05571f7424fdc0e2e4be.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/c973a2861e28a4d48b594e26ed0ac4adab6137ea.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9621557593345642
+      },
+      {
+        "path": "powdery_mildew/4ec5bb02cf7902a1d5e99f9822e169de6ab99034.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9590471982955933
+      },
+      {
+        "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+        "label": "scab",
+        "similarity": 0.9561694860458374
+      },
+      {
+        "path": "powdery_mildew/542cff2ab6fa2be4deed793398cc2d603d8be861.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.952971339225769
+      },
+      {
+        "path": "powdery_mildew/a560962dc138425ed9b0a2a3ce04dfa7c4da07e2.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.950170636177063
+      }
+    ]
+  },
+  {
+    "path": "rust/59e552fb01bfdbd87a30e05ac18f23bcbaba30a0.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/a433e003186cf2c237a20fedd7271f68bb052074.jpg",
+        "label": "rust",
+        "similarity": 0.9671274423599243
+      },
+      {
+        "path": "rust/15395d4012c6d4f98b125262907868042a7403d1.jpg",
+        "label": "rust",
+        "similarity": 0.9652544856071472
+      },
+      {
+        "path": "rust/96e815f460849dab5d6d876ad793affd7106eb52.jpg",
+        "label": "rust",
+        "similarity": 0.9646459221839905
+      },
+      {
+        "path": "rust/f4a741dfe04a7fac9831ddfd2407a35ea9478f95.jpg",
+        "label": "rust",
+        "similarity": 0.9630849361419678
+      },
+      {
+        "path": "rust/dabf10373e8b41275da0e03913d675c090969a1d.jpg",
+        "label": "rust",
+        "similarity": 0.9626168012619019
+      }
+    ]
+  },
+  {
+    "path": "rust/479d6913049d26ef85ab24887931c85595faba44.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/72bb4bce8bc5f58c52cfbfc8e66db32ac00acad4.jpg",
+        "label": "rust",
+        "similarity": 0.9389404058456421
+      },
+      {
+        "path": "rust/15395d4012c6d4f98b125262907868042a7403d1.jpg",
+        "label": "rust",
+        "similarity": 0.9321812391281128
+      },
+      {
+        "path": "rust/e071b18abcabe76aafdcc773ce615ca679c41768.jpg",
+        "label": "rust",
+        "similarity": 0.926170825958252
+      },
+      {
+        "path": "black_rot/97edaba59f4996f97c4456d4a043baec617f2883.jpg",
+        "label": "black_rot",
+        "similarity": 0.9190658330917358
+      },
+      {
+        "path": "rust/96e815f460849dab5d6d876ad793affd7106eb52.jpg",
+        "label": "rust",
+        "similarity": 0.9190412759780884
+      }
+    ]
+  },
+  {
+    "path": "rust/a74d8e8397e7e52fbfd012769bc2b1b8ce341def.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/b8975f3e39b5dd28b45f346476e24a98684f9c9c.jpg",
+        "label": "rust",
+        "similarity": 0.9198777675628662
+      },
+      {
+        "path": "rust/ed6a5686d7c69de96f26bc949930adefc705132f.jpg",
+        "label": "rust",
+        "similarity": 0.91392982006073
+      },
+      {
+        "path": "rust/300ae06066870a9f4ce085c5daa3d18bbcfa5264.jpg",
+        "label": "rust",
+        "similarity": 0.9107518196105957
+      },
+      {
+        "path": "rust/29e748bded6a5d4ae7e16f9bd5bebcf4c8a75e44.jpg",
+        "label": "rust",
+        "similarity": 0.9105398654937744
+      },
+      {
+        "path": "rust/edd871de37c305521da0bd0953114542cee6cd7c.jpg",
+        "label": "rust",
+        "similarity": 0.909608781337738
+      }
+    ]
+  },
+  {
+    "path": "rust/d15a5763b1b8d204cfe2c524293ef7e53d7396ff.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+        "label": "scab",
+        "similarity": 0.9437106251716614
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.94115149974823
+      },
+      {
+        "path": "powdery_mildew/aea61775499365c7dcb9156a89dfb7b8b9030f23.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9383834004402161
+      },
+      {
+        "path": "scab/8aee169f74ad1533c1a238a2e5479b50d9ab2a9d.jpg",
+        "label": "scab",
+        "similarity": 0.9373601675033569
+      },
+      {
+        "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+        "label": "black_rot",
+        "similarity": 0.9357025027275085
+      }
+    ]
+  },
+  {
+    "path": "rust/dbe25c0a208127fb4b7f7a529e4d658c9baefbd0.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/186f39c5cc42c7d1fb3db3ed5b62cb3da7f956ef.jpg",
+        "label": "rust",
+        "similarity": 0.944271981716156
+      },
+      {
+        "path": "scab/1eff28cb8ad6bdf88806a6e4d96022a8c046b619.jpg",
+        "label": "scab",
+        "similarity": 0.9346998929977417
+      },
+      {
+        "path": "scab/b6c9eea369eabe5b3666edcdd22fe847c0ebc2af.jpg",
+        "label": "scab",
+        "similarity": 0.9327524304389954
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9274318218231201
+      },
+      {
+        "path": "rust/124fa5bd51007ac2fcdb5aa4b7eac1a8ea497f2b.jpg",
+        "label": "rust",
+        "similarity": 0.9210297465324402
+      }
+    ]
+  },
+  {
+    "path": "rust/3487cff77f8272c13ac101bf0381e4c6e1fcee5a.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/81a9e7068abfa9aa8ffb9b0e0530759e88fcc214.jpg",
+        "label": "rust",
+        "similarity": 0.9276148080825806
+      },
+      {
+        "path": "black_rot/74276286350b1d435a41c77cf70616889b6e69dc.jpg",
+        "label": "black_rot",
+        "similarity": 0.9172525405883789
+      },
+      {
+        "path": "scab/a4b31c7db72b861263b343b75fa4f1fe5e13b8c2.jpg",
+        "label": "scab",
+        "similarity": 0.9122887849807739
+      },
+      {
+        "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+        "label": "scab",
+        "similarity": 0.9118620157241821
+      },
+      {
+        "path": "black_rot/9697da37bf63a1112ad56d04c770f8d6cf9105ee.jpg",
+        "label": "black_rot",
+        "similarity": 0.9117435216903687
+      }
+    ]
+  },
+  {
+    "path": "rust/041d6591327c9c7205b5864a652eadecadac11e5.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/72bb4bce8bc5f58c52cfbfc8e66db32ac00acad4.jpg",
+        "label": "rust",
+        "similarity": 0.9691144227981567
+      },
+      {
+        "path": "rust/d35a88141cc53d1bb3229f91a1ece6316a0a2c44.jpg",
+        "label": "rust",
+        "similarity": 0.9645565748214722
+      },
+      {
+        "path": "rust/f4a741dfe04a7fac9831ddfd2407a35ea9478f95.jpg",
+        "label": "rust",
+        "similarity": 0.9595017433166504
+      },
+      {
+        "path": "rust/6df40f7832fcd78399333f9a71db2d1aca5cc555.jpg",
+        "label": "rust",
+        "similarity": 0.954018771648407
+      },
+      {
+        "path": "rust/a433e003186cf2c237a20fedd7271f68bb052074.jpg",
+        "label": "rust",
+        "similarity": 0.9536566734313965
+      }
+    ]
+  },
+  {
+    "path": "rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/541ec56e2d9b3632073d87c21685b55ee5a3273e.jpg",
+        "label": "rust",
+        "similarity": 0.9485294818878174
+      },
+      {
+        "path": "rust/7b37c06212dcc8deb860ebad437299c0638c3e34.jpg",
+        "label": "rust",
+        "similarity": 0.9421951770782471
+      },
+      {
+        "path": "rust/8b6a9b5ff90d61932e3adde0875fb992af2be137.jpg",
+        "label": "rust",
+        "similarity": 0.9383386373519897
+      },
+      {
+        "path": "black_rot/74319ff96daa9ee87aceb9c45dd8f86f94732e49.jpg",
+        "label": "black_rot",
+        "similarity": 0.9382877349853516
+      },
+      {
+        "path": "rust/4175c2555be75bafc3a10cc3998869f5a03ec5a5.jpg",
+        "label": "rust",
+        "similarity": 0.9369375109672546
+      }
+    ]
+  },
+  {
+    "path": "rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/1a10c1e15bef959689cc08cf6474be0c6ef2ae08.jpg",
+        "label": "rust",
+        "similarity": 0.9261788129806519
+      },
+      {
+        "path": "powdery_mildew/afbb7a712f052b049e5a42a06ce2bcad766d52ef.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.8965791463851929
+      },
+      {
+        "path": "rust/5d1f063a96b2f6f494bade6b787830aaa9c09c69.jpg",
+        "label": "rust",
+        "similarity": 0.8965358138084412
+      },
+      {
+        "path": "rust/e0749315fd070ad6fedc21cfc9a6b55a04b0d666.jpg",
+        "label": "rust",
+        "similarity": 0.8961287140846252
+      },
+      {
+        "path": "powdery_mildew/00873a15a723e4ce6c66b7549423a588e1ffeb35.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.894317626953125
+      }
+    ]
+  },
+  {
+    "path": "rust/5c383e90e0477571730a7bb4fe64f06004a02762.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/edd871de37c305521da0bd0953114542cee6cd7c.jpg",
+        "label": "rust",
+        "similarity": 0.9130262136459351
+      },
+      {
+        "path": "rust/b8975f3e39b5dd28b45f346476e24a98684f9c9c.jpg",
+        "label": "rust",
+        "similarity": 0.9107680320739746
+      },
+      {
+        "path": "rust/ed6a5686d7c69de96f26bc949930adefc705132f.jpg",
+        "label": "rust",
+        "similarity": 0.9091430902481079
+      },
+      {
+        "path": "rust/d8d8dce5f8828a70aa004f54374741ec21223f8c.jpg",
+        "label": "rust",
+        "similarity": 0.9062089920043945
+      },
+      {
+        "path": "rust/374f21efd54b311862cbd417ce15dd6435b80db1.jpg",
+        "label": "rust",
+        "similarity": 0.9055085182189941
+      }
+    ]
+  },
+  {
+    "path": "rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/632f1f3ff4e3861f686603658ca4160d929e1950.jpg",
+        "label": "rust",
+        "similarity": 0.906218945980072
+      },
+      {
+        "path": "rust/81a9e7068abfa9aa8ffb9b0e0530759e88fcc214.jpg",
+        "label": "rust",
+        "similarity": 0.904640257358551
+      },
+      {
+        "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+        "label": "scab",
+        "similarity": 0.8905643224716187
+      },
+      {
+        "path": "black_rot/f672f733d08498097875d54e2941b14dd20bd5ec.jpg",
+        "label": "black_rot",
+        "similarity": 0.885428786277771
+      },
+      {
+        "path": "rust/e071b18abcabe76aafdcc773ce615ca679c41768.jpg",
+        "label": "rust",
+        "similarity": 0.8849918842315674
+      }
+    ]
+  },
+  {
+    "path": "rust/d94294eda3f69373e8e5ffedc191ce9b7ab17136.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/0162eb0b89212d62727aa2d7f7517a8bd6372909.jpg",
+        "label": "rust",
+        "similarity": 0.9867039918899536
+      },
+      {
+        "path": "rust/fd1a1bcf8a0ea8bd12b2193f3ef86a8e8145fed7.jpg",
+        "label": "rust",
+        "similarity": 0.97163325548172
+      },
+      {
+        "path": "rust/5e9fdb3ee5c58970f25e06a84186224f2549828f.jpg",
+        "label": "rust",
+        "similarity": 0.9714162349700928
+      },
+      {
+        "path": "rust/52beddd777dc8674550af73dd489e195f942c0b8.jpg",
+        "label": "rust",
+        "similarity": 0.9649728536605835
+      },
+      {
+        "path": "rust/f9bf6b5364e4b779012e696882100b5845a0b37c.jpg",
+        "label": "rust",
+        "similarity": 0.9631181955337524
+      }
+    ]
+  },
+  {
+    "path": "rust/fbd301f3c103a79e702ee521fa17097dcff8f0f2.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/15395d4012c6d4f98b125262907868042a7403d1.jpg",
+        "label": "rust",
+        "similarity": 0.9551493525505066
+      },
+      {
+        "path": "rust/96e815f460849dab5d6d876ad793affd7106eb52.jpg",
+        "label": "rust",
+        "similarity": 0.9532144069671631
+      },
+      {
+        "path": "rust/72bb4bce8bc5f58c52cfbfc8e66db32ac00acad4.jpg",
+        "label": "rust",
+        "similarity": 0.9530130624771118
+      },
+      {
+        "path": "rust/a433e003186cf2c237a20fedd7271f68bb052074.jpg",
+        "label": "rust",
+        "similarity": 0.9504694938659668
+      },
+      {
+        "path": "rust/f4a741dfe04a7fac9831ddfd2407a35ea9478f95.jpg",
+        "label": "rust",
+        "similarity": 0.9498522877693176
+      }
+    ]
+  },
+  {
+    "path": "rust/d0134e8bf226a40f5e98eea03d14920dd6ecbd64.jpg",
+    "split": "test",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+        "label": "scab",
+        "similarity": 0.9274112582206726
+      },
+      {
+        "path": "rust/81a9e7068abfa9aa8ffb9b0e0530759e88fcc214.jpg",
+        "label": "rust",
+        "similarity": 0.9244669079780579
+      },
+      {
+        "path": "black_rot/1740b504d71d357b098ac2482121667346ca7be2.jpg",
+        "label": "black_rot",
+        "similarity": 0.9214816689491272
+      },
+      {
+        "path": "rust/1a10c1e15bef959689cc08cf6474be0c6ef2ae08.jpg",
+        "label": "rust",
+        "similarity": 0.9174050092697144
+      },
+      {
+        "path": "powdery_mildew/8e34dbd04d3e03887ab8dee266e94a53044088cf.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9145725965499878
+      }
+    ]
+  },
+  {
+    "path": "rust/bb4259c9a799e5f8f1b7ca25eab2a9a4bf974257.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/ed6a5686d7c69de96f26bc949930adefc705132f.jpg",
+        "label": "rust",
+        "similarity": 0.9666595458984375
+      },
+      {
+        "path": "rust/52814e4fae1e38c4107115fa8247bbd9af5cc70b.jpg",
+        "label": "rust",
+        "similarity": 0.9618242979049683
+      },
+      {
+        "path": "rust/300ae06066870a9f4ce085c5daa3d18bbcfa5264.jpg",
+        "label": "rust",
+        "similarity": 0.958278238773346
+      },
+      {
+        "path": "rust/c4bff79e03463b9e381a4b48572ab6afcb49375e.jpg",
+        "label": "rust",
+        "similarity": 0.9552598595619202
+      },
+      {
+        "path": "rust/541ec56e2d9b3632073d87c21685b55ee5a3273e.jpg",
+        "label": "rust",
+        "similarity": 0.9545525908470154
+      }
+    ]
+  },
+  {
+    "path": "rust/9611af4c8a1acf68ab21c2114e2f935e54e4c9dc.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/edd871de37c305521da0bd0953114542cee6cd7c.jpg",
+        "label": "rust",
+        "similarity": 0.9324645400047302
+      },
+      {
+        "path": "rust/b8975f3e39b5dd28b45f346476e24a98684f9c9c.jpg",
+        "label": "rust",
+        "similarity": 0.9212486743927002
+      },
+      {
+        "path": "black_rot/74319ff96daa9ee87aceb9c45dd8f86f94732e49.jpg",
+        "label": "black_rot",
+        "similarity": 0.9199559688568115
+      },
+      {
+        "path": "rust/300ae06066870a9f4ce085c5daa3d18bbcfa5264.jpg",
+        "label": "rust",
+        "similarity": 0.9199506044387817
+      },
+      {
+        "path": "black_rot/4e456e3c413a92cf6155b3c1b22c695179c09df2.jpg",
+        "label": "black_rot",
+        "similarity": 0.9131487607955933
+      }
+    ]
+  },
+  {
+    "path": "rust/4ff1962423cdd3f2f7b74d955f0a647b8c0a9c0e.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/e071b18abcabe76aafdcc773ce615ca679c41768.jpg",
+        "label": "rust",
+        "similarity": 0.9439449310302734
+      },
+      {
+        "path": "rust/029744b98d6ac24560defec7da603b1e63651a3c.jpg",
+        "label": "rust",
+        "similarity": 0.9267370700836182
+      },
+      {
+        "path": "rust/9f8c9cab34138e1ddbca93c0f16ce8fc9b0a0c6e.jpg",
+        "label": "rust",
+        "similarity": 0.9173911213874817
+      },
+      {
+        "path": "rust/5881f1e353106f31b3cd2cee1ac605b4a72a80ce.jpg",
+        "label": "rust",
+        "similarity": 0.9076985716819763
+      },
+      {
+        "path": "rust/dabf10373e8b41275da0e03913d675c090969a1d.jpg",
+        "label": "rust",
+        "similarity": 0.904845654964447
+      }
+    ]
+  },
+  {
+    "path": "rust/ddf039baaee60e3ca951c77716a391dd15dec63e.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/4ec5bb02cf7902a1d5e99f9822e169de6ab99034.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9176092147827148
+      },
+      {
+        "path": "scab/6cfa2a839ca348d0c14a8db97cf54c53126be049.jpg",
+        "label": "scab",
+        "similarity": 0.9160541892051697
+      },
+      {
+        "path": "scab/6e7f522f66cb4f44f227ec3edc1825aad195ed2a.jpg",
+        "label": "scab",
+        "similarity": 0.9132610559463501
+      },
+      {
+        "path": "powdery_mildew/12eb647d8fe71e16cf96ea4ea3496f2823561179.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9121816158294678
+      },
+      {
+        "path": "black_rot/902b7d434b834a2836ce8c53a75319fad9dfd074.jpg",
+        "label": "black_rot",
+        "similarity": 0.9114094376564026
+      }
+    ]
+  },
+  {
+    "path": "rust/90f189ea06b96f645dc9227df4fdbd5c90cc89cd.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/7e33158be53d5571268e2271df9ff805ed99eb8a.jpg",
+        "label": "rust",
+        "similarity": 0.9314386248588562
+      },
+      {
+        "path": "rust/5cc7fe60b481965ba4df88b4c6bf0b7c7437dd6a.jpg",
+        "label": "rust",
+        "similarity": 0.9299293160438538
+      },
+      {
+        "path": "black_rot/265544aec1b40a6de75ad9bd5d1a679e2da61f38.jpg",
+        "label": "black_rot",
+        "similarity": 0.9248253107070923
+      },
+      {
+        "path": "black_rot/6b92c784bd0b5a84646f52580942279993f83634.jpg",
+        "label": "black_rot",
+        "similarity": 0.9225780963897705
+      },
+      {
+        "path": "black_rot/2ac808d41edc8db50d58bd07bea65904e35e1182.jpg",
+        "label": "black_rot",
+        "similarity": 0.920509397983551
+      }
+    ]
+  },
+  {
+    "path": "rust/d2a480a1d8d5cffd171430d48121400f14479a1f.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/569fc9c48058b01cbae3fd18d764963ded5a540d.jpg",
+        "label": "rust",
+        "similarity": 0.9362614154815674
+      },
+      {
+        "path": "healthy/bdab9976400f6a7857a3e979d6e210891ca22c5f.jpg",
+        "label": "healthy",
+        "similarity": 0.9174994826316833
+      },
+      {
+        "path": "rust/e071b18abcabe76aafdcc773ce615ca679c41768.jpg",
+        "label": "rust",
+        "similarity": 0.9174706935882568
+      },
+      {
+        "path": "rust/9f8c9cab34138e1ddbca93c0f16ce8fc9b0a0c6e.jpg",
+        "label": "rust",
+        "similarity": 0.9151648283004761
+      },
+      {
+        "path": "healthy/58c2f021f33ceb9ec909795b185a3f99fa1ea975.jpg",
+        "label": "healthy",
+        "similarity": 0.9123550653457642
+      }
+    ]
+  },
+  {
+    "path": "rust/141f7309ab681294e3c4faaf1b34b673edad5f94.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/aea61775499365c7dcb9156a89dfb7b8b9030f23.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9302950501441956
+      },
+      {
+        "path": "scab/536271c1dee3f6615a2fdfdd2b1ba8756abfa296.jpg",
+        "label": "scab",
+        "similarity": 0.9254212379455566
+      },
+      {
+        "path": "powdery_mildew/07937c235ba786576dfee96605ae486edc5abfe4.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9202452301979065
+      },
+      {
+        "path": "powdery_mildew/8e34dbd04d3e03887ab8dee266e94a53044088cf.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9196397066116333
+      },
+      {
+        "path": "powdery_mildew/7680b4f49ea1e86e002234885be2e59b25ab9864.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9192811250686646
+      }
+    ]
+  },
+  {
+    "path": "rust/40195d16c128e6a044d79efa496ccf3f0cb579e6.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/dabf10373e8b41275da0e03913d675c090969a1d.jpg",
+        "label": "rust",
+        "similarity": 0.9694030284881592
+      },
+      {
+        "path": "rust/96e815f460849dab5d6d876ad793affd7106eb52.jpg",
+        "label": "rust",
+        "similarity": 0.9655380249023438
+      },
+      {
+        "path": "rust/6df40f7832fcd78399333f9a71db2d1aca5cc555.jpg",
+        "label": "rust",
+        "similarity": 0.9655106067657471
+      },
+      {
+        "path": "rust/d35a88141cc53d1bb3229f91a1ece6316a0a2c44.jpg",
+        "label": "rust",
+        "similarity": 0.9638946652412415
+      },
+      {
+        "path": "rust/15395d4012c6d4f98b125262907868042a7403d1.jpg",
+        "label": "rust",
+        "similarity": 0.9625564217567444
+      }
+    ]
+  },
+  {
+    "path": "rust/26b9e6b533b626bf1f1a5b4bf272af3006934d55.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/61321798a24b18aa85007a0ae839f00415b924bf.jpg",
+        "label": "rust",
+        "similarity": 0.838580846786499
+      },
+      {
+        "path": "rust/f836b688efcd22d04e35746b6f5cd84e41157751.jpg",
+        "label": "rust",
+        "similarity": 0.8321717381477356
+      },
+      {
+        "path": "rust/632f1f3ff4e3861f686603658ca4160d929e1950.jpg",
+        "label": "rust",
+        "similarity": 0.828708291053772
+      },
+      {
+        "path": "rust/d8d8dce5f8828a70aa004f54374741ec21223f8c.jpg",
+        "label": "rust",
+        "similarity": 0.8261503577232361
+      },
+      {
+        "path": "rust/5d1f063a96b2f6f494bade6b787830aaa9c09c69.jpg",
+        "label": "rust",
+        "similarity": 0.822147011756897
+      }
+    ]
+  },
+  {
+    "path": "rust/6d431d958953bc75e9fef8bc8a72e52512d23996.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/92a8dde951ce075aa18d942eb675eb6e8fd0f2e8.jpg",
+        "label": "rust",
+        "similarity": 0.9640533924102783
+      },
+      {
+        "path": "rust/52814e4fae1e38c4107115fa8247bbd9af5cc70b.jpg",
+        "label": "rust",
+        "similarity": 0.9595264196395874
+      },
+      {
+        "path": "rust/c4bff79e03463b9e381a4b48572ab6afcb49375e.jpg",
+        "label": "rust",
+        "similarity": 0.9535337090492249
+      },
+      {
+        "path": "rust/dabf10373e8b41275da0e03913d675c090969a1d.jpg",
+        "label": "rust",
+        "similarity": 0.9491898417472839
+      },
+      {
+        "path": "rust/ed6a5686d7c69de96f26bc949930adefc705132f.jpg",
+        "label": "rust",
+        "similarity": 0.9489670395851135
+      }
+    ]
+  },
+  {
+    "path": "rust/a3039e5734a7b16dd778573486459ee52bbc79a7.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+        "label": "black_rot",
+        "similarity": 0.9589344263076782
+      },
+      {
+        "path": "black_rot/76ea4954ea3181da360ac055150424b4ae4d2b13.jpg",
+        "label": "black_rot",
+        "similarity": 0.9553399682044983
+      },
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9549566507339478
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9506652355194092
+      },
+      {
+        "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+        "label": "scab",
+        "similarity": 0.9501776695251465
+      }
+    ]
+  },
+  {
+    "path": "rust/26d023a620be0427b513bae8f0f04f27791279a4.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/9a13e7b2de4388a51e843a83e0c2cf9ed37c89f6.jpg",
+        "label": "rust",
+        "similarity": 0.9316034317016602
+      },
+      {
+        "path": "rust/09303d558252fee5b2416b004511ef48d164a09e.jpg",
+        "label": "rust",
+        "similarity": 0.9123132824897766
+      },
+      {
+        "path": "rust/fc6d86ee431b6c45f73252b4652354d7ef564f3a.jpg",
+        "label": "rust",
+        "similarity": 0.9097739458084106
+      },
+      {
+        "path": "rust/af675308160c868c156d50d1c78e782ea561b7bf.jpg",
+        "label": "rust",
+        "similarity": 0.9058374762535095
+      },
+      {
+        "path": "rust/52814e4fae1e38c4107115fa8247bbd9af5cc70b.jpg",
+        "label": "rust",
+        "similarity": 0.9031643867492676
+      }
+    ]
+  },
+  {
+    "path": "rust/ec99fe2621a32f817074494cd997ee51988b1dc4.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/af675308160c868c156d50d1c78e782ea561b7bf.jpg",
+        "label": "rust",
+        "similarity": 0.9576831459999084
+      },
+      {
+        "path": "healthy/8647884bed5d9a463d817982b52f930eb285742b.jpg",
+        "label": "healthy",
+        "similarity": 0.9530043601989746
+      },
+      {
+        "path": "rust/96e815f460849dab5d6d876ad793affd7106eb52.jpg",
+        "label": "rust",
+        "similarity": 0.9509192109107971
+      },
+      {
+        "path": "rust/6df40f7832fcd78399333f9a71db2d1aca5cc555.jpg",
+        "label": "rust",
+        "similarity": 0.9496409893035889
+      },
+      {
+        "path": "rust/d35a88141cc53d1bb3229f91a1ece6316a0a2c44.jpg",
+        "label": "rust",
+        "similarity": 0.9455239772796631
+      }
+    ]
+  },
+  {
+    "path": "rust/a202f736a4e99530cbbb178852a3fa5b88985a72.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/ed8923d67d9c4dded1a1c330b4c56d6d016ebd77.jpg",
+        "label": "rust",
+        "similarity": 0.8981870412826538
+      },
+      {
+        "path": "rust/6abb39102f02c05f1e1b9a10571a6143edfd77ba.jpg",
+        "label": "rust",
+        "similarity": 0.892885684967041
+      },
+      {
+        "path": "rust/7b37c06212dcc8deb860ebad437299c0638c3e34.jpg",
+        "label": "rust",
+        "similarity": 0.8909238576889038
+      },
+      {
+        "path": "rust/7e33158be53d5571268e2271df9ff805ed99eb8a.jpg",
+        "label": "rust",
+        "similarity": 0.8904175758361816
+      },
+      {
+        "path": "black_rot/2ac808d41edc8db50d58bd07bea65904e35e1182.jpg",
+        "label": "black_rot",
+        "similarity": 0.8862844705581665
+      }
+    ]
+  },
+  {
+    "path": "rust/7c5c2a2df70165a997ab583b6c61de9fb33139cb.jpg",
+    "split": "validation",
+    "true_label": "rust",
+    "neighbors": [
+      {
+        "path": "rust/d8d8dce5f8828a70aa004f54374741ec21223f8c.jpg",
+        "label": "rust",
+        "similarity": 0.8537697196006775
+      },
+      {
+        "path": "rust/632f1f3ff4e3861f686603658ca4160d929e1950.jpg",
+        "label": "rust",
+        "similarity": 0.8449504375457764
+      },
+      {
+        "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+        "label": "scab",
+        "similarity": 0.8279591798782349
+      },
+      {
+        "path": "rust/d94c5663f5cf32e873797cd6139adfe48fa32788.jpg",
+        "label": "rust",
+        "similarity": 0.8235516548156738
+      },
+      {
+        "path": "rust/61321798a24b18aa85007a0ae839f00415b924bf.jpg",
+        "label": "rust",
+        "similarity": 0.8199580907821655
+      }
+    ]
+  },
+  {
+    "path": "scab/68cd2fd19e824b29e8b1e2b7c682793f7e5d9259.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+        "label": "black_rot",
+        "similarity": 0.9441713094711304
+      },
+      {
+        "path": "scab/c485ac355498d2196667fde1909b6ae1cdc19ef2.jpg",
+        "label": "scab",
+        "similarity": 0.9427601099014282
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9409818649291992
+      },
+      {
+        "path": "powdery_mildew/28589d4fe885e7f947121be670b7803d0df809a0.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9372061491012573
+      },
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9327048063278198
+      }
+    ]
+  },
+  {
+    "path": "scab/faf69bfe6de4e76f1b9532c20c497756a523b138.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/37b274079f8636f34230bde8263ef3cd0d05835a.jpg",
+        "label": "scab",
+        "similarity": 0.9749072194099426
+      },
+      {
+        "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+        "label": "scab",
+        "similarity": 0.969404935836792
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.966062068939209
+      },
+      {
+        "path": "black_rot/b3faa1a38a808c765461e723cc32e57f4e76c5dd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9653723239898682
+      },
+      {
+        "path": "scab/0972691bb0d8e0282ef7bc68d7ef9f170649343c.jpg",
+        "label": "scab",
+        "similarity": 0.9633874893188477
+      }
+    ]
+  },
+  {
+    "path": "scab/e21b9815781b29e42ef519e4dac0035928484f15.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "healthy/dfd7ff108362500003cf95defcb5463afd4189e5.jpg",
+        "label": "healthy",
+        "similarity": 0.971116840839386
+      },
+      {
+        "path": "healthy/a441418d134bc72d28f1041349646cca0f197d4b.jpg",
+        "label": "healthy",
+        "similarity": 0.9708976745605469
+      },
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9682607054710388
+      },
+      {
+        "path": "healthy/1182614995ce8ec605267475949601bc0cdcc57e.jpg",
+        "label": "healthy",
+        "similarity": 0.9671705961227417
+      },
+      {
+        "path": "healthy/390830367b0c6b2dda96975379629859d04489bd.jpg",
+        "label": "healthy",
+        "similarity": 0.9669261574745178
+      }
+    ]
+  },
+  {
+    "path": "scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/d2277113386226eba8666330bc9f59df3eb2bd2e.jpg",
+        "label": "scab",
+        "similarity": 0.9627904891967773
+      },
+      {
+        "path": "scab/f3f920471638e9e5d5754dc108ac20147bae706c.jpg",
+        "label": "scab",
+        "similarity": 0.9614644050598145
+      },
+      {
+        "path": "scab/490a4fe7c5164c795dd643f253f35fb0d3eb1517.jpg",
+        "label": "scab",
+        "similarity": 0.959993839263916
+      },
+      {
+        "path": "black_rot/ac83aa801cc2c41a0f191c312bf1f15c2fd30d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.9593403935432434
+      },
+      {
+        "path": "scab/e23eef8e825d1d1fbe7cdafd7c182a6183b72ee8.jpg",
+        "label": "scab",
+        "similarity": 0.9592002034187317
+      }
+    ]
+  },
+  {
+    "path": "scab/a1f2dddcc066edd8372d87c389d31017553029b9.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/658ce9b5c187d61187030dc4366911392a01bb24.jpg",
+        "label": "scab",
+        "similarity": 0.9604802131652832
+      },
+      {
+        "path": "scab/8e52a29c6ddd6aff373ce7a732fe3f8055f15f1f.jpg",
+        "label": "scab",
+        "similarity": 0.9591807126998901
+      },
+      {
+        "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+        "label": "black_rot",
+        "similarity": 0.9574437141418457
+      },
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9569063782691956
+      },
+      {
+        "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+        "label": "scab",
+        "similarity": 0.9568921327590942
+      }
+    ]
+  },
+  {
+    "path": "scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/c0f0d471f501902c2f9e0ee0fad6a40e0d860e4e.jpg",
+        "label": "scab",
+        "similarity": 0.9656825661659241
+      },
+      {
+        "path": "scab/6c691be6e6a81e6b81e25ffcda72331c4ebef00b.jpg",
+        "label": "scab",
+        "similarity": 0.9524022340774536
+      },
+      {
+        "path": "black_rot/591c127f24deea90bd788d738524f7075fb2aea9.jpg",
+        "label": "black_rot",
+        "similarity": 0.9458016753196716
+      },
+      {
+        "path": "powdery_mildew/05e76538d0c4885a639c772b59a8b8635289cb1a.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9441521763801575
+      },
+      {
+        "path": "scab/37b274079f8636f34230bde8263ef3cd0d05835a.jpg",
+        "label": "scab",
+        "similarity": 0.94306880235672
+      }
+    ]
+  },
+  {
+    "path": "scab/0b784e09126712cdc450fa7d53226b09a2605adf.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+        "label": "scab",
+        "similarity": 0.966071367263794
+      },
+      {
+        "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+        "label": "scab",
+        "similarity": 0.9645503163337708
+      },
+      {
+        "path": "scab/f3f920471638e9e5d5754dc108ac20147bae706c.jpg",
+        "label": "scab",
+        "similarity": 0.9638692140579224
+      },
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.9606008529663086
+      },
+      {
+        "path": "scab/6e7f522f66cb4f44f227ec3edc1825aad195ed2a.jpg",
+        "label": "scab",
+        "similarity": 0.9602664709091187
+      }
+    ]
+  },
+  {
+    "path": "scab/4569c92c21596e397f2c5afac5517c143358492a.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "rust/5881f1e353106f31b3cd2cee1ac605b4a72a80ce.jpg",
+        "label": "rust",
+        "similarity": 0.9505501389503479
+      },
+      {
+        "path": "healthy/fa8ce7ac28a4c42a9d15749244223e37fb44843c.jpg",
+        "label": "healthy",
+        "similarity": 0.9463921785354614
+      },
+      {
+        "path": "rust/b6ef42e3cc7a88faae2ee7cd95e4e69ee0455173.jpg",
+        "label": "rust",
+        "similarity": 0.9455393552780151
+      },
+      {
+        "path": "scab/b5d572a5da55edfb56445d83d1f607a9d109a286.jpg",
+        "label": "scab",
+        "similarity": 0.9453388452529907
+      },
+      {
+        "path": "rust/dabf10373e8b41275da0e03913d675c090969a1d.jpg",
+        "label": "rust",
+        "similarity": 0.943775475025177
+      }
+    ]
+  },
+  {
+    "path": "scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+        "label": "scab",
+        "similarity": 0.9696083068847656
+      },
+      {
+        "path": "powdery_mildew/05e76538d0c4885a639c772b59a8b8635289cb1a.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9657970666885376
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9645150303840637
+      },
+      {
+        "path": "black_rot/ac83aa801cc2c41a0f191c312bf1f15c2fd30d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.9620454907417297
+      },
+      {
+        "path": "scab/f0992dc89dcb30413684e24f93b804501a7e8712.jpg",
+        "label": "scab",
+        "similarity": 0.9588619470596313
+      }
+    ]
+  },
+  {
+    "path": "scab/26b2a7a76fcd13d6be2c4270a2401ebe54e4cc18.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "black_rot/673bf34bbf527cbfb09a6002af26170ce9302f4f.jpg",
+        "label": "black_rot",
+        "similarity": 0.9569952487945557
+      },
+      {
+        "path": "scab/a7a78cb63438e78f3f34d2de161d9769c8444fb6.jpg",
+        "label": "scab",
+        "similarity": 0.9498006701469421
+      },
+      {
+        "path": "scab/a4b31c7db72b861263b343b75fa4f1fe5e13b8c2.jpg",
+        "label": "scab",
+        "similarity": 0.943925142288208
+      },
+      {
+        "path": "scab/c0f0d471f501902c2f9e0ee0fad6a40e0d860e4e.jpg",
+        "label": "scab",
+        "similarity": 0.9425914287567139
+      },
+      {
+        "path": "powdery_mildew/a560962dc138425ed9b0a2a3ce04dfa7c4da07e2.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9421733021736145
+      }
+    ]
+  },
+  {
+    "path": "scab/5ccf89bc47f7def0795df319fde0995427bbd8f0.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/3f3bf19d5600defdefcead03b6a6463170766c35.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9609971046447754
+      },
+      {
+        "path": "scab/1eff28cb8ad6bdf88806a6e4d96022a8c046b619.jpg",
+        "label": "scab",
+        "similarity": 0.9581417441368103
+      },
+      {
+        "path": "scab/ac568df404f46c65bc947b4823bc9e1a0b7780eb.jpg",
+        "label": "scab",
+        "similarity": 0.9564588069915771
+      },
+      {
+        "path": "scab/5bce6e4ed7fb9f0cbda135909149cbc6a0e1d03a.jpg",
+        "label": "scab",
+        "similarity": 0.9545886516571045
+      },
+      {
+        "path": "scab/d2277113386226eba8666330bc9f59df3eb2bd2e.jpg",
+        "label": "scab",
+        "similarity": 0.9532272815704346
+      }
+    ]
+  },
+  {
+    "path": "scab/145b3f88c80d912af91106cf565c332fcaa109ea.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/99d768ba258b16ee5a4d2cd26c57d7117a8233a0.jpg",
+        "label": "scab",
+        "similarity": 0.9523396492004395
+      },
+      {
+        "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+        "label": "black_rot",
+        "similarity": 0.9503902792930603
+      },
+      {
+        "path": "black_rot/c55d404e11241ec26c3b983edf16c53d3a4c94a7.jpg",
+        "label": "black_rot",
+        "similarity": 0.9484940767288208
+      },
+      {
+        "path": "scab/6e7f522f66cb4f44f227ec3edc1825aad195ed2a.jpg",
+        "label": "scab",
+        "similarity": 0.9455272555351257
+      },
+      {
+        "path": "black_rot/654912f205bda47606b3ec9c5a3733a5eccff6e4.jpg",
+        "label": "black_rot",
+        "similarity": 0.9446958899497986
+      }
+    ]
+  },
+  {
+    "path": "scab/8bf1a949b24e6c89c15393cc435d5e4049ca18df.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "healthy/fa8ce7ac28a4c42a9d15749244223e37fb44843c.jpg",
+        "label": "healthy",
+        "similarity": 0.9417518377304077
+      },
+      {
+        "path": "scab/22bf6c45f4e00a42395d9f4e968706d2ade14536.jpg",
+        "label": "scab",
+        "similarity": 0.9374075531959534
+      },
+      {
+        "path": "rust/5881f1e353106f31b3cd2cee1ac605b4a72a80ce.jpg",
+        "label": "rust",
+        "similarity": 0.9363422393798828
+      },
+      {
+        "path": "scab/b7caf5be0be0b8f967d3f39575073ec7fae2b4fb.jpg",
+        "label": "scab",
+        "similarity": 0.9314643740653992
+      },
+      {
+        "path": "scab/86c6c3d0461c4133bc90f5e44177c34433480fa3.jpg",
+        "label": "scab",
+        "similarity": 0.9298682808876038
+      }
+    ]
+  },
+  {
+    "path": "scab/53db5563e27894771c1a424185a02de3405b7d01.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/6cfa2a839ca348d0c14a8db97cf54c53126be049.jpg",
+        "label": "scab",
+        "similarity": 0.9504448175430298
+      },
+      {
+        "path": "scab/490a4fe7c5164c795dd643f253f35fb0d3eb1517.jpg",
+        "label": "scab",
+        "similarity": 0.9491510391235352
+      },
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.9468171000480652
+      },
+      {
+        "path": "black_rot/040605ea5776befc5ef59c5e2ec678c4fb42f820.jpg",
+        "label": "black_rot",
+        "similarity": 0.9454498887062073
+      },
+      {
+        "path": "scab/0972691bb0d8e0282ef7bc68d7ef9f170649343c.jpg",
+        "label": "scab",
+        "similarity": 0.9448122978210449
+      }
+    ]
+  },
+  {
+    "path": "scab/d544622ab591ff70559b30d11640f8fc95fe2b24.jpg",
+    "split": "test",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+        "label": "scab",
+        "similarity": 0.9659009575843811
+      },
+      {
+        "path": "scab/b17a0be90cef3ec798be6b1e1122e82530f4720b.jpg",
+        "label": "scab",
+        "similarity": 0.9619576930999756
+      },
+      {
+        "path": "scab/490a4fe7c5164c795dd643f253f35fb0d3eb1517.jpg",
+        "label": "scab",
+        "similarity": 0.9617480039596558
+      },
+      {
+        "path": "scab/658ce9b5c187d61187030dc4366911392a01bb24.jpg",
+        "label": "scab",
+        "similarity": 0.9538892507553101
+      },
+      {
+        "path": "scab/d2277113386226eba8666330bc9f59df3eb2bd2e.jpg",
+        "label": "scab",
+        "similarity": 0.9530458450317383
+      }
+    ]
+  },
+  {
+    "path": "scab/4e231367133a54dec77399b3741996c6f6487e7c.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9682334661483765
+      },
+      {
+        "path": "scab/c485ac355498d2196667fde1909b6ae1cdc19ef2.jpg",
+        "label": "scab",
+        "similarity": 0.9580196142196655
+      },
+      {
+        "path": "scab/cff1004f1bfaf1dba85f983471f37798a8b32fce.jpg",
+        "label": "scab",
+        "similarity": 0.9503939151763916
+      },
+      {
+        "path": "scab/23e4acb7e379d32445a10a9fd73e5c5db07fc5d6.jpg",
+        "label": "scab",
+        "similarity": 0.9492812752723694
+      },
+      {
+        "path": "black_rot/24a6035e0df4f974a5f035b0052b2b47a2fb3749.jpg",
+        "label": "black_rot",
+        "similarity": 0.9477449655532837
+      }
+    ]
+  },
+  {
+    "path": "scab/a039534e9ba7286131abc6b1a67daf128a67aae7.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/1eff28cb8ad6bdf88806a6e4d96022a8c046b619.jpg",
+        "label": "scab",
+        "similarity": 0.981407642364502
+      },
+      {
+        "path": "scab/ac568df404f46c65bc947b4823bc9e1a0b7780eb.jpg",
+        "label": "scab",
+        "similarity": 0.9700995683670044
+      },
+      {
+        "path": "powdery_mildew/3f3bf19d5600defdefcead03b6a6463170766c35.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9650385975837708
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.9646449685096741
+      },
+      {
+        "path": "scab/8e52a29c6ddd6aff373ce7a732fe3f8055f15f1f.jpg",
+        "label": "scab",
+        "similarity": 0.962520182132721
+      }
+    ]
+  },
+  {
+    "path": "scab/265fc5c56197527d49ea15939f8b9c170d0165dc.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "healthy/95da14f2854d5460f0f4eb57e4b865e1cbff2f7c.jpg",
+        "label": "healthy",
+        "similarity": 0.9656990170478821
+      },
+      {
+        "path": "healthy/23ec58336a48059c4a547751ab9941324c5034e1.jpg",
+        "label": "healthy",
+        "similarity": 0.9616509079933167
+      },
+      {
+        "path": "healthy/60075d67338689ea3450213bf748830d4f45c1a2.jpg",
+        "label": "healthy",
+        "similarity": 0.9598382115364075
+      },
+      {
+        "path": "healthy/3163c88039f8fef500cfb30055952c47314a15a8.jpg",
+        "label": "healthy",
+        "similarity": 0.9585838317871094
+      },
+      {
+        "path": "healthy/6e6d733442e01f4247e1e6c4397ddcc3630ea7f9.jpg",
+        "label": "healthy",
+        "similarity": 0.9557032585144043
+      }
+    ]
+  },
+  {
+    "path": "scab/eb101e2f7b400ca7f02855e7de7591ccdf229a6b.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/de6395a96580261b21e70e865f476542123ff1a6.jpg",
+        "label": "scab",
+        "similarity": 0.9496978521347046
+      },
+      {
+        "path": "scab/a7a78cb63438e78f3f34d2de161d9769c8444fb6.jpg",
+        "label": "scab",
+        "similarity": 0.945454478263855
+      },
+      {
+        "path": "scab/658ce9b5c187d61187030dc4366911392a01bb24.jpg",
+        "label": "scab",
+        "similarity": 0.9437786340713501
+      },
+      {
+        "path": "black_rot/799b156e0b766a598cd79cdec37b4c445d6e2d02.jpg",
+        "label": "black_rot",
+        "similarity": 0.9432193636894226
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9429016709327698
+      }
+    ]
+  },
+  {
+    "path": "scab/79bf15b0f2af796bdbf5ab6b07425e28a55b8f20.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "black_rot/9a9d6650b248440c207a03dd6fe3c5dd7dd88b01.jpg",
+        "label": "black_rot",
+        "similarity": 0.941552996635437
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9407265186309814
+      },
+      {
+        "path": "powdery_mildew/afbb7a712f052b049e5a42a06ce2bcad766d52ef.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9366519451141357
+      },
+      {
+        "path": "scab/4379366c2b5ca2b30e71805c4cc7a6b37f71545d.jpg",
+        "label": "scab",
+        "similarity": 0.9316708445549011
+      },
+      {
+        "path": "scab/c485ac355498d2196667fde1909b6ae1cdc19ef2.jpg",
+        "label": "scab",
+        "similarity": 0.9285669922828674
+      }
+    ]
+  },
+  {
+    "path": "scab/673f736c08652db79477612923778cc7075de095.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/4379366c2b5ca2b30e71805c4cc7a6b37f71545d.jpg",
+        "label": "scab",
+        "similarity": 0.9429271221160889
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.929659366607666
+      },
+      {
+        "path": "black_rot/459014a8cb5ec29e29485754628786e7ac4fe4df.jpg",
+        "label": "black_rot",
+        "similarity": 0.9282461404800415
+      },
+      {
+        "path": "scab/c485ac355498d2196667fde1909b6ae1cdc19ef2.jpg",
+        "label": "scab",
+        "similarity": 0.9270808696746826
+      },
+      {
+        "path": "scab/6da99f084757f073ce89fda02d967dbf6f1dc57e.jpg",
+        "label": "scab",
+        "similarity": 0.9266461133956909
+      }
+    ]
+  },
+  {
+    "path": "scab/a17daed0d54dfdf59c471549370731931339cde2.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/f3f920471638e9e5d5754dc108ac20147bae706c.jpg",
+        "label": "scab",
+        "similarity": 0.9653158187866211
+      },
+      {
+        "path": "scab/37b274079f8636f34230bde8263ef3cd0d05835a.jpg",
+        "label": "scab",
+        "similarity": 0.9630793333053589
+      },
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.9612647294998169
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.9601637125015259
+      },
+      {
+        "path": "scab/b17a0be90cef3ec798be6b1e1122e82530f4720b.jpg",
+        "label": "scab",
+        "similarity": 0.9593505859375
+      }
+    ]
+  },
+  {
+    "path": "scab/b8e97f89f27f5fc7cb69bc252eeee9915cd03090.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/571dbcdca66a5603bfaceb46fb8de93ba9fae494.jpg",
+        "label": "scab",
+        "similarity": 0.9569522738456726
+      },
+      {
+        "path": "scab/86c6c3d0461c4133bc90f5e44177c34433480fa3.jpg",
+        "label": "scab",
+        "similarity": 0.9486676454544067
+      },
+      {
+        "path": "scab/22bf6c45f4e00a42395d9f4e968706d2ade14536.jpg",
+        "label": "scab",
+        "similarity": 0.9424086213111877
+      },
+      {
+        "path": "healthy/d345742d8eb206c1513fa6ed72d53ff8d1944f05.jpg",
+        "label": "healthy",
+        "similarity": 0.9423329830169678
+      },
+      {
+        "path": "scab/b7caf5be0be0b8f967d3f39575073ec7fae2b4fb.jpg",
+        "label": "scab",
+        "similarity": 0.936781108379364
+      }
+    ]
+  },
+  {
+    "path": "scab/aec8ea54b7fff747726cfab2f0dd76b0e4e44fd7.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/e23eef8e825d1d1fbe7cdafd7c182a6183b72ee8.jpg",
+        "label": "scab",
+        "similarity": 0.9707939624786377
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.9685712456703186
+      },
+      {
+        "path": "scab/8e52a29c6ddd6aff373ce7a732fe3f8055f15f1f.jpg",
+        "label": "scab",
+        "similarity": 0.9596813321113586
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9552327990531921
+      },
+      {
+        "path": "scab/490a4fe7c5164c795dd643f253f35fb0d3eb1517.jpg",
+        "label": "scab",
+        "similarity": 0.9551727771759033
+      }
+    ]
+  },
+  {
+    "path": "scab/a7852919d9a98e58c9b81cdeda147cc7a1f282e5.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "black_rot/1736412be48be1d7e6c273969802761872ee1d32.jpg",
+        "label": "black_rot",
+        "similarity": 0.9371956586837769
+      },
+      {
+        "path": "scab/a7a78cb63438e78f3f34d2de161d9769c8444fb6.jpg",
+        "label": "scab",
+        "similarity": 0.9363045692443848
+      },
+      {
+        "path": "scab/74a80841b01784647d80ec2bc0dcfe66d9b703c0.jpg",
+        "label": "scab",
+        "similarity": 0.9343485236167908
+      },
+      {
+        "path": "scab/b6c9eea369eabe5b3666edcdd22fe847c0ebc2af.jpg",
+        "label": "scab",
+        "similarity": 0.9275468587875366
+      },
+      {
+        "path": "scab/1eff28cb8ad6bdf88806a6e4d96022a8c046b619.jpg",
+        "label": "scab",
+        "similarity": 0.9240857362747192
+      }
+    ]
+  },
+  {
+    "path": "scab/2f798cab714d0e9d660fd147fbaf1eccc46b8ac4.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "black_rot/673bf34bbf527cbfb09a6002af26170ce9302f4f.jpg",
+        "label": "black_rot",
+        "similarity": 0.9612848162651062
+      },
+      {
+        "path": "scab/a4b31c7db72b861263b343b75fa4f1fe5e13b8c2.jpg",
+        "label": "scab",
+        "similarity": 0.9555892944335938
+      },
+      {
+        "path": "black_rot/f672f733d08498097875d54e2941b14dd20bd5ec.jpg",
+        "label": "black_rot",
+        "similarity": 0.9503828883171082
+      },
+      {
+        "path": "scab/3cdb7cc35e1c17f5e22ec8702e08bee54c67ca3c.jpg",
+        "label": "scab",
+        "similarity": 0.9459543824195862
+      },
+      {
+        "path": "black_rot/60c9597a886c08bd96c1ed22bd9134f2d50003a5.jpg",
+        "label": "black_rot",
+        "similarity": 0.9447299242019653
+      }
+    ]
+  },
+  {
+    "path": "scab/7227e9ee1349203a60d5e765352ca11251c53bef.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.961103081703186
+      },
+      {
+        "path": "scab/0ae1f9fedd011e3957b206cce9e87c8af20591b3.jpg",
+        "label": "scab",
+        "similarity": 0.9503926634788513
+      },
+      {
+        "path": "scab/b4ce1aeca7715c0fcc87bdd01afce830fc8af81b.jpg",
+        "label": "scab",
+        "similarity": 0.9503852725028992
+      },
+      {
+        "path": "scab/6c691be6e6a81e6b81e25ffcda72331c4ebef00b.jpg",
+        "label": "scab",
+        "similarity": 0.9492456912994385
+      },
+      {
+        "path": "scab/6da99f084757f073ce89fda02d967dbf6f1dc57e.jpg",
+        "label": "scab",
+        "similarity": 0.9482136964797974
+      }
+    ]
+  },
+  {
+    "path": "scab/8c95bf46de105e93a1f6ece88c4faca9a314c0e5.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "healthy/d345742d8eb206c1513fa6ed72d53ff8d1944f05.jpg",
+        "label": "healthy",
+        "similarity": 0.9597486257553101
+      },
+      {
+        "path": "healthy/8647884bed5d9a463d817982b52f930eb285742b.jpg",
+        "label": "healthy",
+        "similarity": 0.942877471446991
+      },
+      {
+        "path": "healthy/903dbadf3923c7cc208f412964b578e476a08019.jpg",
+        "label": "healthy",
+        "similarity": 0.941794753074646
+      },
+      {
+        "path": "healthy/dc3a64802436b1eeaa765b83b6235d7e46f26ccf.jpg",
+        "label": "healthy",
+        "similarity": 0.9406321048736572
+      },
+      {
+        "path": "healthy/4f2a7fc14ea1636d8b20ad2c4bd2a2e615b7762a.jpg",
+        "label": "healthy",
+        "similarity": 0.9388517141342163
+      }
+    ]
+  },
+  {
+    "path": "scab/cceb2c6d5f1e6562a9ed696e10554cfe80e37b0b.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "scab/5b76159d2ed7c63618afa823612a8bddb3a72274.jpg",
+        "label": "scab",
+        "similarity": 0.9606216549873352
+      },
+      {
+        "path": "scab/b6c9eea369eabe5b3666edcdd22fe847c0ebc2af.jpg",
+        "label": "scab",
+        "similarity": 0.954275906085968
+      },
+      {
+        "path": "scab/e2a75d57f4a3bbbb989d27c9c1aa8904b4f42a80.jpg",
+        "label": "scab",
+        "similarity": 0.9445273876190186
+      },
+      {
+        "path": "scab/99d768ba258b16ee5a4d2cd26c57d7117a8233a0.jpg",
+        "label": "scab",
+        "similarity": 0.9442108869552612
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9424884915351868
+      }
+    ]
+  },
+  {
+    "path": "scab/353bbe30fcc44c3c66cb310c2e29134cae6e41c0.jpg",
+    "split": "validation",
+    "true_label": "scab",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/4ec5bb02cf7902a1d5e99f9822e169de6ab99034.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9634210467338562
+      },
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.9630337953567505
+      },
+      {
+        "path": "black_rot/902b7d434b834a2836ce8c53a75319fad9dfd074.jpg",
+        "label": "black_rot",
+        "similarity": 0.9606961607933044
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.9597746133804321
+      },
+      {
+        "path": "scab/0972691bb0d8e0282ef7bc68d7ef9f170649343c.jpg",
+        "label": "scab",
+        "similarity": 0.9596707820892334
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/c807f50c2d9668d2bcebf492161cdd4645f3f3c0.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/3d85a572923849bb782d5141592a0a0fc1b05196.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9306074380874634
+      },
+      {
+        "path": "powdery_mildew/a7a08a390c725baaa8bfcfccb705d25aaaf0af90.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9241663813591003
+      },
+      {
+        "path": "powdery_mildew/3d643684a40a6bf4f031cfa4477311ea3112fcee.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9201345443725586
+      },
+      {
+        "path": "powdery_mildew/126fe3d5958d51da4c6d87646ce37cd33be74e39.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9164900779724121
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9141762256622314
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/11668e93208455f893a2b54e83348a0e1a8c37c7.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.9659788608551025
+      },
+      {
+        "path": "scab/1da969c60056f52a7ee7141a11b3e8bcf9a23a6b.jpg",
+        "label": "scab",
+        "similarity": 0.9625226259231567
+      },
+      {
+        "path": "powdery_mildew/8d25c8e9d10e085c68fd71051d3d02f75ffe5fbf.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9608791470527649
+      },
+      {
+        "path": "black_rot/b3faa1a38a808c765461e723cc32e57f4e76c5dd.jpg",
+        "label": "black_rot",
+        "similarity": 0.9608665108680725
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9605541229248047
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/e2aaac8d85ea8a118c2928eb84033eb7078b3081.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9217169880867004
+      },
+      {
+        "path": "powdery_mildew/bd08350f6f31648de326a57069c88d3469acc156.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9207746386528015
+      },
+      {
+        "path": "black_rot/799b156e0b766a598cd79cdec37b4c445d6e2d02.jpg",
+        "label": "black_rot",
+        "similarity": 0.9157633781433105
+      },
+      {
+        "path": "powdery_mildew/4dc40f1837b922449116788a207676d75beaeb4f.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9154583215713501
+      },
+      {
+        "path": "powdery_mildew/126fe3d5958d51da4c6d87646ce37cd33be74e39.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9131947755813599
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/56787863851bbce1504741794f9d0a06e0e83402.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/50d58168b7a6ba552e0a75fc0187c6e293e103d1.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9291455745697021
+      },
+      {
+        "path": "powdery_mildew/a7a08a390c725baaa8bfcfccb705d25aaaf0af90.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9263042211532593
+      },
+      {
+        "path": "powdery_mildew/51a76d364ca5ce11f2716751f8f7ddef24124d04.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9259178638458252
+      },
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9213555455207825
+      },
+      {
+        "path": "powdery_mildew/5ea7fc25c61c1b617d2083d922d54458a812992d.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9210847616195679
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/eee90d4e6a721b0eee04ebd9ac56e9d7756d06a5.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9371094107627869
+      },
+      {
+        "path": "powdery_mildew/126fe3d5958d51da4c6d87646ce37cd33be74e39.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9316083788871765
+      },
+      {
+        "path": "powdery_mildew/28589d4fe885e7f947121be670b7803d0df809a0.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9263502359390259
+      },
+      {
+        "path": "powdery_mildew/a6a624193544361144ca779a43dd35f7749ebe83.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9215060472488403
+      },
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9178143739700317
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/2a5b61aa87cb662bffe2a9f3a3831bcdc59cc77d.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9146257042884827
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9138231873512268
+      },
+      {
+        "path": "powdery_mildew/5ea7fc25c61c1b617d2083d922d54458a812992d.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9131840467453003
+      },
+      {
+        "path": "powdery_mildew/36399cdacd2a5167dfcae9a60d3214e80e29f6a8.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9129023551940918
+      },
+      {
+        "path": "powdery_mildew/c7e2fdd6d6350825c5552fe88b6285d32688b451.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9124780297279358
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/59594ad399b0862248272fb2a5b966ab022f7934.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/3091f0cc0531ce4faddf0bfe415c79d395dfb121.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9371346235275269
+      },
+      {
+        "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+        "label": "scab",
+        "similarity": 0.9320774078369141
+      },
+      {
+        "path": "black_rot/4114a60a38a100e155ef866e06624e37ae8fdd31.jpg",
+        "label": "black_rot",
+        "similarity": 0.9314302206039429
+      },
+      {
+        "path": "powdery_mildew/02e2eb7f4a1ce40f2b449004f6323189cbb30c52.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9306977987289429
+      },
+      {
+        "path": "powdery_mildew/617c7464914dede9c74b0c124601088aee36c607.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9270831346511841
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/70372cc8b4c9e115a5380fee7f6d9bd55cbdf8dd.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/76ec65b0616004f4434a15240d25a50c4a7b8ca7.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9276713728904724
+      },
+      {
+        "path": "scab/d2277113386226eba8666330bc9f59df3eb2bd2e.jpg",
+        "label": "scab",
+        "similarity": 0.9273523092269897
+      },
+      {
+        "path": "powdery_mildew/6d6f898de73c90c59f68597410c4449e480a39d4.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9221196174621582
+      },
+      {
+        "path": "scab/ef51bc49a3d6c084e360f2015f7d4dc28891aaa6.jpg",
+        "label": "scab",
+        "similarity": 0.9213345050811768
+      },
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.918984591960907
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "black_rot/459014a8cb5ec29e29485754628786e7ac4fe4df.jpg",
+        "label": "black_rot",
+        "similarity": 0.9410408735275269
+      },
+      {
+        "path": "powdery_mildew/8e34dbd04d3e03887ab8dee266e94a53044088cf.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9407954216003418
+      },
+      {
+        "path": "powdery_mildew/afbb7a712f052b049e5a42a06ce2bcad766d52ef.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.93476402759552
+      },
+      {
+        "path": "scab/d57a1186624fa5d6bf55d4ec47b2e5726a021e69.jpg",
+        "label": "scab",
+        "similarity": 0.9278762340545654
+      },
+      {
+        "path": "scab/f3529e1db4cf9edcdc7941a85f68a7d0af958d4a.jpg",
+        "label": "scab",
+        "similarity": 0.9233242273330688
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/7c05e04518bac499de0435071e03da4a62bd5127.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/3091f0cc0531ce4faddf0bfe415c79d395dfb121.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9336761236190796
+      },
+      {
+        "path": "scab/d2277113386226eba8666330bc9f59df3eb2bd2e.jpg",
+        "label": "scab",
+        "similarity": 0.9311840534210205
+      },
+      {
+        "path": "powdery_mildew/21414b3c62616b8bf607674e30ca854a31750a63.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9259030818939209
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9248122572898865
+      },
+      {
+        "path": "powdery_mildew/05e76538d0c4885a639c772b59a8b8635289cb1a.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.922672688961029
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/1ccae6683fad5f878e687b315a31c42bec5449a2.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+        "label": "scab",
+        "similarity": 0.9240099191665649
+      },
+      {
+        "path": "powdery_mildew/21414b3c62616b8bf607674e30ca854a31750a63.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9193322658538818
+      },
+      {
+        "path": "black_rot/7b4435f785b87c9cc9385ee63df4ce1efc081b7d.jpg",
+        "label": "black_rot",
+        "similarity": 0.9149459600448608
+      },
+      {
+        "path": "black_rot/f672f733d08498097875d54e2941b14dd20bd5ec.jpg",
+        "label": "black_rot",
+        "similarity": 0.912398636341095
+      },
+      {
+        "path": "powdery_mildew/02e2eb7f4a1ce40f2b449004f6323189cbb30c52.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9113350510597229
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/b575b7dd13dd05174c77d9659036c70d41c04f59.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/afbb7a712f052b049e5a42a06ce2bcad766d52ef.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9518840312957764
+      },
+      {
+        "path": "black_rot/459014a8cb5ec29e29485754628786e7ac4fe4df.jpg",
+        "label": "black_rot",
+        "similarity": 0.9487408399581909
+      },
+      {
+        "path": "black_rot/1740b504d71d357b098ac2482121667346ca7be2.jpg",
+        "label": "black_rot",
+        "similarity": 0.9460079073905945
+      },
+      {
+        "path": "powdery_mildew/8e34dbd04d3e03887ab8dee266e94a53044088cf.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9372091293334961
+      },
+      {
+        "path": "black_rot/6482a3f89b56ce2655b46408cbd03251f606dc54.jpg",
+        "label": "black_rot",
+        "similarity": 0.9369567632675171
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/b83bf3baa659c2f3507637e6485929c0678e2a9f.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/bd08350f6f31648de326a57069c88d3469acc156.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.917944610118866
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9067081212997437
+      },
+      {
+        "path": "powdery_mildew/21414b3c62616b8bf607674e30ca854a31750a63.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9036467671394348
+      },
+      {
+        "path": "powdery_mildew/c7e2fdd6d6350825c5552fe88b6285d32688b451.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9021245241165161
+      },
+      {
+        "path": "powdery_mildew/36399cdacd2a5167dfcae9a60d3214e80e29f6a8.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9020063281059265
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/fa612e002ebb3f8fef9f4c94f579be6fb2e9a334.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/8e34dbd04d3e03887ab8dee266e94a53044088cf.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9653971791267395
+      },
+      {
+        "path": "powdery_mildew/afbb7a712f052b049e5a42a06ce2bcad766d52ef.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9573771953582764
+      },
+      {
+        "path": "powdery_mildew/4ec5bb02cf7902a1d5e99f9822e169de6ab99034.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9523752927780151
+      },
+      {
+        "path": "powdery_mildew/aea61775499365c7dcb9156a89dfb7b8b9030f23.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9442469477653503
+      },
+      {
+        "path": "scab/f3529e1db4cf9edcdc7941a85f68a7d0af958d4a.jpg",
+        "label": "scab",
+        "similarity": 0.942233681678772
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/9cf682490abf269c032f2cf3a38d371aa0ad6063.jpg",
+    "split": "test",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "black_rot/459014a8cb5ec29e29485754628786e7ac4fe4df.jpg",
+        "label": "black_rot",
+        "similarity": 0.9584845304489136
+      },
+      {
+        "path": "scab/6da99f084757f073ce89fda02d967dbf6f1dc57e.jpg",
+        "label": "scab",
+        "similarity": 0.9526283144950867
+      },
+      {
+        "path": "scab/0ae1f9fedd011e3957b206cce9e87c8af20591b3.jpg",
+        "label": "scab",
+        "similarity": 0.9469147324562073
+      },
+      {
+        "path": "scab/6d83a908ddcdbdb60171bf493d1f7cecfd77bdc2.jpg",
+        "label": "scab",
+        "similarity": 0.9466344714164734
+      },
+      {
+        "path": "scab/53aac6c209c6338658071da01b6bfdd502c66778.jpg",
+        "label": "scab",
+        "similarity": 0.9460819363594055
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/bbbea401144d8aba93c42df28dcca78d2f36a91e.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9647742509841919
+      },
+      {
+        "path": "powdery_mildew/ad36850288cf4d8d50705ad56e9566ad8365a084.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9487240314483643
+      },
+      {
+        "path": "powdery_mildew/dfe6cf12233c2e31df1093b562eb8eefff49d66c.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9443114995956421
+      },
+      {
+        "path": "powdery_mildew/3091f0cc0531ce4faddf0bfe415c79d395dfb121.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9438990950584412
+      },
+      {
+        "path": "powdery_mildew/86946922e0655398ff69c42b60f3f706fe734223.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9437916278839111
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/b3a8d72ffd19143f744f531180c09070df3c18bd.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/3091f0cc0531ce4faddf0bfe415c79d395dfb121.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9583572149276733
+      },
+      {
+        "path": "powdery_mildew/bd08350f6f31648de326a57069c88d3469acc156.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9520226120948792
+      },
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9469310641288757
+      },
+      {
+        "path": "black_rot/0574eb049ebbfb8260892f64c03cbc45884b5bb6.jpg",
+        "label": "black_rot",
+        "similarity": 0.9427731037139893
+      },
+      {
+        "path": "powdery_mildew/a7a08a390c725baaa8bfcfccb705d25aaaf0af90.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9407114386558533
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/5389e9ba74277cd243fc7e4f896b43acff93cf20.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "black_rot/902b7d434b834a2836ce8c53a75319fad9dfd074.jpg",
+        "label": "black_rot",
+        "similarity": 0.9419021606445312
+      },
+      {
+        "path": "powdery_mildew/542cff2ab6fa2be4deed793398cc2d603d8be861.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9392911195755005
+      },
+      {
+        "path": "scab/93da6401878fb0f06da9b43e6855b9dc4ac29fa3.jpg",
+        "label": "scab",
+        "similarity": 0.9382650852203369
+      },
+      {
+        "path": "black_rot/6d365dc5b3803a84277cd54b19367bb6ab47e4e0.jpg",
+        "label": "black_rot",
+        "similarity": 0.9377597570419312
+      },
+      {
+        "path": "black_rot/1ce60dfc32201b0aa08ad4b5cb20868c94d92d26.jpg",
+        "label": "black_rot",
+        "similarity": 0.936683177947998
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/8f805a4591c4430800241da73d8c73a3df428e59.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/126fe3d5958d51da4c6d87646ce37cd33be74e39.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9468386173248291
+      },
+      {
+        "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9442049264907837
+      },
+      {
+        "path": "powdery_mildew/3d643684a40a6bf4f031cfa4477311ea3112fcee.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.942264199256897
+      },
+      {
+        "path": "black_rot/6c34ce7db0da966e08af68da32aa0ea790ff9785.jpg",
+        "label": "black_rot",
+        "similarity": 0.9407072067260742
+      },
+      {
+        "path": "scab/ef51bc49a3d6c084e360f2015f7d4dc28891aaa6.jpg",
+        "label": "scab",
+        "similarity": 0.9404189586639404
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/8e05784d19a50503532bceaa5af0c2eb4e779503.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/dfe6cf12233c2e31df1093b562eb8eefff49d66c.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9328615069389343
+      },
+      {
+        "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9320316910743713
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9308263659477234
+      },
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9269366264343262
+      },
+      {
+        "path": "powdery_mildew/4dc40f1837b922449116788a207676d75beaeb4f.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9245752096176147
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/6eba2f6b8018b466c6057d0ad9495e8e2f8074d2.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/dfe6cf12233c2e31df1093b562eb8eefff49d66c.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9566117525100708
+      },
+      {
+        "path": "powdery_mildew/1a83e40a2559e64c761911a3ba80ad44d1c82728.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9469327926635742
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9463606476783752
+      },
+      {
+        "path": "powdery_mildew/21414b3c62616b8bf607674e30ca854a31750a63.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9440171718597412
+      },
+      {
+        "path": "powdery_mildew/86946922e0655398ff69c42b60f3f706fe734223.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9387706518173218
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/f2fdfb8ea4ebfa4bc26bd47a63438d25e6b56044.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9388025403022766
+      },
+      {
+        "path": "powdery_mildew/c7e2fdd6d6350825c5552fe88b6285d32688b451.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9339529871940613
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9333407878875732
+      },
+      {
+        "path": "powdery_mildew/4dc40f1837b922449116788a207676d75beaeb4f.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.932992696762085
+      },
+      {
+        "path": "powdery_mildew/6a4e2947b9b3f4c02deee4c43d6e6fd3aa3c4edd.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9272730946540833
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/03bbf6e65db5a89dcbce6baca4f88fb0c89f8b6f.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/00873a15a723e4ce6c66b7549423a588e1ffeb35.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9145137071609497
+      },
+      {
+        "path": "powdery_mildew/50d58168b7a6ba552e0a75fc0187c6e293e103d1.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9117785692214966
+      },
+      {
+        "path": "powdery_mildew/d5a3bacdbaa64a8e731cd406d2596f93094301e9.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9113376140594482
+      },
+      {
+        "path": "powdery_mildew/ad36850288cf4d8d50705ad56e9566ad8365a084.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9108225703239441
+      },
+      {
+        "path": "scab/ee7854d787242d388846bee7f52745b495e752d1.jpg",
+        "label": "scab",
+        "similarity": 0.9067934155464172
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/71d7e0965df15a062766967ee715f93540e3c921.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/8e34dbd04d3e03887ab8dee266e94a53044088cf.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9579336643218994
+      },
+      {
+        "path": "scab/d57a1186624fa5d6bf55d4ec47b2e5726a021e69.jpg",
+        "label": "scab",
+        "similarity": 0.9577805995941162
+      },
+      {
+        "path": "powdery_mildew/aea61775499365c7dcb9156a89dfb7b8b9030f23.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9421468377113342
+      },
+      {
+        "path": "powdery_mildew/4ec5bb02cf7902a1d5e99f9822e169de6ab99034.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9364776015281677
+      },
+      {
+        "path": "powdery_mildew/afbb7a712f052b049e5a42a06ce2bcad766d52ef.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9358853101730347
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/fa54c16495df8e0ea1158d97e53b649c95917df9.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/50d58168b7a6ba552e0a75fc0187c6e293e103d1.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9556655287742615
+      },
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9449789524078369
+      },
+      {
+        "path": "powdery_mildew/9adf7cffa1d8bf411f9737e6e3040625898abc19.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.943551778793335
+      },
+      {
+        "path": "powdery_mildew/3091f0cc0531ce4faddf0bfe415c79d395dfb121.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9432666301727295
+      },
+      {
+        "path": "powdery_mildew/6d6f898de73c90c59f68597410c4449e480a39d4.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9407574534416199
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/eef3d3fe5255e6b4b1e353301399686638c73787.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9464129209518433
+      },
+      {
+        "path": "powdery_mildew/e369ca4406c12b89620ee26b0001797f29e7f86f.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9450931549072266
+      },
+      {
+        "path": "black_rot/2ac808d41edc8db50d58bd07bea65904e35e1182.jpg",
+        "label": "black_rot",
+        "similarity": 0.9435807466506958
+      },
+      {
+        "path": "powdery_mildew/a6a624193544361144ca779a43dd35f7749ebe83.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9410760998725891
+      },
+      {
+        "path": "powdery_mildew/bd08350f6f31648de326a57069c88d3469acc156.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.941002607345581
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/5a60ed3d166e48ce3783b2fcda3abca9bb00705a.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "healthy/1182614995ce8ec605267475949601bc0cdcc57e.jpg",
+        "label": "healthy",
+        "similarity": 0.9242731928825378
+      },
+      {
+        "path": "powdery_mildew/ad36850288cf4d8d50705ad56e9566ad8365a084.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9238568544387817
+      },
+      {
+        "path": "powdery_mildew/0c3ab67643d39c03a66ba7b37b2cc195fa5070ce.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.920958399772644
+      },
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9208410978317261
+      },
+      {
+        "path": "powdery_mildew/86946922e0655398ff69c42b60f3f706fe734223.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9205335378646851
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/3cdcfd4a58ddf1229afa793a1537e815fedac574.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9339291453361511
+      },
+      {
+        "path": "powdery_mildew/86946922e0655398ff69c42b60f3f706fe734223.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.932329535484314
+      },
+      {
+        "path": "powdery_mildew/a7a08a390c725baaa8bfcfccb705d25aaaf0af90.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9297890663146973
+      },
+      {
+        "path": "powdery_mildew/42b83548f4cc365ee94702fe6790d21f754a111d.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.921021580696106
+      },
+      {
+        "path": "powdery_mildew/3d85a572923849bb782d5141592a0a0fc1b05196.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9193645715713501
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/be0380621853d7e1a641c26eeb752bd9bd6e2ded.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/57a455de022cdfed1087ba634d00eefc5a370dd5.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9583922624588013
+      },
+      {
+        "path": "powdery_mildew/c7c425c973a58e493b768f09c370f89832e0c191.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9561110138893127
+      },
+      {
+        "path": "powdery_mildew/617c7464914dede9c74b0c124601088aee36c607.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9482563734054565
+      },
+      {
+        "path": "powdery_mildew/3091f0cc0531ce4faddf0bfe415c79d395dfb121.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9451062679290771
+      },
+      {
+        "path": "powdery_mildew/2f7aa64a7e09f6817e1d6dd375fa6e70360dbc80.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9448896646499634
+      }
+    ]
+  },
+  {
+    "path": "powdery_mildew/d828e9318aec80458a91c3517b261a1eae37959f.jpg",
+    "split": "validation",
+    "true_label": "powdery_mildew",
+    "neighbors": [
+      {
+        "path": "powdery_mildew/a6a624193544361144ca779a43dd35f7749ebe83.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9532620906829834
+      },
+      {
+        "path": "black_rot/0574eb049ebbfb8260892f64c03cbc45884b5bb6.jpg",
+        "label": "black_rot",
+        "similarity": 0.9362505078315735
+      },
+      {
+        "path": "powdery_mildew/c7e2fdd6d6350825c5552fe88b6285d32688b451.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9297089576721191
+      },
+      {
+        "path": "powdery_mildew/fe99c60e82e4156b86a4d45f0962958f23901436.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9297060966491699
+      },
+      {
+        "path": "powdery_mildew/5e11cf0b9c4912d53440e45cdcda1bbf77138077.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.9274532198905945
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/24e8c70df16e91e55083c2324195b61b04962332.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/1dc35f7737cbc82794cae7252ada60c6b7839d31.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.910519003868103
+      },
+      {
+        "path": "alternaria_leaf_spot/809f04641cab1e089ddcb44010d230e450d118da.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9032479524612427
+      },
+      {
+        "path": "alternaria_leaf_spot/0a6c5c1a69aac0f520c0565e1543e760b710110d.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9011818170547485
+      },
+      {
+        "path": "alternaria_leaf_spot/6964cd16b69f8c5889a1faae4a3cfe47472db3b8.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8987868428230286
+      },
+      {
+        "path": "alternaria_leaf_spot/bf74f04c7cd29e65442ecb7db5de2b13afcd42ec.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8985534906387329
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/f29512ea31fa37976786f3cfbaca0171f7e1704b.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/506c059d0bb73fc7153c42c93b6bf7dcc8cc4385.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9717876315116882
+      },
+      {
+        "path": "alternaria_leaf_spot/2615e55dae21fe3a1638d4c5d2d40d072f905fd5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9622963070869446
+      },
+      {
+        "path": "alternaria_leaf_spot/63692f2b71536d1a55b0fc4fdc08750ce88ddf68.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9593100547790527
+      },
+      {
+        "path": "alternaria_leaf_spot/653080c12510b0284412de8989617f5879f44734.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9563642740249634
+      },
+      {
+        "path": "alternaria_leaf_spot/e9bdd445a313ed743e1fdac6c5f63e3f4625fdef.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9504255652427673
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/b0193acc52b5f2fe411892d31e9477cc993b3329.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/c3c46f56d7df7ad89a5e59ddc7eab9f696a7c44b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9555225372314453
+      },
+      {
+        "path": "alternaria_leaf_spot/1dc35f7737cbc82794cae7252ada60c6b7839d31.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9486222267150879
+      },
+      {
+        "path": "alternaria_leaf_spot/a4c0827542de799b231c9613061c7898f4c1f953.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9337950944900513
+      },
+      {
+        "path": "alternaria_leaf_spot/c6ec6a50fd5ee28ae332235a809cedf4b22e7ee0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9283936023712158
+      },
+      {
+        "path": "alternaria_leaf_spot/483c08a88ef15ee0fce1380e56f5b1a8a1ef453a.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9144113063812256
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/6e00b58f897f0708f8b04d81f35f509897130fc3.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/f44290a65a506c97576e53932bd1015738113f20.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9748148322105408
+      },
+      {
+        "path": "alternaria_leaf_spot/e9bdd445a313ed743e1fdac6c5f63e3f4625fdef.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9719964861869812
+      },
+      {
+        "path": "alternaria_leaf_spot/9a82ad6a133b56cc7939088a9d6a9b73b96a2b7d.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9691762924194336
+      },
+      {
+        "path": "alternaria_leaf_spot/63692f2b71536d1a55b0fc4fdc08750ce88ddf68.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9669542908668518
+      },
+      {
+        "path": "alternaria_leaf_spot/653080c12510b0284412de8989617f5879f44734.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9623744487762451
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/c11a08c052474c602b735528f8ea9391e61395c0.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/20335d754c4f17188803992bba6bc66c61d8b846.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8739219903945923
+      },
+      {
+        "path": "alternaria_leaf_spot/8c546d89b82da90228ba8d950d2e462e0f62d713.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8689073324203491
+      },
+      {
+        "path": "alternaria_leaf_spot/653080c12510b0284412de8989617f5879f44734.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.868789792060852
+      },
+      {
+        "path": "alternaria_leaf_spot/cecc3f9e9517acfa649f1e0812668b53eb396fe5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8654756546020508
+      },
+      {
+        "path": "alternaria_leaf_spot/63692f2b71536d1a55b0fc4fdc08750ce88ddf68.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.864824652671814
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/01d32027562f3f4d40d36a2edc9e4e652ee68fb1.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/6ac3fb40aa79681a8f7f2ff5a14e7a1d4a4e10f9.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9724427461624146
+      },
+      {
+        "path": "alternaria_leaf_spot/63692f2b71536d1a55b0fc4fdc08750ce88ddf68.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9695096015930176
+      },
+      {
+        "path": "alternaria_leaf_spot/c4c3125baaee680fb6d905a85167498424e1ac25.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9645949602127075
+      },
+      {
+        "path": "alternaria_leaf_spot/2615e55dae21fe3a1638d4c5d2d40d072f905fd5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9615077972412109
+      },
+      {
+        "path": "alternaria_leaf_spot/506c059d0bb73fc7153c42c93b6bf7dcc8cc4385.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9609375596046448
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/79170431848c85709c4be6a886e6f68d0f0da473.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "scab/536271c1dee3f6615a2fdfdd2b1ba8756abfa296.jpg",
+        "label": "scab",
+        "similarity": 0.8899344205856323
+      },
+      {
+        "path": "scab/649d2dc1fade4675848a377c7c00839b03acd8df.jpg",
+        "label": "scab",
+        "similarity": 0.8765689730644226
+      },
+      {
+        "path": "powdery_mildew/0210283bd36a05a5f25af0db36b6888f13c7c1aa.jpg",
+        "label": "powdery_mildew",
+        "similarity": 0.873775839805603
+      },
+      {
+        "path": "black_rot/7b4435f785b87c9cc9385ee63df4ce1efc081b7d.jpg",
+        "label": "black_rot",
+        "similarity": 0.8680857419967651
+      },
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.8677537441253662
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/05d5d1ecc5331a2499af97376df32382a9cae7f9.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "black_rot/74319ff96daa9ee87aceb9c45dd8f86f94732e49.jpg",
+        "label": "black_rot",
+        "similarity": 0.9168242812156677
+      },
+      {
+        "path": "scab/c485ac355498d2196667fde1909b6ae1cdc19ef2.jpg",
+        "label": "scab",
+        "similarity": 0.9160503149032593
+      },
+      {
+        "path": "rust/7b37c06212dcc8deb860ebad437299c0638c3e34.jpg",
+        "label": "rust",
+        "similarity": 0.9153999090194702
+      },
+      {
+        "path": "black_rot/6aae1a3312274295f5e873b8cbeef076fe970aaa.jpg",
+        "label": "black_rot",
+        "similarity": 0.915251612663269
+      },
+      {
+        "path": "black_rot/1064a68b7c71cf9fd4aff2f3f5363cf8e6c7ef09.jpg",
+        "label": "black_rot",
+        "similarity": 0.9146941900253296
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/85949c8d9feb774aa3544ed518224f6bbc20319c.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/97a43e80f39b4a0e2238a1e6f1f22aac8cf9f813.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.941135048866272
+      },
+      {
+        "path": "alternaria_leaf_spot/483c08a88ef15ee0fce1380e56f5b1a8a1ef453a.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9333382844924927
+      },
+      {
+        "path": "alternaria_leaf_spot/8ad533e590d1fafffe562dd4710d299c36118838.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9326471090316772
+      },
+      {
+        "path": "alternaria_leaf_spot/c815f2ad3314235a461b03f763a124a61fb6532f.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9303556680679321
+      },
+      {
+        "path": "alternaria_leaf_spot/f566861b9a088c2a283e2b9e1813e24ead32d330.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9266577959060669
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/0559c2eef7a311f34e1d97c8ae0c5d5bffd9163a.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/2615e55dae21fe3a1638d4c5d2d40d072f905fd5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8804405927658081
+      },
+      {
+        "path": "scab/b7caf5be0be0b8f967d3f39575073ec7fae2b4fb.jpg",
+        "label": "scab",
+        "similarity": 0.8756079077720642
+      },
+      {
+        "path": "rust/6df40f7832fcd78399333f9a71db2d1aca5cc555.jpg",
+        "label": "rust",
+        "similarity": 0.8698681592941284
+      },
+      {
+        "path": "scab/d691cb6968c7845a8bc145bce97ffa2e5d4f4ae6.jpg",
+        "label": "scab",
+        "similarity": 0.8679229617118835
+      },
+      {
+        "path": "healthy/fa8ce7ac28a4c42a9d15749244223e37fb44843c.jpg",
+        "label": "healthy",
+        "similarity": 0.8655536770820618
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/fbf6e7e4004635f23f9087dc93e027cd26bb96d0.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/ba6f169a9598cd22dcce692373f56f7f13bf3584.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9460403919219971
+      },
+      {
+        "path": "alternaria_leaf_spot/24672aa1c166128c92143a4f98aed599361e56f0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9426191449165344
+      },
+      {
+        "path": "rust/f7be2edb0f4767ab51eea4125efc33fd4a466070.jpg",
+        "label": "rust",
+        "similarity": 0.9362745881080627
+      },
+      {
+        "path": "alternaria_leaf_spot/e9bdd445a313ed743e1fdac6c5f63e3f4625fdef.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9335376024246216
+      },
+      {
+        "path": "alternaria_leaf_spot/145e8ee975912f8b32001533b30ad897a2d2f21f.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9335188269615173
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/98acc23b820527a74d4e09ded5acd499fce4f584.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/32d329d3c9ceba06c8e77076ae9bbb899dfbf24a.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9341800808906555
+      },
+      {
+        "path": "alternaria_leaf_spot/ac85d880fddb0712ac5f413af7e7c97b17e62ec6.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9276368021965027
+      },
+      {
+        "path": "alternaria_leaf_spot/9c973a02c3bc94901aca1f18929a2371c71ab9b8.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9269679188728333
+      },
+      {
+        "path": "alternaria_leaf_spot/84ce70b88c6921ea76d64880fef5c65e88bc83f8.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9149688482284546
+      },
+      {
+        "path": "alternaria_leaf_spot/c09fbd68690c0d14ce452937a40bb9ed58e1f1a0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9141494035720825
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/786ec513fb549e4fa0ba2a28af52de9c488b7f40.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/d2e480f47f95cd6b70dc258faa5d3d83f58548c0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9282622337341309
+      },
+      {
+        "path": "alternaria_leaf_spot/483c08a88ef15ee0fce1380e56f5b1a8a1ef453a.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.921690046787262
+      },
+      {
+        "path": "alternaria_leaf_spot/c815f2ad3314235a461b03f763a124a61fb6532f.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.916213870048523
+      },
+      {
+        "path": "alternaria_leaf_spot/c09fbd68690c0d14ce452937a40bb9ed58e1f1a0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.914309561252594
+      },
+      {
+        "path": "alternaria_leaf_spot/8ad533e590d1fafffe562dd4710d299c36118838.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9126265048980713
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/9a38be52f3ecb2f3b78f8990e762d25d47398547.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/8c546d89b82da90228ba8d950d2e462e0f62d713.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8995239734649658
+      },
+      {
+        "path": "alternaria_leaf_spot/4b27b47702c5380b7d47b38a131e389a303a1aff.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8988937735557556
+      },
+      {
+        "path": "alternaria_leaf_spot/20335d754c4f17188803992bba6bc66c61d8b846.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8958304524421692
+      },
+      {
+        "path": "alternaria_leaf_spot/1ad0a94e5da9107093d5521d5d7bf4d8037b219b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8840229511260986
+      },
+      {
+        "path": "alternaria_leaf_spot/cecc3f9e9517acfa649f1e0812668b53eb396fe5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8809584379196167
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/11af08e75d127031419858d6244d9b0c858d5fc0.jpg",
+    "split": "test",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/0e45564a220bc2f57c83561bc3cd53110c008dcc.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9372068047523499
+      },
+      {
+        "path": "alternaria_leaf_spot/84ce70b88c6921ea76d64880fef5c65e88bc83f8.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9311371445655823
+      },
+      {
+        "path": "alternaria_leaf_spot/5b100f75ebba8ac7a2ccaa166567d37196348e3c.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9261941313743591
+      },
+      {
+        "path": "alternaria_leaf_spot/9e3d0a637bc506d1ef4fa9c8bdfd25f303acc16d.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9231670498847961
+      },
+      {
+        "path": "alternaria_leaf_spot/15eda47ff70575ffaf7d04514d9970b4b7b26bc1.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9231326580047607
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/eb92ccc6aaa01f98e3ef048020c14c90171e4b15.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/2615e55dae21fe3a1638d4c5d2d40d072f905fd5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9768829941749573
+      },
+      {
+        "path": "alternaria_leaf_spot/365f95a84616b4a1b5b0d2d2c8db6d09388c1286.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9672315120697021
+      },
+      {
+        "path": "alternaria_leaf_spot/506c059d0bb73fc7153c42c93b6bf7dcc8cc4385.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9670431613922119
+      },
+      {
+        "path": "alternaria_leaf_spot/c4c3125baaee680fb6d905a85167498424e1ac25.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9610297083854675
+      },
+      {
+        "path": "alternaria_leaf_spot/6ac3fb40aa79681a8f7f2ff5a14e7a1d4a4e10f9.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9536774158477783
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/4d5128272f4712bb3df963a0b61bb3782915995f.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/f44290a65a506c97576e53932bd1015738113f20.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9649245738983154
+      },
+      {
+        "path": "alternaria_leaf_spot/63692f2b71536d1a55b0fc4fdc08750ce88ddf68.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9633974432945251
+      },
+      {
+        "path": "alternaria_leaf_spot/c4c3125baaee680fb6d905a85167498424e1ac25.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9611455798149109
+      },
+      {
+        "path": "alternaria_leaf_spot/2615e55dae21fe3a1638d4c5d2d40d072f905fd5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9575021266937256
+      },
+      {
+        "path": "alternaria_leaf_spot/365f95a84616b4a1b5b0d2d2c8db6d09388c1286.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9561935067176819
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/4e263b31cab3b252815eb74e68139422d9f3bf29.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/6ac3fb40aa79681a8f7f2ff5a14e7a1d4a4e10f9.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9722034931182861
+      },
+      {
+        "path": "alternaria_leaf_spot/c4c3125baaee680fb6d905a85167498424e1ac25.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9690207242965698
+      },
+      {
+        "path": "alternaria_leaf_spot/2615e55dae21fe3a1638d4c5d2d40d072f905fd5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9636735320091248
+      },
+      {
+        "path": "alternaria_leaf_spot/365f95a84616b4a1b5b0d2d2c8db6d09388c1286.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9629333019256592
+      },
+      {
+        "path": "alternaria_leaf_spot/e9bdd445a313ed743e1fdac6c5f63e3f4625fdef.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9598103761672974
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/380f8ba8501a362e959fe43c1937d67334444e11.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/97a43e80f39b4a0e2238a1e6f1f22aac8cf9f813.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9268348217010498
+      },
+      {
+        "path": "alternaria_leaf_spot/c3c46f56d7df7ad89a5e59ddc7eab9f696a7c44b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9200692772865295
+      },
+      {
+        "path": "alternaria_leaf_spot/8ad533e590d1fafffe562dd4710d299c36118838.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9196282029151917
+      },
+      {
+        "path": "scab/1eff28cb8ad6bdf88806a6e4d96022a8c046b619.jpg",
+        "label": "scab",
+        "similarity": 0.9164960384368896
+      },
+      {
+        "path": "alternaria_leaf_spot/9e3d0a637bc506d1ef4fa9c8bdfd25f303acc16d.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.909754753112793
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/9b3c3d2fbb97afa501be69172e46b20a60dbdeb5.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/20335d754c4f17188803992bba6bc66c61d8b846.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9491406083106995
+      },
+      {
+        "path": "alternaria_leaf_spot/ba6f169a9598cd22dcce692373f56f7f13bf3584.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9477864503860474
+      },
+      {
+        "path": "alternaria_leaf_spot/145e8ee975912f8b32001533b30ad897a2d2f21f.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9376178979873657
+      },
+      {
+        "path": "alternaria_leaf_spot/24672aa1c166128c92143a4f98aed599361e56f0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9340296983718872
+      },
+      {
+        "path": "alternaria_leaf_spot/8c546d89b82da90228ba8d950d2e462e0f62d713.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9334573745727539
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/2bc186a6dd7dd7ac1beb5a97c59f5c15629b2f9f.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/8ad533e590d1fafffe562dd4710d299c36118838.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9395743608474731
+      },
+      {
+        "path": "alternaria_leaf_spot/bf74f04c7cd29e65442ecb7db5de2b13afcd42ec.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9390050172805786
+      },
+      {
+        "path": "alternaria_leaf_spot/c815f2ad3314235a461b03f763a124a61fb6532f.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9214385747909546
+      },
+      {
+        "path": "alternaria_leaf_spot/c09fbd68690c0d14ce452937a40bb9ed58e1f1a0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9183046817779541
+      },
+      {
+        "path": "alternaria_leaf_spot/0a6c5c1a69aac0f520c0565e1543e760b710110d.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9073770046234131
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/5dd50a9c2b54297104f16567d2a9f3879df76e8c.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/8c546d89b82da90228ba8d950d2e462e0f62d713.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9655736684799194
+      },
+      {
+        "path": "alternaria_leaf_spot/20335d754c4f17188803992bba6bc66c61d8b846.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9512225389480591
+      },
+      {
+        "path": "alternaria_leaf_spot/ba6f169a9598cd22dcce692373f56f7f13bf3584.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9392812848091125
+      },
+      {
+        "path": "alternaria_leaf_spot/e9bdd445a313ed743e1fdac6c5f63e3f4625fdef.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9339295029640198
+      },
+      {
+        "path": "alternaria_leaf_spot/1ad0a94e5da9107093d5521d5d7bf4d8037b219b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9288316965103149
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/5a348b3909b7e292d822f853f504cfbd87006f3d.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/c3c46f56d7df7ad89a5e59ddc7eab9f696a7c44b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9472019672393799
+      },
+      {
+        "path": "alternaria_leaf_spot/1dc35f7737cbc82794cae7252ada60c6b7839d31.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9371522665023804
+      },
+      {
+        "path": "alternaria_leaf_spot/a4c0827542de799b231c9613061c7898f4c1f953.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9252434968948364
+      },
+      {
+        "path": "alternaria_leaf_spot/483c08a88ef15ee0fce1380e56f5b1a8a1ef453a.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9150007963180542
+      },
+      {
+        "path": "alternaria_leaf_spot/c6ec6a50fd5ee28ae332235a809cedf4b22e7ee0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9142224788665771
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/b723ca7b778c5ab3fa4e9d2416f34adae6f05d47.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/f8e95881b8d4a1e86d21863ddbf8073c9bcf5408.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9148203730583191
+      },
+      {
+        "path": "alternaria_leaf_spot/15eda47ff70575ffaf7d04514d9970b4b7b26bc1.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9105376601219177
+      },
+      {
+        "path": "alternaria_leaf_spot/0e45564a220bc2f57c83561bc3cd53110c008dcc.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9098002910614014
+      },
+      {
+        "path": "alternaria_leaf_spot/97a43e80f39b4a0e2238a1e6f1f22aac8cf9f813.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9069977402687073
+      },
+      {
+        "path": "alternaria_leaf_spot/9e3d0a637bc506d1ef4fa9c8bdfd25f303acc16d.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9062545299530029
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/6bd20ce92e0ee8f464720ff7288a54893c1c62ed.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/8005cc5f8de161dfb6187275b5ac00c3346da0a5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.933706521987915
+      },
+      {
+        "path": "alternaria_leaf_spot/5b100f75ebba8ac7a2ccaa166567d37196348e3c.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9257163405418396
+      },
+      {
+        "path": "alternaria_leaf_spot/76dd243c57b8bcf33d94f9cd5f104a7f7a0f03a7.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9186223745346069
+      },
+      {
+        "path": "alternaria_leaf_spot/b5b0e0a973387ba45c0b3eb1f2cdc6795d4f978b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9161665439605713
+      },
+      {
+        "path": "alternaria_leaf_spot/087a85c286c670bf4f1d0434f140d2043ca846ca.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9160425066947937
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/2d8e31403aaa73f1f07213e48a71b02588f2c42c.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/c815f2ad3314235a461b03f763a124a61fb6532f.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9019665718078613
+      },
+      {
+        "path": "alternaria_leaf_spot/76dd243c57b8bcf33d94f9cd5f104a7f7a0f03a7.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8917952179908752
+      },
+      {
+        "path": "healthy/d3ae245bcbae58b465c3c483586b983e6b255331.jpg",
+        "label": "healthy",
+        "similarity": 0.8891350030899048
+      },
+      {
+        "path": "healthy/86c40456a9ee2df334df33987f3b94be4250e3a6.jpg",
+        "label": "healthy",
+        "similarity": 0.8885366916656494
+      },
+      {
+        "path": "alternaria_leaf_spot/774220b23c4ffae8439c193d9afda41ae5709e67.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8870609402656555
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/fb80da2e6b419556e0cbd37fa615aafed37642b3.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/1dc35f7737cbc82794cae7252ada60c6b7839d31.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9271420240402222
+      },
+      {
+        "path": "alternaria_leaf_spot/a4c0827542de799b231c9613061c7898f4c1f953.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9248130321502686
+      },
+      {
+        "path": "alternaria_leaf_spot/c6ec6a50fd5ee28ae332235a809cedf4b22e7ee0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9222850203514099
+      },
+      {
+        "path": "alternaria_leaf_spot/c3c46f56d7df7ad89a5e59ddc7eab9f696a7c44b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9198940992355347
+      },
+      {
+        "path": "alternaria_leaf_spot/8ad533e590d1fafffe562dd4710d299c36118838.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.909626841545105
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/abbb7b72ee04329458cd6872516981e87e205d6c.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "scab/2eb6a531e048a40c3145ce26ac712876a4a93ba6.jpg",
+        "label": "scab",
+        "similarity": 0.8760614395141602
+      },
+      {
+        "path": "scab/612c7ce3d8e7deeb216bea1de618a3053195e2e9.jpg",
+        "label": "scab",
+        "similarity": 0.8759390115737915
+      },
+      {
+        "path": "alternaria_leaf_spot/827accc19d488b6b7f9ea28acf17235a10e6b30b.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.8514089584350586
+      },
+      {
+        "path": "scab/a4b31c7db72b861263b343b75fa4f1fe5e13b8c2.jpg",
+        "label": "scab",
+        "similarity": 0.8495702743530273
+      },
+      {
+        "path": "healthy/f17bdb175c2769636e6a68d4e69ea1ffb0f37868.jpg",
+        "label": "healthy",
+        "similarity": 0.8478253483772278
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/c369049880b0cbbeda0ddc8605f0c9e91ce5de8e.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/ba6f169a9598cd22dcce692373f56f7f13bf3584.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9433198571205139
+      },
+      {
+        "path": "alternaria_leaf_spot/24672aa1c166128c92143a4f98aed599361e56f0.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9377699494361877
+      },
+      {
+        "path": "alternaria_leaf_spot/145e8ee975912f8b32001533b30ad897a2d2f21f.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.931304395198822
+      },
+      {
+        "path": "alternaria_leaf_spot/68b7080c984a4fe421a1542b009d13f0c46cf8da.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9251168370246887
+      },
+      {
+        "path": "alternaria_leaf_spot/a812dea6a4815641ceb4c1261218575d963a5800.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9222019910812378
+      }
+    ]
+  },
+  {
+    "path": "alternaria_leaf_spot/cb7b9ad870f0d7823f64f4210967675a42fa919d.jpg",
+    "split": "validation",
+    "true_label": "alternaria_leaf_spot",
+    "neighbors": [
+      {
+        "path": "alternaria_leaf_spot/32d329d3c9ceba06c8e77076ae9bbb899dfbf24a.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9209443926811218
+      },
+      {
+        "path": "alternaria_leaf_spot/927874b1412702e993701234fbb77d183fdd743d.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9070355892181396
+      },
+      {
+        "path": "alternaria_leaf_spot/8005cc5f8de161dfb6187275b5ac00c3346da0a5.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9012177586555481
+      },
+      {
+        "path": "alternaria_leaf_spot/087a85c286c670bf4f1d0434f140d2043ca846ca.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.9003825187683105
+      },
+      {
+        "path": "alternaria_leaf_spot/9c973a02c3bc94901aca1f18929a2371c71ab9b8.jpg",
+        "label": "alternaria_leaf_spot",
+        "similarity": 0.895582914352417
+      }
+    ]
+  }
+]

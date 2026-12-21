@@ -1,0 +1,84 @@
+# Leafy project handoff
+
+**Snapshot taken 21 December 2026.** Start with the cloud experiment below. The local pipeline has finished. The original team allocation is obsolete. Coordinate who runs each provider before resuming because a local Qwen job was still running at export. GitHub stores a snapshot and does not sync running jobs.
+
+## Research question and progress
+
+Can two vision models recognize six apple leaf conditions and use evidence from similar leaves to catch cases where both agree on a wrong diagnosis? The base paper motivates a GPT-4o and Qwen2.5-VL pair. Our free-tier Gemini and Qwen experiment changes the models and dataset, so report it as an adaptation. The [README](README.md) contains implementation details, dataset attribution, setup and reproduction commands.
+
+| Stage | Completed work | Evidence |
+| --- | --- | --- |
+| Disease expansion | Added powdery mildew and Alternaria leaf spot to healthy, black rot, rust and scab. Frogeye leaf spot maps to black rot. | [Label mapping](leafy/__init__.py) |
+| Data quality | Downloaded 100 images per class from pinned [AppleLeaf9](https://github.com/JasonYangCode/AppleLeaf9/tree/0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2) with seed 42. Removed two near duplicates or conflicts. Split 418 train, 90 validation, 90 test. | [Audit](results/data/processed/audit.json) and [manifest](results/data/processed/manifest.csv) |
+| Baselines | Frozen ImageNet encoders and logistic regression on four and six classes. Estimated smoothed precision per predicted class from validation only. | [Predictions and reports](results/artifacts/baselines) and [trust](results/artifacts/trust/profiles.json) |
+| Retrieval | Normalized CLIP ViT-B/32 embeddings, 512 dimensions. FAISS indexes training images only. Five neighbors for each held-out image. | [Neighbor records](results/artifacts/retrieval/neighbors.json) |
+| Consensus failure | Flag matching predictions contradicted by the neighbor majority. Revised detector adds trust and risk checks. | [Original metrics](results/artifacts/consensus/metrics.json) |
+| Selective re-evaluation | Use similarity-weighted evidence to select second looks. CNNs use alternate views. Cloud models receive their prior label and retrieval support. Retain, revise or defer. | [CNN decisions and metrics](results/artifacts/reevaluation) |
+| Vision agents | Implemented GPT-4o and Ollama Qwen2.5-VL 7B. Only the local Qwen preview ran for this pair. It misclassified one healthy leaf and took roughly three minutes on CPU. GPT-4o requires separate API access. | [Agent code](leafy/agents.py) |
+| Free cloud pair | Both live APIs responded. Gemini Helium and Groq Qwen 3.8 27B correctly labeled the same healthy preview with scores 0.90 and 0.85. Responses are validated and cached. | [Previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
+
+## What can be reported now
+
+| Model | Four-class test accuracy | Six-class validation accuracy | Six-class test accuracy | Six-class test macro-F1 |
+| --- | ---: | ---: | ---: | ---: |
+| EfficientNet-B0 | 76.67% | 93.33% | 82.22% | 82.17% |
+| ResNet-18 | 86.67% | 81.11% | 83.33% | 83.43% |
+
+Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair agreed 71 times, including four shared errors. Both detectors caught one. False alarms fell from six to three, precision rose from 14.29% to 25%, and recall stayed at 25%. At equal flag counts the improvement disappeared.
+
+The second pass revisited 52 test images. It retained 74 decisions, revised five and deferred 11 overall. Three mistakes were corrected and two correct answers were lost. On the **same 79 accepted images**, accuracy moved from 89.87% to 91.14% at 87.78% coverage. This is exploratory given the small split and repeated test inspection.
+
+**Cloud experiment incomplete.** This commit saves 16/180 Gemini answers and 23/180 Qwen answers. All 15 paired images were healthy. Avoid drawing accuracy or consensus conclusions from this subset. Gemini reported high demand followed by a quota reset of about 21 hours. Groq requested pauses around 20 seconds. Subsequent full runs interleave classes and splits. The initial pass needs 180 predictions per provider, followed by up to 180 selective requests each. Budget multiple quota windows.
+
+## Continue in order
+
+### 1. Restore the exact experiment
+
+Use PowerShell from the cloned repository root. The tested environment used Python 3.13. See [recorded versions](results/versions.txt) for package details. Use the same Pillow version where possible because JPEG bytes affect cache matches.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m unittest discover -s tests -v
+.venv\Scripts\python.exe -m leafy.download --per-class 100
+.venv\Scripts\python.exe -m leafy.prepare
+.venv\Scripts\python.exe -m leafy.handoff restore
+.venv\Scripts\python.exe -m leafy.agents --progress
+```
+
+Verify the split against the saved manifest. On a fresh clone expect 40 restored records including one local Ollama preview. The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
+
+### 2. Finish both first passes
+
+Create personal keys in [Google AI Studio](https://aistudio.google.com/apikey) and [Groq Console](https://console.groq.com/keys). Copy `.env.example` to `.env` if absent and fill the two values privately. Check free-tier limits. Only use public dataset images. Never commit credentials. A cached preview does not validate a new key.
+
+```powershell
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+# Fill .env before continuing. Run each provider separately.
+.venv\Scripts\python.exe -m leafy.agents --agent gemini --full
+.venv\Scripts\python.exe -m leafy.agents --agent groq --full
+.venv\Scripts\python.exe -m leafy.agents --progress
+```
+
+If one provider stops, continue with the other. Wait for the indicated reset before rerunning the affected command. Successful results are reused. For another handoff, stop at a batch boundary, pull the latest results, restore, then run `python -m leafy.handoff export` with the virtual environment active. Review and commit the updated answers and progress together. Update the counts above. Coordinate exports to avoid conflicting snapshots.
+
+### 3. Run paired selective re-evaluation
+
+Once both providers reach 180, run the following command. Repeat after quota resets until the metrics file exists. The progress command tracks first passes only.
+
+```powershell
+.venv\Scripts\python.exe -m leafy.agents --agent cloud --full
+```
+
+Check `artifacts/agents/cloud/full/` for both prediction CSVs, trust.json, evidence.json, decisions.csv and metrics.json. Verify 90 validation and 90 test decisions. Copy reviewed final outputs to the corresponding results folder for sharing.
+
+### 4. Evaluate and write up
+
+1. Compute individual cloud accuracy, macro-F1, class recall, confusion matrices and calibration from the prediction CSVs. Highlight both added diseases. Compare the original four labels on identical images.
+2. Compare raw agreement, majority conflict, risk gating and selective re-evaluation. Report shared errors caught and missed, false alarms, matched flag counts, revisions, lost correct answers, deferrals and accuracy at matched coverage.
+3. Tune only on validation. Check for source overlap before an independent field evaluation. AppleLeaf9 includes Plant Pathology Challenge material. Seek a fresh holdout for stronger claims.
+4. Prepare a demo with an agreement, a correction and a deferral. Show retrieved leaves and model reasoning. Finish the report with methods, limitations, citations and reproducible commands. If time runs short, present completed CNN results and explicitly label cloud coverage as partial.
+
+## Repository boundaries
+
+The snapshot includes project source, tests, manifests, predictions, evidence, metrics and validated model answers. Raw photos, virtual environments, logs, model weights, binary indexes, serialized classifiers and private keys stay local. The original reference PDFs, course documents and superseded allocation are outside this repository. The code does not require them.
