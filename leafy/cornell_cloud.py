@@ -156,13 +156,27 @@ def run():
         comparison["CNN controller"] = cornell.scores(cnn, "final")
         comparison.update({m: cornell.scores(decisions, m) for m in NAMES})
         comparison["Cloud controller"] = cornell.scores(decisions, "final")
-        metrics = dict(matched_field=comparison, review=report(decisions, tuple(NAMES)))
+        internal = {}
+        for folder, models, name in [(cornell.BASE / "reevaluation", cornell.MODELS, "CNN"),
+                                     (PUBLISHED, NAMES, "Cloud")]:
+            test = [r for r in cornell.records(folder / "decisions.csv")
+                    if r["split"] == "test" and r["true_label"] in cornell.SHARED]
+            if len(test) != 45 or any(sum(r["true_label"] == k for r in test) != 15 for k in cornell.SHARED):
+                raise ValueError("Unbalanced reference cohort")
+            internal.update({m: cornell.scores(test, m) for m in models})
+            internal[name + " controller"] = cornell.scores(test, "final")
+        metrics = dict(matched_field=comparison, matched_internal=internal,
+                       review=report(decisions, tuple(NAMES)))
         (OUT/"metrics.json").write_text(json.dumps(metrics, indent=2, allow_nan=False)+"\n")
         cornell.write(OUT/"decisions.csv", decisions)
-        lines += ["", "| Model | Accepted | Accuracy | Macro-F1 |", "| --- | ---: | ---: | ---: |"]
-        for m, s in comparison.items():
-            values = ["N/A" if s[k] is None else f"{s[k]:.2%}" for k in ("accuracy", "macro_f1")]
-            lines.append(f"| {m} | {s['accepted']}/45 | {values[0]} | {values[1]} |")
+        lines += ["", "Both sets have 15 images per shared diagnosis. Accuracy and macro-F1 use only "
+                  "accepted decisions. Review counts can differ. Duplicate screening does not establish "
+                  "independence of the photographed leaves or orchards.", "",
+                  "| Set | Model | Accepted | Accuracy | Macro-F1 |", "| --- | --- | ---: | ---: | ---: |"]
+        for group, table in (("AppleLeaf9", internal), ("Cornell", comparison)):
+            for m, s in table.items():
+                values = ["N/A" if s[k] is None else f"{s[k]:.2%}" for k in ("accuracy", "macro_f1")]
+                lines.append(f"| {group} | {m} | {s['accepted']}/45 | {values[0]} | {values[1]} |")
     STATE.write_text(json.dumps(state, indent=2, allow_nan=False)+"\n")
     (OUT/"README.md").write_text("\n".join(lines)+"\n")
     with open(os.environ["GITHUB_OUTPUT"], "a") as f:
