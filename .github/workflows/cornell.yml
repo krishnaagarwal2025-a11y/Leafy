@@ -1,0 +1,58 @@
+name: Cornell field validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/cornell.yml
+      - leafy/cornell.py
+      - results/frozen/**
+      - requirements-cornell.txt
+
+permissions:
+  contents: write
+concurrency:
+  group: cornell-field-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main' && github.repository == 'krishnaagarwal2025-a11y/Leafy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      PYTHONUNBUFFERED: '1'
+      OMP_NUM_THREADS: '4'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: '3.13'
+      - name: Install frozen CPU runtime
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.13.0 torchvision==0.28.0
+          python -m pip install -r requirements-cornell.txt
+          python -m unittest discover -s tests -p test_cornell.py -v
+      - name: Audit overlap and run frozen field evaluation
+        run: python -m leafy.cornell
+      - name: Publish field results without photos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          gh auth setup-git
+          git add results/cornell/{audit.csv,audit.json,decisions.csv,metrics.json,neighbors.json,README.md}
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish Cornell overlap audit and frozen field evaluation"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          git fetch origin main
+          git diff --exit-code origin/main HEAD -- results/cornell
+          cat results/cornell/README.md >> "$GITHUB_STEP_SUMMARY"
