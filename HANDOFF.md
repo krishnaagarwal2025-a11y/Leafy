@@ -106,6 +106,17 @@ The decision-rule ablations reuse the saved model answers. Removing the retrieva
 3. Tune only on validation. Check for source overlap before an independent field evaluation. AppleLeaf9 includes Plant Pathology Challenge material. Seek a fresh holdout for stronger claims.
 4. Prepare a demo with an agreement, a correction and a deferral. Show retrieved leaves and model reasoning. Finish the report with methods, limitations, citations and reproducible commands. If time runs short, present completed CNN results and explicitly label cloud coverage as partial.
 
+### 5. Cornell field evaluation
+
+See the [protocol](README.md#cornell-field-evaluation) and [field report](results/cornell/README.md).
+The CNN and retrieval run is independent of the API queue. The cloud field
+workflow checks hourly and waits until both the field metrics and the
+main study's latency table exist. It needs 45 initial predictions and at
+most 45 selective rechecks per provider. It reuses the existing GitHub
+secrets. Retry times and saved answers live in `results/cornell/cloud/checkpoint.json`.
+Do not mix these predictions into the internal 90/90 split. Shared source
+material limits generalization claims even after overlap screening.
+
 ## Repository boundaries
 
 The snapshot includes project source, tests, manifests, predictions, evidence, metrics and validated model answers. Raw photos, virtual environments, logs, model weights, binary indexes, serialized classifiers and private keys stay local. The original reference PDFs, course documents and superseded allocation are outside this repository. The code does not require them.

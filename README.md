@@ -62,8 +62,52 @@ The four- and six-class runs use identical membership for the four shared
 classes. Compare accuracy on those same shared test images, and use the
 six-class classification report to measure performance on the new diseases.
 The published paper's metrics are a reference on a different dataset.
-AppleLeaf9 also incorporates Plant Pathology Challenge data, so Cornell
-images must be checked for overlap before claiming an independent field test.
+AppleLeaf9 incorporates Plant Pathology Challenge material. The Cornell
+evaluation screens for duplicate images. It cannot establish that the
+orchards, leaves or sources are independent.
+
+### Cornell field evaluation
+
+The [field workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/cornell.yml) publishes the
+[screening audit and field results](results/cornell/README.md) to main.
+It runs on changes to the evaluator, its dependencies or frozen assets.
+Use **Run workflow** for an explicit rerun. No Kaggle token is required.
+
+The [Cornell study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7526434/)
+describes the [2020 competition](https://www.kaggle.com/competitions/plant-pathology-2020-fgvc7/data).
+We use the 1,821 labeled photos from a
+[pinned public mirror](https://huggingface.co/datasets/InriaXagriscienceFM/apple_plant_pathology_2020_fgvc7_classification/tree/7635bc2638ff7b7ab056c8111744810f7d38f6d0).
+The source calls these photos train. Leafy only evaluates on them.
+Mixed diagnoses are excluded. Exact pixel hashes and difference hashes
+within four bits, including mirrored and flipped variants, screen against
+all 598 AppleLeaf9 split members and within Cornell. Audit IDs refer to
+zero-based rows of the pinned file. No raw photographs are committed.
+
+The two six-class heads in `results/frozen/` contain the original fitted
+scaler statistics, coefficients, intercepts and labels as NumPy arrays.
+The 418 normalized CLIP vectors follow the saved training manifest order.
+The evaluator reconstructs the training-only FAISS index, uses fixed
+ImageNet encoders and reuses Leafy's validation trust and cutoff. Compare
+coverage alongside accuracy. The accepted subset may have a different
+class distribution. Predictions outside healthy, rust and scab are errors.
+
+To reproduce the CPU run in Python 3.13 from the repository root, use
+the following commands. The images and pretrained weights download locally.
+
+```powershell
+python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.13.0 torchvision==0.28.0
+python -m pip install -r requirements-cornell.txt
+python -m leafy.cornell
+```
+
+The separate [cloud field workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/cornell-cloud.yml)
+waits for the main research report and the Cornell audit. It ranks eligible
+photos within each class by SHA-256 of the string `42:<image SHA-256>`
+and chooses 15 per class. This keeps the comparison independent of model
+performance. It sends resized pixels to Gemini and Groq and reuses the
+original prompts and frozen internal calibration. It publishes a separate
+checkpoint under `results/cornell/cloud/` and compares the CNN and cloud
+systems on those same 45 images. It stops after verifying publication.
 
 ### Initial measured results
 

@@ -163,10 +163,11 @@ def request_answer(model, prompt, image):
     return json.loads(content)
 
 
-def predict(model, path, context="", *, cache_only=False, snapshot=None):
+def predict(model, path, context="", *, cache_only=False, snapshot=None, root=None, output=None):
     # Only send re-encoded image pixels, never the label-bearing filename.
-    source = (ROOT / path).resolve()
-    if not source.is_relative_to(ROOT.resolve()):
+    root = root or ROOT
+    source = (root / path).resolve()
+    if not source.is_relative_to(root.resolve()):
         raise ValueError("Image outside dataset")
     buffer = io.BytesIO()
     with Image.open(source) as raw:
@@ -178,7 +179,7 @@ def predict(model, path, context="", *, cache_only=False, snapshot=None):
     key = hashlib.sha256(signature + buffer.getvalue()).hexdigest()
     if snapshot is not None:
         return parse_answer(snapshot[key]) if key in snapshot else None
-    cache = OUTPUT / "cache" / (key + ".json")
+    cache = (output or OUTPUT) / "cache" / (key + ".json")
     if cache.exists():
         return parse_answer(json.loads(cache.read_text(encoding="utf-8")))
     if cache_only:
@@ -201,16 +202,20 @@ def predict(model, path, context="", *, cache_only=False, snapshot=None):
     return result
 
 
+def review_prompt(case, model, blind=False):
+    context = f" Re-examine the image. Your initial answer was {case[model]}. "
+    if not blind:
+        context += ("Similarity-weighted label support from five training photos is "
+                    + json.dumps({k: round(v, 3) for k, v in case["support"].items()})
+                    + ". Neighbors can be misleading. ")
+    return context + "Revise only if visible symptoms support it."
+
+
 def recheck(cases, models=AGENTS, *, max_new=None, blind=False):
     new_count = 0
     for case in cases:
         for model in models:
-            context = f" Re-examine the image. Your initial answer was {case[model]}. "
-            if not blind:
-                context += ("Similarity-weighted label support from five training photos is "
-                            + json.dumps({k: round(v, 3) for k, v in case["support"].items()})
-                            + ". Neighbors can be misleading. ")
-            context += "Revise only if visible symptoms support it."
+            context = review_prompt(case, model, blind)
             result = predict(model, case["path"], context, cache_only=True)
             if result is None:
                 if max_new is not None and new_count >= max_new:

@@ -1,0 +1,75 @@
+name: Cornell cloud validation
+on:
+  schedule:
+    - cron: '24 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: cornell-cloud
+  cancel-in-progress: false
+
+jobs:
+  field:
+    if: github.ref == 'refs/heads/main' && github.repository == 'krishnaagarwal2025-a11y/Leafy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    outputs:
+      finished: ${{ steps.run.outputs.finished || steps.plan.outputs.done }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - id: plan
+        run: python3 -m leafy.cornell_cloud plan >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        if: steps.plan.outputs.ready == 'true' || github.event_name == 'workflow_dispatch'
+        with:
+          python-version: '3.13'
+      - name: Test resumable cloud evaluation
+        if: steps.plan.outputs.ready == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.4 Pillow==12.2.0 pyarrow==25.0.1 python-dotenv==1.2.2 scikit-learn==1.9.0
+          python -m unittest discover -s tests -p 'test_cornell*.py' -v
+      - name: Reconstruct and verify frozen field sample
+        if: steps.plan.outputs.ready == 'true'
+        run: python -m leafy.cornell_cloud fetch
+      - id: run
+        if: steps.plan.outputs.ready == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python -m leafy.cornell_cloud run
+      - name: Publish Cornell cloud checkpoint
+        if: steps.plan.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          gh auth setup-git
+          git add results/cornell/cloud/{checkpoint.json,README.md}
+          if test -f results/cornell/cloud/metrics.json; then
+            git add results/cornell/cloud/{metrics.json,decisions.csv}
+          fi
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git commit -m "Checkpoint matched Cornell cloud validation"
+            git push origin HEAD:main
+          fi
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+      - if: steps.run.outputs.failed == 'true'
+        run: exit 1
+  finish:
+    needs: field
+    if: needs.field.outputs.finished == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/cornell-cloud.yml/disable"
