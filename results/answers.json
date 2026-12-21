@@ -681,6 +681,17 @@
       "scab": 0.05
     }
   },
+  "761413f227941e5b5df411b213b77429a8604729b6a8820571b8d9dbf9a6ab46": {
+    "rationale": "The leaf exhibits small, distinct reddish-brown spots on the surface, which are characteristic early symptoms of rust infection.",
+    "scores": {
+      "alternaria_leaf_spot": 0.05,
+      "black_rot": 0.1,
+      "healthy": 0.1,
+      "powdery_mildew": 0.05,
+      "rust": 0.6,
+      "scab": 0.1
+    }
+  },
   "770d06d46a50fd146e46ed34194ae53c406bad4b64d57dc834e1ce2008ed16b6": {
     "rationale": "The leaf appears largely green and healthy, but exhibits distinct small, circular brown spots with lighter centers on the upper surface, which are characteristic of black rot (including frogeye leaf spot).",
     "scores": {
