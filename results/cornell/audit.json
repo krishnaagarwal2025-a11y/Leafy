@@ -1,0 +1,23 @@
+{
+  "source": "InriaXagriscienceFM/apple_plant_pathology_2020_fgvc7_classification",
+  "revision": "7635bc2638ff7b7ab056c8111744810f7d38f6d0",
+  "sha256": "b3298770d70c98b55efa63b1bbf3e3a8a13356f48047dbb7ad5e908545239f01",
+  "total": 1821,
+  "counts": {
+    "eligible": 1559,
+    "mixed": 91,
+    "pixel_overlap": 137,
+    "near_overlap": 22,
+    "within_cornell": 12
+  },
+  "matched_split": {
+    "train": 110,
+    "validation": 25,
+    "test": 24
+  },
+  "eligible": {
+    "scab": 578,
+    "healthy": 405,
+    "rust": 576
+  }
+}

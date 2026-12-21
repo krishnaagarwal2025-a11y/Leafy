@@ -1,0 +1,787 @@
+{
+  "primary": "efficientnet_b0",
+  "threshold": 0.5,
+  "review": {
+    "original_detector": {
+      "images": 1559,
+      "agreements": 1098,
+      "disagreements": 461,
+      "shared_errors": 192,
+      "flagged": 189,
+      "errors_caught": 52,
+      "errors_missed": 140,
+      "correct_agreements_flagged": 137,
+      "flag_precision": 0.2751322751322751,
+      "shared_error_recall": 0.2708333333333333
+    },
+    "new_detector": {
+      "images": 1559,
+      "agreements": 1098,
+      "disagreements": 461,
+      "shared_errors": 192,
+      "flagged": 133,
+      "errors_caught": 51,
+      "errors_missed": 141,
+      "correct_agreements_flagged": 82,
+      "flag_precision": 0.38345864661654133,
+      "shared_error_recall": 0.265625
+    },
+    "new_detector_at_original_flag_count": {
+      "images": 1559,
+      "agreements": 1098,
+      "disagreements": 461,
+      "shared_errors": 192,
+      "flagged": 189,
+      "errors_caught": 64,
+      "errors_missed": 128,
+      "correct_agreements_flagged": 125,
+      "flag_precision": 0.3386243386243386,
+      "shared_error_recall": 0.3333333333333333
+    },
+    "rechecked": 956,
+    "retained": 1177,
+    "revised": 150,
+    "deferred": 232,
+    "errors_fixed": 58,
+    "correct_answers_lost": 65,
+    "initial_errors_all": 430,
+    "initial_errors_on_accepted": 303,
+    "final_errors_on_accepted": 310,
+    "coverage": 0.8511866581141757,
+    "initial_accuracy_on_accepted": 0.771665410700829,
+    "final_accuracy_on_accepted": 0.7663903541823662,
+    "accepted_macro_f1": 0.361124511869938
+  },
+  "field": {
+    "efficientnet_b0": {
+      "total": 1559,
+      "accepted": 1559,
+      "coverage": 1.0,
+      "accuracy": 0.7241821680564464,
+      "macro_f1": 0.7362709761443439,
+      "outside_shared": 104,
+      "per_class": {
+        "healthy": {
+          "precision": 0.6084745762711864,
+          "recall": 0.8864197530864197,
+          "f1-score": 0.721608040201005,
+          "support": 405.0
+        },
+        "rust": {
+          "precision": 0.8709122203098106,
+          "recall": 0.8784722222222222,
+          "f1-score": 0.874675885911841,
+          "support": 576.0
+        },
+        "scab": {
+          "precision": 0.9295774647887324,
+          "recall": 0.45674740484429066,
+          "f1-score": 0.6125290023201856,
+          "support": 578.0
+        },
+        "micro avg": {
+          "precision": 0.7759450171821306,
+          "recall": 0.7241821680564464,
+          "f1-score": 0.7491705374917054,
+          "support": 1559.0
+        },
+        "macro avg": {
+          "precision": 0.8029880871232432,
+          "recall": 0.7405464600509775,
+          "f1-score": 0.7362709761443439,
+          "support": 1559.0
+        },
+        "weighted avg": {
+          "precision": 0.8244858351097939,
+          "recall": 0.7241821680564464,
+          "f1-score": 0.7377205451620876,
+          "support": 1559.0
+        }
+      },
+      "confusion_labels": [
+        "healthy",
+        "black_rot",
+        "rust",
+        "scab",
+        "powdery_mildew",
+        "alternaria_leaf_spot"
+      ],
+      "confusion_matrix": [
+        [
+          359,
+          6,
+          2,
+          16,
+          18,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          27,
+          29,
+          506,
+          4,
+          1,
+          9
+        ],
+        [
+          204,
+          12,
+          73,
+          264,
+          16,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "resnet18": {
+      "total": 1559,
+      "accepted": 1559,
+      "coverage": 1.0,
+      "accuracy": 0.6510583707504811,
+      "macro_f1": 0.66116451788904,
+      "outside_shared": 115,
+      "per_class": {
+        "healthy": {
+          "precision": 0.5462046204620462,
+          "recall": 0.817283950617284,
+          "f1-score": 0.6547972304648862,
+          "support": 405.0
+        },
+        "rust": {
+          "precision": 0.7904599659284497,
+          "recall": 0.8055555555555556,
+          "f1-score": 0.7979363714531384,
+          "support": 576.0
+        },
+        "scab": {
+          "precision": 0.8764940239043825,
+          "recall": 0.3806228373702422,
+          "f1-score": 0.5307599517490953,
+          "support": 578.0
+        },
+        "micro avg": {
+          "precision": 0.7029085872576177,
+          "recall": 0.6510583707504811,
+          "f1-score": 0.675990675990676,
+          "support": 1559.0
+        },
+        "macro avg": {
+          "precision": 0.7377195367649595,
+          "recall": 0.6678207811810273,
+          "f1-score": 0.66116451788904,
+          "support": 1559.0
+        },
+        "weighted avg": {
+          "precision": 0.7589040137771962,
+          "recall": 0.6510583707504811,
+          "f1-score": 0.6616956256614905,
+          "support": 1559.0
+        }
+      },
+      "confusion_labels": [
+        "healthy",
+        "black_rot",
+        "rust",
+        "scab",
+        "powdery_mildew",
+        "alternaria_leaf_spot"
+      ],
+      "confusion_matrix": [
+        [
+          331,
+          18,
+          15,
+          18,
+          14,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          56,
+          39,
+          464,
+          13,
+          1,
+          3
+        ],
+        [
+          219,
+          7,
+          108,
+          220,
+          9,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "retrieval": {
+      "total": 1559,
+      "accepted": 1559,
+      "coverage": 1.0,
+      "accuracy": 0.6683771648492624,
+      "macro_f1": 0.6389460801535747,
+      "outside_shared": 2,
+      "per_class": {
+        "healthy": {
+          "precision": 0.5322793148880105,
+          "recall": 0.9975308641975309,
+          "f1-score": 0.6941580756013745,
+          "support": 405.0
+        },
+        "rust": {
+          "precision": 0.7571428571428571,
+          "recall": 0.828125,
+          "f1-score": 0.7910447761194029,
+          "support": 576.0
+        },
+        "scab": {
+          "precision": 0.9583333333333334,
+          "recall": 0.27854671280276816,
+          "f1-score": 0.4316353887399464,
+          "support": 578.0
+        },
+        "micro avg": {
+          "precision": 0.6692357096981374,
+          "recall": 0.6683771648492624,
+          "f1-score": 0.668806161745828,
+          "support": 1559.0
+        },
+        "macro avg": {
+          "precision": 0.7492518351214003,
+          "recall": 0.7014008590000996,
+          "f1-score": 0.6389460801535747,
+          "support": 1559.0
+        },
+        "weighted avg": {
+          "precision": 0.773318842149196,
+          "recall": 0.6683771648492624,
+          "f1-score": 0.6326241605869286,
+          "support": 1559.0
+        }
+      },
+      "confusion_labels": [
+        "healthy",
+        "black_rot",
+        "rust",
+        "scab",
+        "powdery_mildew",
+        "alternaria_leaf_spot"
+      ],
+      "confusion_matrix": [
+        [
+          404,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          92,
+          0,
+          477,
+          7,
+          0,
+          0
+        ],
+        [
+          263,
+          0,
+          152,
+          161,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "final": {
+      "total": 1559,
+      "accepted": 1327,
+      "coverage": 0.8511866581141757,
+      "accuracy": 0.7663903541823662,
+      "macro_f1": 0.722249023739876,
+      "outside_shared": 3,
+      "per_class": {
+        "healthy": {
+          "precision": 0.610248447204969,
+          "recall": 0.9974619289340102,
+          "f1-score": 0.7572254335260116,
+          "support": 394.0
+        },
+        "rust": {
+          "precision": 0.8976234003656307,
+          "recall": 0.9042357274401474,
+          "f1-score": 0.9009174311926605,
+          "support": 543.0
+        },
+        "scab": {
+          "precision": 1.0,
+          "recall": 0.34102564102564104,
+          "f1-score": 0.5086042065009561,
+          "support": 390.0
+        },
+        "micro avg": {
+          "precision": 0.7681268882175226,
+          "recall": 0.7663903541823662,
+          "f1-score": 0.7672576386269332,
+          "support": 1327.0
+        },
+        "macro avg": {
+          "precision": 0.8359572825235332,
+          "recall": 0.7475744324665996,
+          "f1-score": 0.722249023739876,
+          "support": 1327.0
+        },
+        "weighted avg": {
+          "precision": 0.8423868836452866,
+          "recall": 0.7663903541823662,
+          "f1-score": 0.7429545037545111,
+          "support": 1327.0
+        }
+      },
+      "confusion_labels": [
+        "healthy",
+        "black_rot",
+        "rust",
+        "scab",
+        "powdery_mildew",
+        "alternaria_leaf_spot"
+      ],
+      "confusion_matrix": [
+        [
+          393,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          50,
+          1,
+          491,
+          0,
+          0,
+          1
+        ],
+        [
+          201,
+          0,
+          56,
+          133,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "internal": {
+    "efficientnet_b0": {
+      "total": 45,
+      "accepted": 45,
+      "coverage": 1.0,
+      "accuracy": 0.8,
+      "macro_f1": 0.8547314891400912,
+      "outside_shared": 6,
+      "per_class": {
+        "healthy": {
+          "precision": 0.875,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9032258064516129,
+          "support": 15.0
+        },
+        "rust": {
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.8461538461538461,
+          "support": 15.0
+        },
+        "scab": {
+          "precision": 0.9166666666666666,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.8148148148148148,
+          "support": 15.0
+        },
+        "micro avg": {
+          "precision": 0.9230769230769231,
+          "recall": 0.8,
+          "f1-score": 0.8571428571428571,
+          "support": 45.0
+        },
+        "macro avg": {
+          "precision": 0.9305555555555555,
+          "recall": 0.7999999999999999,
+          "f1-score": 0.8547314891400912,
+          "support": 45.0
+        },
+        "weighted avg": {
+          "precision": 0.9305555555555556,
+          "recall": 0.8,
+          "f1-score": 0.8547314891400912,
+          "support": 45.0
+        }
+      },
+      "confusion_labels": [
+        "healthy",
+        "black_rot",
+        "rust",
+        "scab",
+        "powdery_mildew",
+        "alternaria_leaf_spot"
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          11,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          11,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "resnet18": {
+      "total": 45,
+      "accepted": 45,
+      "coverage": 1.0,
+      "accuracy": 0.8444444444444444,
+      "macro_f1": 0.8853899982932241,
+      "outside_shared": 4,
+      "per_class": {
+        "healthy": {
+          "precision": 0.8125,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8387096774193549,
+          "support": 15.0
+        },
+        "rust": {
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9285714285714286,
+          "support": 15.0
+        },
+        "scab": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 15.0
+        },
+        "micro avg": {
+          "precision": 0.926829268292683,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.8837209302325582,
+          "support": 45.0
+        },
+        "macro avg": {
+          "precision": 0.9375,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.8853899982932241,
+          "support": 45.0
+        },
+        "weighted avg": {
+          "precision": 0.9375,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.885389998293224,
+          "support": 45.0
+        }
+      },
+      "confusion_labels": [
+        "healthy",
+        "black_rot",
+        "rust",
+        "scab",
+        "powdery_mildew",
+        "alternaria_leaf_spot"
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "final": {
+      "total": 45,
+      "accepted": 40,
+      "coverage": 0.8888888888888888,
+      "accuracy": 0.95,
+      "macro_f1": 0.9614695340501792,
+      "outside_shared": 1,
+      "per_class": {
+        "healthy": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 15.0
+        },
+        "rust": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "scab": {
+          "precision": 1.0,
+          "recall": 0.8461538461538461,
+          "f1-score": 0.9166666666666666,
+          "support": 13.0
+        },
+        "micro avg": {
+          "precision": 0.9743589743589743,
+          "recall": 0.95,
+          "f1-score": 0.9620253164556962,
+          "support": 40.0
+        },
+        "macro avg": {
+          "precision": 0.9791666666666666,
+          "recall": 0.9487179487179488,
+          "f1-score": 0.9614695340501792,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 0.9765625,
+          "recall": 0.95,
+          "f1-score": 0.9608198924731182,
+          "support": 40.0
+        }
+      },
+      "confusion_labels": [
+        "healthy",
+        "black_rot",
+        "rust",
+        "scab",
+        "powdery_mildew",
+        "alternaria_leaf_spot"
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
