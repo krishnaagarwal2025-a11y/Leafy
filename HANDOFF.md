@@ -15,7 +15,7 @@ Can two vision models recognize six apple leaf conditions and use evidence from 
 | Consensus failure | Flag matching predictions contradicted by the neighbor majority. Revised detector adds trust and risk checks. | [Original metrics](results/artifacts/consensus/metrics.json) |
 | Selective re-evaluation | Use similarity-weighted evidence to select second looks. CNNs use alternate views. Cloud models receive their prior label and retrieval support. Retain, revise or defer. | [CNN decisions and metrics](results/artifacts/reevaluation) |
 | Vision agents | Implemented GPT-4o and Ollama Qwen2.5-VL 7B. Only the local Qwen preview ran for this pair. It misclassified one healthy leaf and took roughly three minutes on CPU. GPT-4o requires separate API access. | [Agent code](leafy/agents.py) |
-| Free cloud pair | Both live APIs responded and resumed from cache. Latest exported snapshot saves **35/180 Gemini** and **104/180 Qwen** answers (**35 paired**, **140 total cached records** incl. 1 local Ollama preview). Responses are validated and cached. | [Previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
+| Free cloud pair | Both live APIs responded and resumed from cache. Latest exported snapshot saves **35/180 Gemini** and **117/180 Qwen** answers (**35 paired**, **153 total cached records** incl. 1 local Ollama preview). Responses are validated and cached. | [Previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
 
 ## What can be reported now
 
@@ -28,10 +28,17 @@ Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair a
 
 The second pass revisited 52 test images. It retained 74 decisions, revised five and deferred 11 overall. Three mistakes were corrected and two correct answers were lost. On the **same 79 accepted images**, accuracy moved from 89.87% to 91.14% at 87.78% coverage. This is exploratory given the small split and repeated test inspection.
 
-**Cloud experiment incomplete.** This commit saves **35/180 Gemini** answers and **104/180 Qwen** answers (**140 total records** in `results/answers.json`, including 1 local Ollama preview).
-- **Gemini Helium (`gemini-helium`)**: 35/180 completed, **145 remaining** — `healthy: 17, black_rot: 4, rust: 4, scab: 4, powdery_mildew: 4, alternaria_leaf_spot: 2`. Hit daily free-tier quota (`HTTP 429`, `Retry after 71532s` at 17:37 IST on 21 Dec 2026; expected reset ~13:29 IST on 22 Dec 2026).
-- **Qwen 3.8 27B (`qwen/qwen3.8-27b` via Groq)**: 104/180 completed, **76 remaining** — `healthy: 30, black_rot: 22, rust: 14, scab: 14, powdery_mildew: 12, alternaria_leaf_spot: 12`. Hit rolling free-tier token quota (200,000 tokens/day at ~2,048 tokens/image; last stop `HTTP 429`, `Retry after 975s` at 18:39 IST on 21 Dec 2026).
-- **Paired predictions**: **35/180** (all six classes now represented). Avoid drawing final accuracy, consensus, or ablation conclusions from this partial subset. Subsequent full runs interleave classes and splits. The initial pass needs 180 predictions per provider, followed by up to 180 selective requests each. Budget multiple quota windows.
+**Cloud experiment incomplete.** On 21 December 2026 we restored all 140 records from `ebd1c12` and added 13 Qwen answers. The exported 153 records include one local Ollama preview. Both jobs stopped at HTTP 429. All earlier answers and the original split were verified unchanged.
+
+| First pass | Healthy | Black rot | Rust | Scab | Powdery mildew | Alternaria leaf spot | Complete | Remaining |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Gemini Helium | 17 | 4 | 4 | 4 | 4 | 2 | 35/180 | 145 |
+| Qwen 3.8 27B | 30 | 23 | 16 | 16 | 16 | 16 | 117/180 | 63 |
+
+- **Groq** requested a wait of 850 seconds at about 22:57 IST on 21 December. Retry from approximately 23:11 IST on 21 December. Rolling quota may only allow a few additional images.
+- **Gemini** requested a wait of 52,613 seconds at about 22:53 IST on 21 December. Retry from approximately 13:30 IST on 22 December.
+- These are earliest retry estimates for the keys used in this run. Follow the provider response for your account. Run each provider separately and export after each cutoff.
+- **35/180 paired predictions** are available. Class coverage is uneven. Wait for both first passes to finish before paired re-evaluation, ablations, final comparisons, graphs and demo preparation. Selective rechecks can require up to 180 additional requests per provider.
 
 ## Continue in order
 
@@ -49,7 +56,7 @@ python -m venv .venv
 .venv\Scripts\python.exe -m leafy.agents --progress
 ```
 
-Verify the split against the saved manifest. On a fresh clone expect **140 restored records** including one local Ollama preview (**35 Gemini, 104 Qwen, 35 paired**). The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
+Verify the split against the saved manifest. On a fresh clone expect **153 restored records** including one local Ollama preview (**35 Gemini, 117 Qwen, 35 paired**). The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
 
 ### 2. Finish both first passes
 
