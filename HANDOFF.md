@@ -1,6 +1,6 @@
 # Leafy project handoff
 
-**Snapshot taken 21 December 2026.** Start with the cloud experiment below. The local pipeline has finished. The original team allocation is obsolete. Coordinate who runs each provider before resuming because a local Qwen job was still running at export. GitHub stores a snapshot and does not sync running jobs.
+**Snapshot taken 21 December 2026.** Start with the cloud experiment below. The local pipeline has finished. The original team allocation is obsolete. Both cloud jobs have stopped at provider limits. After restoring the checkpoint, resume each provider when its quota is available. GitHub stores a snapshot and does not sync running jobs.
 
 ## Research question and progress
 
@@ -28,7 +28,7 @@ Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair a
 
 The second pass revisited 52 test images. It retained 74 decisions, revised five and deferred 11 overall. Three mistakes were corrected and two correct answers were lost. On the **same 79 accepted images**, accuracy moved from 89.87% to 91.14% at 87.78% coverage. This is exploratory given the small split and repeated test inspection.
 
-**Cloud experiment incomplete.** This commit saves 16/180 Gemini answers and 31/180 Qwen answers. The 16 paired images include 15 healthy leaves and one black rot image. Avoid drawing accuracy or consensus conclusions from this subset. Gemini reported high demand followed by a quota reset of about 21 hours. Groq requested pauses around 20 seconds. Subsequent full runs interleave classes and splits. The initial pass needs 180 predictions per provider, followed by up to 180 selective requests each. Budget multiple quota windows.
+**Cloud experiment incomplete.** This commit saves 16/180 Gemini answers and 50/180 Qwen answers. Qwen covered 30 healthy and 20 black rot images. There are 130 Qwen and 164 Gemini first-pass predictions left. The 16 paired images include 15 healthy leaves and one black rot image. Avoid drawing accuracy or consensus conclusions from this subset. Gemini reported high demand followed by a quota reset of about 21 hours. Groq initially requested pauses of about 20 seconds. The run then stopped on HTTP 429 after 50 saved predictions. The exact reset time was not captured. Subsequent full runs interleave classes and splits. The initial pass needs 180 predictions per provider, followed by up to 180 selective requests each. Budget multiple quota windows.
 
 ## Continue in order
 
@@ -46,7 +46,7 @@ python -m venv .venv
 .venv\Scripts\python.exe -m leafy.agents --progress
 ```
 
-Verify the split against the saved manifest. On a fresh clone expect 48 restored records including one local Ollama preview. The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
+Verify the split against the saved manifest. On a fresh clone expect 67 restored records including one local Ollama preview. The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
 
 ### 2. Finish both first passes
 
