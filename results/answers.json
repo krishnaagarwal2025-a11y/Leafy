@@ -395,6 +395,17 @@
       "scab": 0.65
     }
   },
+  "45350199b34c62ade3f287a9730930272c062e8b44922374ac09caa46410ba9c": {
+    "rationale": "The leaf displays distinct, small, orange-brown pustules on the upper surface, which are characteristic signs of rust infection.",
+    "scores": {
+      "alternaria_leaf_spot": 0.05,
+      "black_rot": 0.05,
+      "healthy": 0.05,
+      "powdery_mildew": 0.05,
+      "rust": 0.7,
+      "scab": 0.1
+    }
+  },
   "47af7df788fbd2893324afcb6dbf64ae2dd35710f7ad26de2651907f56594cf4": {
     "rationale": "The leaves are covered in a distinct white, powdery fungal growth on the upper surfaces, which is the primary symptom of powdery mildew.",
     "scores": {

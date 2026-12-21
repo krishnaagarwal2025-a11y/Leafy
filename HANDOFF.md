@@ -29,12 +29,12 @@ Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair a
 The second pass revisited 52 test images. It retained 74 decisions, revised five and deferred 11 overall. Three mistakes were corrected and two correct answers were lost. On the **same 79 accepted images**, accuracy moved from 89.87% to 91.14% at 87.78% coverage. This is exploratory given the small split and repeated test inspection.
 
 <!-- progress:start -->
-Updated 2026-12-21T17:49:02+00:00 by GitHub Actions. **35/180 paired**. The 154 cache records include the local Ollama preview.
+Updated 2026-12-21T18:11:36+00:00 by GitHub Actions. **35/180 paired**. The 155 cache records include the local Ollama preview.
 
 | First pass | Healthy | Black rot | Rust | Scab | Powdery mildew | Alternaria leaf spot | Complete | Remaining | Earliest retry (UTC) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Gemini Helium | 17 | 4 | 4 | 4 | 4 | 2 | 35/180 | 145 | 2026-12-22T08:00:00+00:00 |
-| Qwen 3.8 27B | 30 | 24 | 16 | 16 | 16 | 16 | 118/180 | 62 | 2026-12-21T18:06:28+00:00 |
+| Qwen 3.8 27B | 30 | 24 | 17 | 16 | 16 | 16 | 119/180 | 61 | 2026-12-21T18:28:57+00:00 |
 
 Partial coverage. Paired review starts automatically after both first passes.
 <!-- progress:end -->

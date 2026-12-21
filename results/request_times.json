@@ -1,0 +1,8 @@
+{
+  "45350199b34c62ade3f287a9730930272c062e8b44922374ac09caa46410ba9c": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg",
+    "phase": "initial",
+    "seconds": 2.658731
+  }
+}
