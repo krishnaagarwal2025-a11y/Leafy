@@ -91,6 +91,12 @@ Check `artifacts/agents/cloud/full/` for both prediction CSVs, trust.json, evide
 
 ### 4. Automated comparisons and write-up
 
+The [research report](results/research/README.md) starts with the real CNN results. After the guided review, the workflow publishes the original comparisons and continues with a separate prompt experiment. Each selected image receives one additional successful second opinion per provider without neighbor information. This costs up to 180 additional requests per provider under the same quota limits. The guided results remain unchanged.
+
+The workflow tracks this stage in `results/no_prompt.json` and reuses the same cache and independent retry deadlines. It records elapsed seconds for successful new provider requests in `results/request_times.json`. Earlier requests have no timing data. After both prompt conditions finish, `python -m leafy.research` adds cloud results, latency summaries, full risk–coverage curves and budget-matched tables to the report. The workflow verifies the final push before disabling itself. A failed offline report can retry without more model calls.
+
+The paper-inspired reference uses reliability-weighted voting instead of the paper's LLM judge. Compare it with the no-retrieval rule to isolate the prompt under that baseline. Compare Leafy with the no-prompt-evidence arm to isolate the prompt while retaining the controller. Neither is a replication of the original dataset or models.
+
 The offline job runs `python -m leafy.comparison` after the paired results are on main. It verifies that replay reproduces the full CNN and cloud decisions, then publishes [the comparison report](results/comparison/README.md), four PNG charts and five CSV tables. If this stage fails, the next run retries it without API calls. The report link becomes available after publication.
 
 The decision-rule ablations reuse the saved model answers. Removing the retrieval score does not undo evidence already supplied in the prompt. Four-versus-six-class training comparisons apply to the CNNs only. For the final write-up, review the following items.

@@ -57,6 +57,32 @@ class HostedTests(unittest.TestCase):
             Path("results/rechecks.json").write_text(json.dumps(state))
             complete = [{m: "rust" for m in hosted.NAMES}]
             self.assertEqual(hosted.plan(complete, {}, hosted.now()), ("done", []))
+            self.assertEqual(hosted.research_plan(complete, {}, hosted.now()), ("blind", list(hosted.NAMES)))
+            cache.clear()
+            blocked = True
+            blind = hosted.blind_batch(agents.CLOUD_AGENTS, {})
+            self.assertFalse(blind["finished"])
+            self.assertEqual(blind["completed"][agents.GROQ], 12)
+            hosted.BLIND.write_text(json.dumps(blind))
+            blocked = False
+            blind = hosted.blind_batch(agents.CLOUD_AGENTS, {})
+            hosted.BLIND.write_text(json.dumps(blind))
+            blind = hosted.blind_batch([agents.GEMINI], {})
+            self.assertTrue(blind["finished"])
+            hosted.BLIND.write_text(json.dumps(blind))
+            self.assertEqual(hosted.research_plan(complete, {}, hosted.now()), ("done", []))
+
+    def test_prompt_isolation(self):
+        case = {agents.GROQ: "rust", "path": "sample", "support": {"scab": 0.99}}
+        answer = {"probabilities": {}, "rationale": "test"}
+        with patch.object(agents, "predict", return_value=answer) as call:
+            agents.recheck([case], (agents.GROQ,))
+            guided = call.call_args.args[2]
+            agents.recheck([case], (agents.GROQ,), blind=True)
+            blind = call.call_args.args[2]
+        self.assertIn("scab", guided)
+        self.assertEqual(blind, " Re-examine the image. Your initial answer was rust. "
+                                "Revise only if visible symptoms support it.")
 
     def test_independent_deadlines_and_completion(self):
         at = hosted.now()

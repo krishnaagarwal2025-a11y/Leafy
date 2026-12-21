@@ -298,6 +298,8 @@ agent pair. Leafy uses its own six-class prompts, dataset and controller.
 
 ### Automated final comparisons
 
+[Matched review budgets and risk–coverage curves](results/research/README.md) include the completed CNN study. GitHub Actions adds the cloud comparisons after the paired review and the extra second opinions without neighbor evidence. Run `python -m leafy.research` from the finished checkpoint to regenerate them.
+
 After paired review, GitHub Actions publishes a [comparison report](results/comparison/README.md) with four charts and five CSV tables. The link becomes available once the job succeeds. Reproduce the report from the completed checkpoint with `python -m leafy.comparison`. It uses the saved evidence and validation-derived cutoffs without API access. See [the handoff](HANDOFF.md) for current progress and limitations.
 
 ### Dataset attribution

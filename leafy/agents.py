@@ -30,6 +30,8 @@ CLOUD_AGENTS = (GEMINI, GROQ)
 API_KEYS = {GPT: "OPENAI_API_KEY", GEMINI: "GEMINI_API_KEY", GROQ: "GROQ_API_KEY"}
 OUTPUT = Path("artifacts/agents")
 ROOT = Path("data/raw/appleleaf9")
+TIMINGS = Path("results/request_times.json")
+NEW_TIMINGS = {}
 SCHEMA = {
     "type": "object",
     "properties": {
@@ -182,8 +184,10 @@ def predict(model, path, context="", *, cache_only=False, snapshot=None):
     if cache_only:
         return None
     encoded = base64.b64encode(buffer.getvalue()).decode()
+    start = time.perf_counter()
     try:
         answer = request_answer(model, prompt, encoded)
+        elapsed = time.perf_counter() - start
         result = parse_answer(answer)
     except ValueError as error:
         raise ValueError(f"{model} returned invalid output for {path}: {error}") from error
@@ -191,19 +195,22 @@ def predict(model, path, context="", *, cache_only=False, snapshot=None):
     with tempfile.NamedTemporaryFile(mode="w", dir=cache.parent, delete=False, encoding="utf-8") as file:
         json.dump(answer, file)
     Path(file.name).replace(cache)
+    if model in CLOUD_AGENTS:
+        phase = "initial" if not context else ("review" if "Similarity-weighted" in context else "blind")
+        NEW_TIMINGS[key] = dict(model=model, phase=phase, path=path, seconds=round(elapsed, 6))
     return result
 
 
-def recheck(cases, models=AGENTS, *, max_new=None):
+def recheck(cases, models=AGENTS, *, max_new=None, blind=False):
     new_count = 0
     for case in cases:
         for model in models:
-            context = (
-                f" Re-examine the image. Your initial answer was {case[model]}. "
-                "Similarity-weighted label support from five training photos is "
-                + json.dumps({k: round(v, 3) for k, v in case["support"].items()})
-                + ". Neighbors can be misleading. Revise only if visible symptoms support it."
-            )
+            context = f" Re-examine the image. Your initial answer was {case[model]}. "
+            if not blind:
+                context += ("Similarity-weighted label support from five training photos is "
+                            + json.dumps({k: round(v, 3) for k, v in case["support"].items()})
+                            + ". Neighbors can be misleading. ")
+            context += "Revise only if visible symptoms support it."
             result = predict(model, case["path"], context, cache_only=True)
             if result is None:
                 if max_new is not None and new_count >= max_new:

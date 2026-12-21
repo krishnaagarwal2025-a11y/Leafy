@@ -1,0 +1,361 @@
+pair,method,path,truth,prediction,risk,deferred,rank,accepted
+CNN,Retrieval only,alternaria_leaf_spot/01d32027562f3f4d40d36a2edc9e4e652ee68fb1.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,1,True
+CNN,Retrieval only,rust/041d6591327c9c7205b5864a652eadecadac11e5.jpg,rust,rust,0.0,False,2,True
+CNN,Retrieval only,scab/0b784e09126712cdc450fa7d53226b09a2605adf.jpg,scab,scab,0.0,False,3,True
+CNN,Retrieval only,alternaria_leaf_spot/11af08e75d127031419858d6244d9b0c858d5fc0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,4,True
+CNN,Retrieval only,healthy/23607d90da8ea0be80dcb059cd3835b765fec65c.jpg,healthy,healthy,0.0,False,5,True
+CNN,Retrieval only,alternaria_leaf_spot/24e8c70df16e91e55083c2324195b61b04962332.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,6,True
+CNN,Retrieval only,powdery_mildew/2a5b61aa87cb662bffe2a9f3a3831bcdc59cc77d.jpg,powdery_mildew,powdery_mildew,0.0,False,7,True
+CNN,Retrieval only,healthy/34e38d75a90a9fad7962a9401dd650e639fd7bcc.jpg,healthy,healthy,0.0,False,8,True
+CNN,Retrieval only,healthy/36f14445cbfb5a210ffed5ce41615a96cc1327a0.jpg,healthy,healthy,0.0,False,9,True
+CNN,Retrieval only,black_rot/53b421231a1e8fc94e6a6904b32d3d8f6eefc4f6.jpg,black_rot,black_rot,0.0,False,10,True
+CNN,Retrieval only,powdery_mildew/56787863851bbce1504741794f9d0a06e0e83402.jpg,powdery_mildew,powdery_mildew,0.0,False,11,True
+CNN,Retrieval only,healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg,healthy,healthy,0.0,False,12,True
+CNN,Retrieval only,healthy/57c366d576b5d37f89cd0f517099b12fdeb6afd2.jpg,healthy,healthy,0.0,False,13,True
+CNN,Retrieval only,healthy/57fc4790b06c6a736e820ac1e99e9eee743658ea.jpg,healthy,healthy,0.0,False,14,True
+CNN,Retrieval only,rust/59e552fb01bfdbd87a30e05ac18f23bcbaba30a0.jpg,rust,rust,0.0,False,15,True
+CNN,Retrieval only,rust/5c383e90e0477571730a7bb4fe64f06004a02762.jpg,rust,rust,0.0,False,16,True
+CNN,Retrieval only,alternaria_leaf_spot/6e00b58f897f0708f8b04d81f35f509897130fc3.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,17,True
+CNN,Retrieval only,healthy/762675df6dc1c17a833c2434e0089ab39afa44d8.jpg,healthy,healthy,0.0,False,18,True
+CNN,Retrieval only,alternaria_leaf_spot/786ec513fb549e4fa0ba2a28af52de9c488b7f40.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,19,True
+CNN,Retrieval only,healthy/7daf6e600ae77784038533861b6e346376514054.jpg,healthy,healthy,0.0,False,20,True
+CNN,Retrieval only,healthy/854b200e3381e37ddd8c6a1a962234fd7c696837.jpg,healthy,healthy,0.0,False,21,True
+CNN,Retrieval only,alternaria_leaf_spot/85949c8d9feb774aa3544ed518224f6bbc20319c.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,22,True
+CNN,Retrieval only,black_rot/8bf5a25cfd03ea1e4c391f14009729ee866288bc.jpg,black_rot,black_rot,0.0,False,23,True
+CNN,Retrieval only,black_rot/91f3d08c986ac24647fee77373f1347d17f68b74.jpg,black_rot,black_rot,0.0,False,24,True
+CNN,Retrieval only,black_rot/9719f3b66b26cb474d74f70676535bc5011c5ed5.jpg,black_rot,black_rot,0.0,False,25,True
+CNN,Retrieval only,healthy/983182cfe5874c8f9de0d6cba97daeaedf179b7c.jpg,healthy,healthy,0.0,False,26,True
+CNN,Retrieval only,alternaria_leaf_spot/98acc23b820527a74d4e09ded5acd499fce4f584.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,27,True
+CNN,Retrieval only,alternaria_leaf_spot/9a38be52f3ecb2f3b78f8990e762d25d47398547.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,28,True
+CNN,Retrieval only,rust/a74d8e8397e7e52fbfd012769bc2b1b8ce341def.jpg,rust,rust,0.0,False,29,True
+CNN,Retrieval only,alternaria_leaf_spot/b0193acc52b5f2fe411892d31e9477cc993b3329.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,30,True
+CNN,Retrieval only,powdery_mildew/b83bf3baa659c2f3507637e6485929c0678e2a9f.jpg,powdery_mildew,powdery_mildew,0.0,False,31,True
+CNN,Retrieval only,healthy/b935a1fb3781df9ca21af23b1131fef14879c276.jpg,healthy,healthy,0.0,False,32,True
+CNN,Retrieval only,alternaria_leaf_spot/c11a08c052474c602b735528f8ea9391e61395c0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,33,True
+CNN,Retrieval only,healthy/c8059a2f016ebeb973f3bde736faffc0f5f41e32.jpg,healthy,healthy,0.0,False,34,True
+CNN,Retrieval only,powdery_mildew/c807f50c2d9668d2bcebf492161cdd4645f3f3c0.jpg,powdery_mildew,powdery_mildew,0.0,False,35,True
+CNN,Retrieval only,scab/d544622ab591ff70559b30d11640f8fc95fe2b24.jpg,scab,scab,0.0,False,36,True
+CNN,Retrieval only,rust/d94294eda3f69373e8e5ffedc191ce9b7ab17136.jpg,rust,rust,0.0,False,37,True
+CNN,Retrieval only,healthy/e1c6d21c7fd3faef68de192b124a9e39cf67d995.jpg,healthy,healthy,0.0,False,38,True
+CNN,Retrieval only,scab/e21b9815781b29e42ef519e4dac0035928484f15.jpg,scab,healthy,0.0,False,39,True
+CNN,Retrieval only,healthy/eb1bf397fc5a4bc6d09270c97e0d55fd1310b85b.jpg,healthy,healthy,0.0,False,40,True
+CNN,Retrieval only,powdery_mildew/eee90d4e6a721b0eee04ebd9ac56e9d7756d06a5.jpg,powdery_mildew,powdery_mildew,0.0,False,41,True
+CNN,Retrieval only,alternaria_leaf_spot/f29512ea31fa37976786f3cfbaca0171f7e1704b.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,42,True
+CNN,Retrieval only,rust/fbd301f3c103a79e702ee521fa17097dcff8f0f2.jpg,rust,rust,0.0,False,43,True
+CNN,Retrieval only,healthy/fed04e3d6a1d74f75477b6278a4b83d894209dcb.jpg,healthy,healthy,0.0,False,44,True
+CNN,Retrieval only,powdery_mildew/fa612e002ebb3f8fef9f4c94f579be6fb2e9a334.jpg,powdery_mildew,powdery_mildew,0.1978804785265169,False,45,True
+CNN,Retrieval only,rust/479d6913049d26ef85ab24887931c85595faba44.jpg,rust,rust,0.1982711128198732,False,46,True
+CNN,Retrieval only,black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg,black_rot,black_rot,0.19841569090498612,False,47,True
+CNN,Retrieval only,black_rot/73941bda6e73603369510e8cf2fc515aea6773d6.jpg,black_rot,black_rot,0.19924942962172754,False,48,True
+CNN,Retrieval only,rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg,rust,rust,0.19945369561290982,False,49,True
+CNN,Retrieval only,scab/faf69bfe6de4e76f1b9532c20c497756a523b138.jpg,scab,scab,0.19949278455813668,False,50,True
+CNN,Retrieval only,alternaria_leaf_spot/fbf6e7e4004635f23f9087dc93e027cd26bb96d0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.1995474153807656,False,51,True
+CNN,Retrieval only,scab/53db5563e27894771c1a424185a02de3405b7d01.jpg,scab,scab,0.1996020119841111,False,52,True
+CNN,Retrieval only,powdery_mildew/e2aaac8d85ea8a118c2928eb84033eb7078b3081.jpg,powdery_mildew,powdery_mildew,0.19964720412360648,False,53,True
+CNN,Retrieval only,scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg,scab,scab,0.19974650719207565,False,54,True
+CNN,Retrieval only,black_rot/c40970b79502319e72380e7a3f2563690b9cc06c.jpg,black_rot,black_rot,0.19974877907692,False,55,True
+CNN,Retrieval only,black_rot/ef5be581b552e38aef83d8456ba4623fea78e1a7.jpg,black_rot,black_rot,0.19986555932551286,False,56,True
+CNN,Retrieval only,rust/13d74df52f594f6b3e2f05571f7424fdc0e2e4be.jpg,rust,powdery_mildew,0.20001393202158457,False,57,True
+CNN,Retrieval only,powdery_mildew/7c05e04518bac499de0435071e03da4a62bd5127.jpg,powdery_mildew,powdery_mildew,0.20076201449937114,False,58,True
+CNN,Retrieval only,black_rot/23a40c9e340623b53ffce987e6b30c4cf3b2f806.jpg,black_rot,scab,0.20088184807829657,False,59,True
+CNN,Retrieval only,scab/5ccf89bc47f7def0795df319fde0995427bbd8f0.jpg,scab,scab,0.20090194727350275,False,60,True
+CNN,Retrieval only,powdery_mildew/9cf682490abf269c032f2cf3a38d371aa0ad6063.jpg,powdery_mildew,scab,0.2017546164221239,False,61,True
+CNN,Retrieval only,rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg,rust,rust,0.3971175118704666,False,62,True
+CNN,Retrieval only,rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg,rust,rust,0.39715004163406864,False,63,True
+CNN,Retrieval only,black_rot/ad1e068a349fd677f524c6139a65b01e68cf3118.jpg,black_rot,rust,0.3976730308621703,False,64,True
+CNN,Retrieval only,scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg,scab,scab,0.3977922768278691,False,65,True
+CNN,Retrieval only,alternaria_leaf_spot/79170431848c85709c4be6a886e6f68d0f0da473.jpg,alternaria_leaf_spot,scab,0.3980380088889417,False,66,True
+CNN,Retrieval only,black_rot/7191cd4add048f2b40ed3030df65d9cdbdba888d.jpg,black_rot,black_rot,0.3984523892764046,False,67,True
+CNN,Retrieval only,rust/d15a5763b1b8d204cfe2c524293ef7e53d7396ff.jpg,rust,scab,0.3990551354630366,False,68,True
+CNN,Retrieval only,powdery_mildew/11668e93208455f893a2b54e83348a0e1a8c37c7.jpg,powdery_mildew,scab,0.39946477749017584,False,69,True
+CNN,Retrieval only,black_rot/5b5a079e0834b7fa702f07850d6b32e147c05580.jpg,black_rot,scab,0.399532835299954,False,70,True
+CNN,Retrieval only,scab/a1f2dddcc066edd8372d87c389d31017553029b9.jpg,scab,scab,0.3995802110917964,False,71,True
+CNN,Retrieval only,scab/4569c92c21596e397f2c5afac5517c143358492a.jpg,scab,rust,0.39980823100077034,False,72,True
+CNN,Retrieval only,scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg,scab,scab,0.3998986524121455,False,73,True
+CNN,Retrieval only,powdery_mildew/59594ad399b0862248272fb2a5b966ab022f7934.jpg,powdery_mildew,powdery_mildew,0.40002969981385283,False,74,True
+CNN,Retrieval only,alternaria_leaf_spot/05d5d1ecc5331a2499af97376df32382a9cae7f9.jpg,alternaria_leaf_spot,black_rot,0.400035406944409,False,75,True
+CNN,Retrieval only,powdery_mildew/b575b7dd13dd05174c77d9659036c70d41c04f59.jpg,powdery_mildew,black_rot,0.4001638900925293,False,76,True
+CNN,Retrieval only,rust/dbe25c0a208127fb4b7f7a529e4d658c9baefbd0.jpg,rust,scab,0.4002633755130224,False,77,True
+CNN,Retrieval only,scab/145b3f88c80d912af91106cf565c332fcaa109ea.jpg,scab,black_rot,0.40027165639766227,False,78,True
+CNN,Retrieval only,powdery_mildew/70372cc8b4c9e115a5380fee7f6d9bd55cbdf8dd.jpg,powdery_mildew,powdery_mildew,0.40036856946809785,False,79,True
+CNN,Retrieval only,black_rot/6da9d4c22b406dc79eb4d9bb2f6d0141c5bf5e44.jpg,black_rot,black_rot,0.40059163545067944,False,80,False
+CNN,Retrieval only,scab/26b2a7a76fcd13d6be2c4270a2401ebe54e4cc18.jpg,scab,scab,0.4010504168574197,False,81,False
+CNN,Retrieval only,black_rot/c6ffe11b8cf1888b589253d4fe1bfe13cd6ca9aa.jpg,black_rot,black_rot,0.40150461386302805,False,82,False
+CNN,Retrieval only,scab/8bf1a949b24e6c89c15393cc435d5e4049ca18df.jpg,scab,scab,0.4015737917055968,False,83,False
+CNN,Retrieval only,powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg,powdery_mildew,powdery_mildew,0.5981920531869785,False,84,False
+CNN,Retrieval only,scab/68cd2fd19e824b29e8b1e2b7c682793f7e5d9259.jpg,scab,scab,0.5990182095576744,False,85,False
+CNN,Retrieval only,black_rot/d091de447af4dfc1adaa7799f4a3cd84d74f0eb8.jpg,black_rot,scab,0.5999873467639981,False,86,False
+CNN,Retrieval only,alternaria_leaf_spot/0559c2eef7a311f34e1d97c8ae0c5d5bffd9163a.jpg,alternaria_leaf_spot,scab,0.6000519452939705,False,87,False
+CNN,Retrieval only,rust/d0134e8bf226a40f5e98eea03d14920dd6ecbd64.jpg,rust,rust,0.6000571204917389,False,88,False
+CNN,Retrieval only,powdery_mildew/1ccae6683fad5f878e687b315a31c42bec5449a2.jpg,powdery_mildew,powdery_mildew,0.600467351782934,False,89,False
+CNN,Retrieval only,rust/3487cff77f8272c13ac101bf0381e4c6e1fcee5a.jpg,rust,black_rot,0.6007222829706824,False,90,False
+CNN,Best single,powdery_mildew/c807f50c2d9668d2bcebf492161cdd4645f3f3c0.jpg,powdery_mildew,powdery_mildew,1.3232231140136719e-05,False,1,True
+CNN,Best single,powdery_mildew/70372cc8b4c9e115a5380fee7f6d9bd55cbdf8dd.jpg,powdery_mildew,powdery_mildew,1.3947486877441406e-05,False,2,True
+CNN,Best single,rust/d94294eda3f69373e8e5ffedc191ce9b7ab17136.jpg,rust,rust,3.123283386230469e-05,False,3,True
+CNN,Best single,rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg,rust,rust,3.457069396972656e-05,False,4,True
+CNN,Best single,alternaria_leaf_spot/f29512ea31fa37976786f3cfbaca0171f7e1704b.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.00011241436004638672,False,5,True
+CNN,Best single,alternaria_leaf_spot/6e00b58f897f0708f8b04d81f35f509897130fc3.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0001304149627685547,False,6,True
+CNN,Best single,healthy/23607d90da8ea0be80dcb059cd3835b765fec65c.jpg,healthy,healthy,0.00013768672943115234,False,7,True
+CNN,Best single,powdery_mildew/eee90d4e6a721b0eee04ebd9ac56e9d7756d06a5.jpg,powdery_mildew,powdery_mildew,0.00013816356658935547,False,8,True
+CNN,Best single,alternaria_leaf_spot/98acc23b820527a74d4e09ded5acd499fce4f584.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.00015425682067871094,False,9,True
+CNN,Best single,healthy/854b200e3381e37ddd8c6a1a962234fd7c696837.jpg,healthy,healthy,0.0001837611198425293,False,10,True
+CNN,Best single,powdery_mildew/7c05e04518bac499de0435071e03da4a62bd5127.jpg,powdery_mildew,powdery_mildew,0.0002003312110900879,False,11,True
+CNN,Best single,scab/d544622ab591ff70559b30d11640f8fc95fe2b24.jpg,scab,scab,0.00020164251327514648,False,12,True
+CNN,Best single,black_rot/8bf5a25cfd03ea1e4c391f14009729ee866288bc.jpg,black_rot,black_rot,0.00034689903259277344,False,13,True
+CNN,Best single,powdery_mildew/56787863851bbce1504741794f9d0a06e0e83402.jpg,powdery_mildew,powdery_mildew,0.00035691261291503906,False,14,True
+CNN,Best single,healthy/36f14445cbfb5a210ffed5ce41615a96cc1327a0.jpg,healthy,healthy,0.000657498836517334,False,15,True
+CNN,Best single,black_rot/23a40c9e340623b53ffce987e6b30c4cf3b2f806.jpg,black_rot,black_rot,0.0008357763290405273,False,16,True
+CNN,Best single,rust/dbe25c0a208127fb4b7f7a529e4d658c9baefbd0.jpg,rust,rust,0.0009415745735168457,False,17,True
+CNN,Best single,alternaria_leaf_spot/05d5d1ecc5331a2499af97376df32382a9cae7f9.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0011478662490844727,False,18,True
+CNN,Best single,alternaria_leaf_spot/01d32027562f3f4d40d36a2edc9e4e652ee68fb1.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0013120770454406738,False,19,True
+CNN,Best single,rust/5c383e90e0477571730a7bb4fe64f06004a02762.jpg,rust,rust,0.0015240311622619629,False,20,True
+CNN,Best single,alternaria_leaf_spot/fbf6e7e4004635f23f9087dc93e027cd26bb96d0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0015322566032409668,False,21,True
+CNN,Best single,scab/faf69bfe6de4e76f1b9532c20c497756a523b138.jpg,scab,scab,0.001797318458557129,False,22,True
+CNN,Best single,rust/041d6591327c9c7205b5864a652eadecadac11e5.jpg,rust,rust,0.0018503665924072266,False,23,True
+CNN,Best single,black_rot/5b5a079e0834b7fa702f07850d6b32e147c05580.jpg,black_rot,black_rot,0.0022273659706115723,False,24,True
+CNN,Best single,alternaria_leaf_spot/786ec513fb549e4fa0ba2a28af52de9c488b7f40.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0024059414863586426,False,25,True
+CNN,Best single,healthy/762675df6dc1c17a833c2434e0089ab39afa44d8.jpg,healthy,healthy,0.002654850482940674,False,26,True
+CNN,Best single,black_rot/9719f3b66b26cb474d74f70676535bc5011c5ed5.jpg,black_rot,black_rot,0.0027337074279785156,False,27,True
+CNN,Best single,rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg,rust,rust,0.002762317657470703,False,28,True
+CNN,Best single,powdery_mildew/e2aaac8d85ea8a118c2928eb84033eb7078b3081.jpg,powdery_mildew,powdery_mildew,0.0028647184371948242,False,29,True
+CNN,Best single,alternaria_leaf_spot/79170431848c85709c4be6a886e6f68d0f0da473.jpg,alternaria_leaf_spot,scab,0.0035985708236694336,False,30,True
+CNN,Best single,scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg,scab,scab,0.003812253475189209,False,31,True
+CNN,Best single,black_rot/7191cd4add048f2b40ed3030df65d9cdbdba888d.jpg,black_rot,black_rot,0.0038366317749023438,False,32,True
+CNN,Best single,rust/3487cff77f8272c13ac101bf0381e4c6e1fcee5a.jpg,rust,rust,0.0040787458419799805,False,33,True
+CNN,Best single,scab/0b784e09126712cdc450fa7d53226b09a2605adf.jpg,scab,scab,0.0042879581451416016,False,34,True
+CNN,Best single,healthy/b935a1fb3781df9ca21af23b1131fef14879c276.jpg,healthy,healthy,0.004385709762573242,False,35,True
+CNN,Best single,alternaria_leaf_spot/11af08e75d127031419858d6244d9b0c858d5fc0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.004934370517730713,False,36,True
+CNN,Best single,black_rot/91f3d08c986ac24647fee77373f1347d17f68b74.jpg,black_rot,black_rot,0.005075693130493164,False,37,True
+CNN,Best single,alternaria_leaf_spot/b0193acc52b5f2fe411892d31e9477cc993b3329.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.006103932857513428,False,38,True
+CNN,Best single,alternaria_leaf_spot/24e8c70df16e91e55083c2324195b61b04962332.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.00611346960067749,False,39,True
+CNN,Best single,black_rot/73941bda6e73603369510e8cf2fc515aea6773d6.jpg,black_rot,black_rot,0.008534729480743408,False,40,True
+CNN,Best single,powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg,powdery_mildew,powdery_mildew,0.01049274206161499,False,41,True
+CNN,Best single,scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg,scab,scab,0.0122910737991333,False,42,True
+CNN,Best single,scab/26b2a7a76fcd13d6be2c4270a2401ebe54e4cc18.jpg,scab,scab,0.013349413871765137,False,43,True
+CNN,Best single,black_rot/c6ffe11b8cf1888b589253d4fe1bfe13cd6ca9aa.jpg,black_rot,black_rot,0.016683638095855713,False,44,True
+CNN,Best single,powdery_mildew/9cf682490abf269c032f2cf3a38d371aa0ad6063.jpg,powdery_mildew,scab,0.017181336879730225,False,45,True
+CNN,Best single,rust/d15a5763b1b8d204cfe2c524293ef7e53d7396ff.jpg,rust,rust,0.021433472633361816,False,46,True
+CNN,Best single,powdery_mildew/fa612e002ebb3f8fef9f4c94f579be6fb2e9a334.jpg,powdery_mildew,powdery_mildew,0.02644246816635132,False,47,True
+CNN,Best single,alternaria_leaf_spot/0559c2eef7a311f34e1d97c8ae0c5d5bffd9163a.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.02813965082168579,False,48,True
+CNN,Best single,healthy/34e38d75a90a9fad7962a9401dd650e639fd7bcc.jpg,healthy,healthy,0.03583604097366333,False,49,True
+CNN,Best single,rust/479d6913049d26ef85ab24887931c85595faba44.jpg,rust,rust,0.03654277324676514,False,50,True
+CNN,Best single,healthy/e1c6d21c7fd3faef68de192b124a9e39cf67d995.jpg,healthy,healthy,0.03995317220687866,False,51,True
+CNN,Best single,powdery_mildew/b83bf3baa659c2f3507637e6485929c0678e2a9f.jpg,powdery_mildew,powdery_mildew,0.041738271713256836,False,52,True
+CNN,Best single,rust/fbd301f3c103a79e702ee521fa17097dcff8f0f2.jpg,rust,black_rot,0.04419255256652832,False,53,True
+CNN,Best single,scab/68cd2fd19e824b29e8b1e2b7c682793f7e5d9259.jpg,scab,scab,0.04851335287094116,False,54,True
+CNN,Best single,healthy/fed04e3d6a1d74f75477b6278a4b83d894209dcb.jpg,healthy,healthy,0.04867064952850342,False,55,True
+CNN,Best single,healthy/eb1bf397fc5a4bc6d09270c97e0d55fd1310b85b.jpg,healthy,healthy,0.05746293067932129,False,56,True
+CNN,Best single,rust/59e552fb01bfdbd87a30e05ac18f23bcbaba30a0.jpg,rust,rust,0.06039553880691528,False,57,True
+CNN,Best single,healthy/7daf6e600ae77784038533861b6e346376514054.jpg,healthy,healthy,0.06067460775375366,False,58,True
+CNN,Best single,scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg,scab,scab,0.0794140100479126,False,59,True
+CNN,Best single,powdery_mildew/11668e93208455f893a2b54e83348a0e1a8c37c7.jpg,powdery_mildew,powdery_mildew,0.07995808124542236,False,60,True
+CNN,Best single,alternaria_leaf_spot/85949c8d9feb774aa3544ed518224f6bbc20319c.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.09842324256896973,False,61,True
+CNN,Best single,alternaria_leaf_spot/c11a08c052474c602b735528f8ea9391e61395c0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.11337673664093018,False,62,True
+CNN,Best single,black_rot/ef5be581b552e38aef83d8456ba4623fea78e1a7.jpg,black_rot,alternaria_leaf_spot,0.1145368218421936,False,63,True
+CNN,Best single,black_rot/c40970b79502319e72380e7a3f2563690b9cc06c.jpg,black_rot,black_rot,0.1163673996925354,False,64,True
+CNN,Best single,alternaria_leaf_spot/9a38be52f3ecb2f3b78f8990e762d25d47398547.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.15617775917053223,False,65,True
+CNN,Best single,rust/d0134e8bf226a40f5e98eea03d14920dd6ecbd64.jpg,rust,powdery_mildew,0.1617448329925537,False,66,True
+CNN,Best single,scab/53db5563e27894771c1a424185a02de3405b7d01.jpg,scab,scab,0.16738265752792358,False,67,True
+CNN,Best single,scab/e21b9815781b29e42ef519e4dac0035928484f15.jpg,scab,healthy,0.19045275449752808,False,68,True
+CNN,Best single,rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg,rust,alternaria_leaf_spot,0.20182883739471436,False,69,True
+CNN,Best single,healthy/983182cfe5874c8f9de0d6cba97daeaedf179b7c.jpg,healthy,healthy,0.20772838592529297,False,70,True
+CNN,Best single,black_rot/ad1e068a349fd677f524c6139a65b01e68cf3118.jpg,black_rot,black_rot,0.21855312585830688,False,71,True
+CNN,Best single,black_rot/53b421231a1e8fc94e6a6904b32d3d8f6eefc4f6.jpg,black_rot,rust,0.23212414979934692,False,72,True
+CNN,Best single,scab/a1f2dddcc066edd8372d87c389d31017553029b9.jpg,scab,scab,0.2470753788948059,False,73,True
+CNN,Best single,healthy/57fc4790b06c6a736e820ac1e99e9eee743658ea.jpg,healthy,healthy,0.25335586071014404,False,74,True
+CNN,Best single,powdery_mildew/1ccae6683fad5f878e687b315a31c42bec5449a2.jpg,powdery_mildew,powdery_mildew,0.2587907910346985,False,75,True
+CNN,Best single,powdery_mildew/b575b7dd13dd05174c77d9659036c70d41c04f59.jpg,powdery_mildew,powdery_mildew,0.26225537061691284,False,76,True
+CNN,Best single,healthy/c8059a2f016ebeb973f3bde736faffc0f5f41e32.jpg,healthy,healthy,0.2648100256919861,False,77,True
+CNN,Best single,scab/5ccf89bc47f7def0795df319fde0995427bbd8f0.jpg,scab,scab,0.2830743193626404,False,78,True
+CNN,Best single,rust/a74d8e8397e7e52fbfd012769bc2b1b8ce341def.jpg,rust,rust,0.29618602991104126,False,79,True
+CNN,Best single,rust/13d74df52f594f6b3e2f05571f7424fdc0e2e4be.jpg,rust,scab,0.3137168288230896,False,80,False
+CNN,Best single,healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg,healthy,alternaria_leaf_spot,0.34035247564315796,False,81,False
+CNN,Best single,powdery_mildew/59594ad399b0862248272fb2a5b966ab022f7934.jpg,powdery_mildew,healthy,0.3536965847015381,False,82,False
+CNN,Best single,healthy/57c366d576b5d37f89cd0f517099b12fdeb6afd2.jpg,healthy,healthy,0.374148428440094,False,83,False
+CNN,Best single,scab/8bf1a949b24e6c89c15393cc435d5e4049ca18df.jpg,scab,alternaria_leaf_spot,0.38167470693588257,False,84,False
+CNN,Best single,black_rot/6da9d4c22b406dc79eb4d9bb2f6d0141c5bf5e44.jpg,black_rot,scab,0.40102940797805786,False,85,False
+CNN,Best single,black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg,black_rot,black_rot,0.4161421060562134,False,86,False
+CNN,Best single,powdery_mildew/2a5b61aa87cb662bffe2a9f3a3831bcdc59cc77d.jpg,powdery_mildew,powdery_mildew,0.43022286891937256,False,87,False
+CNN,Best single,black_rot/d091de447af4dfc1adaa7799f4a3cd84d74f0eb8.jpg,black_rot,scab,0.491965651512146,False,88,False
+CNN,Best single,scab/4569c92c21596e397f2c5afac5517c143358492a.jpg,scab,healthy,0.49482476711273193,False,89,False
+CNN,Best single,scab/145b3f88c80d912af91106cf565c332fcaa109ea.jpg,scab,black_rot,0.5924896001815796,False,90,False
+CNN,Paper-inspired,powdery_mildew/c807f50c2d9668d2bcebf492161cdd4645f3f3c0.jpg,powdery_mildew,powdery_mildew,1.3232231140136719e-05,False,1,True
+CNN,Paper-inspired,powdery_mildew/70372cc8b4c9e115a5380fee7f6d9bd55cbdf8dd.jpg,powdery_mildew,powdery_mildew,1.3947486877441406e-05,False,2,True
+CNN,Paper-inspired,rust/d94294eda3f69373e8e5ffedc191ce9b7ab17136.jpg,rust,rust,3.123283386230469e-05,False,3,True
+CNN,Paper-inspired,alternaria_leaf_spot/f29512ea31fa37976786f3cfbaca0171f7e1704b.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.00011241436004638672,False,4,True
+CNN,Paper-inspired,alternaria_leaf_spot/6e00b58f897f0708f8b04d81f35f509897130fc3.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0001304149627685547,False,5,True
+CNN,Paper-inspired,healthy/23607d90da8ea0be80dcb059cd3835b765fec65c.jpg,healthy,healthy,0.00013768672943115234,False,6,True
+CNN,Paper-inspired,powdery_mildew/eee90d4e6a721b0eee04ebd9ac56e9d7756d06a5.jpg,powdery_mildew,powdery_mildew,0.00013816356658935547,False,7,True
+CNN,Paper-inspired,alternaria_leaf_spot/98acc23b820527a74d4e09ded5acd499fce4f584.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.00015425682067871094,False,8,True
+CNN,Paper-inspired,healthy/854b200e3381e37ddd8c6a1a962234fd7c696837.jpg,healthy,healthy,0.0001837611198425293,False,9,True
+CNN,Paper-inspired,powdery_mildew/7c05e04518bac499de0435071e03da4a62bd5127.jpg,powdery_mildew,powdery_mildew,0.0002003312110900879,False,10,True
+CNN,Paper-inspired,scab/d544622ab591ff70559b30d11640f8fc95fe2b24.jpg,scab,scab,0.00020164251327514648,False,11,True
+CNN,Paper-inspired,black_rot/8bf5a25cfd03ea1e4c391f14009729ee866288bc.jpg,black_rot,black_rot,0.00034689903259277344,False,12,True
+CNN,Paper-inspired,rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg,rust,rust,0.00047856663008138955,False,13,True
+CNN,Paper-inspired,healthy/36f14445cbfb5a210ffed5ce41615a96cc1327a0.jpg,healthy,healthy,0.000657498836517334,False,14,True
+CNN,Paper-inspired,rust/dbe25c0a208127fb4b7f7a529e4d658c9baefbd0.jpg,rust,rust,0.0009415745735168457,False,15,True
+CNN,Paper-inspired,alternaria_leaf_spot/05d5d1ecc5331a2499af97376df32382a9cae7f9.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0011478662490844727,False,16,True
+CNN,Paper-inspired,alternaria_leaf_spot/01d32027562f3f4d40d36a2edc9e4e652ee68fb1.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0013120770454406738,False,17,True
+CNN,Paper-inspired,alternaria_leaf_spot/fbf6e7e4004635f23f9087dc93e027cd26bb96d0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0015322566032409668,False,18,True
+CNN,Paper-inspired,scab/faf69bfe6de4e76f1b9532c20c497756a523b138.jpg,scab,scab,0.001797318458557129,False,19,True
+CNN,Paper-inspired,rust/041d6591327c9c7205b5864a652eadecadac11e5.jpg,rust,rust,0.0018503665924072266,False,20,True
+CNN,Paper-inspired,black_rot/5b5a079e0834b7fa702f07850d6b32e147c05580.jpg,black_rot,black_rot,0.0022273659706115723,False,21,True
+CNN,Paper-inspired,alternaria_leaf_spot/786ec513fb549e4fa0ba2a28af52de9c488b7f40.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0024059414863586426,False,22,True
+CNN,Paper-inspired,healthy/762675df6dc1c17a833c2434e0089ab39afa44d8.jpg,healthy,healthy,0.002654850482940674,False,23,True
+CNN,Paper-inspired,black_rot/9719f3b66b26cb474d74f70676535bc5011c5ed5.jpg,black_rot,black_rot,0.0027337074279785156,False,24,True
+CNN,Paper-inspired,powdery_mildew/e2aaac8d85ea8a118c2928eb84033eb7078b3081.jpg,powdery_mildew,powdery_mildew,0.0028647184371948242,False,25,True
+CNN,Paper-inspired,scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg,scab,scab,0.003812253475189209,False,26,True
+CNN,Paper-inspired,black_rot/7191cd4add048f2b40ed3030df65d9cdbdba888d.jpg,black_rot,black_rot,0.0038366317749023438,False,27,True
+CNN,Paper-inspired,rust/3487cff77f8272c13ac101bf0381e4c6e1fcee5a.jpg,rust,rust,0.0040787458419799805,False,28,True
+CNN,Paper-inspired,scab/0b784e09126712cdc450fa7d53226b09a2605adf.jpg,scab,scab,0.0042879581451416016,False,29,True
+CNN,Paper-inspired,healthy/b935a1fb3781df9ca21af23b1131fef14879c276.jpg,healthy,healthy,0.004385709762573242,False,30,True
+CNN,Paper-inspired,alternaria_leaf_spot/11af08e75d127031419858d6244d9b0c858d5fc0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.004934370517730713,False,31,True
+CNN,Paper-inspired,black_rot/91f3d08c986ac24647fee77373f1347d17f68b74.jpg,black_rot,black_rot,0.005075693130493164,False,32,True
+CNN,Paper-inspired,alternaria_leaf_spot/b0193acc52b5f2fe411892d31e9477cc993b3329.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.006103932857513428,False,33,True
+CNN,Paper-inspired,alternaria_leaf_spot/24e8c70df16e91e55083c2324195b61b04962332.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.00611346960067749,False,34,True
+CNN,Paper-inspired,black_rot/73941bda6e73603369510e8cf2fc515aea6773d6.jpg,black_rot,black_rot,0.008534729480743408,False,35,True
+CNN,Paper-inspired,powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg,powdery_mildew,powdery_mildew,0.01049274206161499,False,36,True
+CNN,Paper-inspired,scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg,scab,scab,0.0122910737991333,False,37,True
+CNN,Paper-inspired,scab/26b2a7a76fcd13d6be2c4270a2401ebe54e4cc18.jpg,scab,scab,0.013349413871765137,False,38,True
+CNN,Paper-inspired,healthy/eb1bf397fc5a4bc6d09270c97e0d55fd1310b85b.jpg,healthy,healthy,0.013430463443012242,False,39,True
+CNN,Paper-inspired,black_rot/c6ffe11b8cf1888b589253d4fe1bfe13cd6ca9aa.jpg,black_rot,black_rot,0.016683638095855713,False,40,True
+CNN,Paper-inspired,rust/a74d8e8397e7e52fbfd012769bc2b1b8ce341def.jpg,rust,rust,0.02544005337001376,False,41,True
+CNN,Paper-inspired,powdery_mildew/fa612e002ebb3f8fef9f4c94f579be6fb2e9a334.jpg,powdery_mildew,powdery_mildew,0.02644246816635132,False,42,True
+CNN,Paper-inspired,alternaria_leaf_spot/0559c2eef7a311f34e1d97c8ae0c5d5bffd9163a.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.02813965082168579,False,43,True
+CNN,Paper-inspired,healthy/34e38d75a90a9fad7962a9401dd650e639fd7bcc.jpg,healthy,healthy,0.03583604097366333,False,44,True
+CNN,Paper-inspired,healthy/fed04e3d6a1d74f75477b6278a4b83d894209dcb.jpg,healthy,healthy,0.035851281393998624,False,45,True
+CNN,Paper-inspired,rust/479d6913049d26ef85ab24887931c85595faba44.jpg,rust,rust,0.03654277324676514,False,46,True
+CNN,Paper-inspired,healthy/e1c6d21c7fd3faef68de192b124a9e39cf67d995.jpg,healthy,healthy,0.03995317220687866,False,47,True
+CNN,Paper-inspired,powdery_mildew/b83bf3baa659c2f3507637e6485929c0678e2a9f.jpg,powdery_mildew,powdery_mildew,0.041738271713256836,False,48,True
+CNN,Paper-inspired,scab/68cd2fd19e824b29e8b1e2b7c682793f7e5d9259.jpg,scab,scab,0.04851335287094116,False,49,True
+CNN,Paper-inspired,alternaria_leaf_spot/85949c8d9feb774aa3544ed518224f6bbc20319c.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.049952485838775984,False,50,True
+CNN,Paper-inspired,rust/59e552fb01bfdbd87a30e05ac18f23bcbaba30a0.jpg,rust,rust,0.06039553880691528,False,51,True
+CNN,Paper-inspired,healthy/7daf6e600ae77784038533861b6e346376514054.jpg,healthy,healthy,0.06067460775375366,False,52,True
+CNN,Paper-inspired,powdery_mildew/1ccae6683fad5f878e687b315a31c42bec5449a2.jpg,powdery_mildew,alternaria_leaf_spot,0.07150170863049587,False,53,True
+CNN,Paper-inspired,healthy/c8059a2f016ebeb973f3bde736faffc0f5f41e32.jpg,healthy,healthy,0.07632257016199928,False,54,True
+CNN,Paper-inspired,scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg,scab,scab,0.0794140100479126,False,55,True
+CNN,Paper-inspired,black_rot/c40970b79502319e72380e7a3f2563690b9cc06c.jpg,black_rot,black_rot,0.1163673996925354,False,56,True
+CNN,Paper-inspired,black_rot/23a40c9e340623b53ffce987e6b30c4cf3b2f806.jpg,black_rot,scab,0.1183448784381338,False,57,True
+CNN,Paper-inspired,black_rot/ad1e068a349fd677f524c6139a65b01e68cf3118.jpg,black_rot,rust,0.13986753630188276,False,58,True
+CNN,Paper-inspired,black_rot/ef5be581b552e38aef83d8456ba4623fea78e1a7.jpg,black_rot,alternaria_leaf_spot,0.16524026735023878,False,59,True
+CNN,Paper-inspired,scab/53db5563e27894771c1a424185a02de3405b7d01.jpg,scab,scab,0.16738265752792358,False,60,True
+CNN,Paper-inspired,rust/d0134e8bf226a40f5e98eea03d14920dd6ecbd64.jpg,rust,rust,0.17433295478610866,False,61,True
+CNN,Paper-inspired,healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg,healthy,healthy,0.18160347143808997,False,62,True
+CNN,Paper-inspired,powdery_mildew/2a5b61aa87cb662bffe2a9f3a3831bcdc59cc77d.jpg,powdery_mildew,powdery_mildew,0.1824681970683284,False,63,True
+CNN,Paper-inspired,scab/e21b9815781b29e42ef519e4dac0035928484f15.jpg,scab,healthy,0.19045275449752808,False,64,True
+CNN,Paper-inspired,scab/145b3f88c80d912af91106cf565c332fcaa109ea.jpg,scab,alternaria_leaf_spot,0.19155929673392813,False,65,True
+CNN,Paper-inspired,scab/4569c92c21596e397f2c5afac5517c143358492a.jpg,scab,healthy,0.2055875685229991,False,66,True
+CNN,Paper-inspired,rust/5c383e90e0477571730a7bb4fe64f06004a02762.jpg,rust,rust,0.25125287613778746,False,67,True
+CNN,Paper-inspired,rust/d15a5763b1b8d204cfe2c524293ef7e53d7396ff.jpg,rust,healthy,0.2862728727313707,False,68,True
+CNN,Paper-inspired,healthy/983182cfe5874c8f9de0d6cba97daeaedf179b7c.jpg,healthy,healthy,0.33598973822293776,False,69,True
+CNN,Paper-inspired,black_rot/53b421231a1e8fc94e6a6904b32d3d8f6eefc4f6.jpg,black_rot,rust,0.3367236871389473,False,70,True
+CNN,Paper-inspired,healthy/57fc4790b06c6a736e820ac1e99e9eee743658ea.jpg,healthy,healthy,0.34132545071203,False,71,True
+CNN,Paper-inspired,powdery_mildew/56787863851bbce1504741794f9d0a06e0e83402.jpg,powdery_mildew,powdery_mildew,0.3453660243712131,False,72,True
+CNN,Paper-inspired,healthy/57c366d576b5d37f89cd0f517099b12fdeb6afd2.jpg,healthy,healthy,0.35334509854796536,False,73,True
+CNN,Paper-inspired,alternaria_leaf_spot/c11a08c052474c602b735528f8ea9391e61395c0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.36822865528505544,False,74,True
+CNN,Paper-inspired,rust/13d74df52f594f6b3e2f05571f7424fdc0e2e4be.jpg,rust,healthy,0.38925171292053073,False,75,True
+CNN,Paper-inspired,rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg,rust,rust,0.4025584586292692,False,76,True
+CNN,Paper-inspired,powdery_mildew/59594ad399b0862248272fb2a5b966ab022f7934.jpg,powdery_mildew,healthy,0.4192898372809092,False,77,True
+CNN,Paper-inspired,alternaria_leaf_spot/79170431848c85709c4be6a886e6f68d0f0da473.jpg,alternaria_leaf_spot,scab,0.4663583638703216,False,78,True
+CNN,Paper-inspired,rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg,rust,rust,0.467211444551746,False,79,True
+CNN,Paper-inspired,scab/5ccf89bc47f7def0795df319fde0995427bbd8f0.jpg,scab,scab,0.4732913407584969,False,80,False
+CNN,Paper-inspired,rust/fbd301f3c103a79e702ee521fa17097dcff8f0f2.jpg,rust,rust,0.48817588654844635,False,81,False
+CNN,Paper-inspired,powdery_mildew/11668e93208455f893a2b54e83348a0e1a8c37c7.jpg,powdery_mildew,healthy,0.48900067250964774,False,82,False
+CNN,Paper-inspired,black_rot/6da9d4c22b406dc79eb4d9bb2f6d0141c5bf5e44.jpg,black_rot,scab,0.5134677626426865,False,83,False
+CNN,Paper-inspired,black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg,black_rot,black_rot,0.5231574996383334,False,84,False
+CNN,Paper-inspired,alternaria_leaf_spot/9a38be52f3ecb2f3b78f8990e762d25d47398547.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.5242014317392553,False,85,False
+CNN,Paper-inspired,powdery_mildew/9cf682490abf269c032f2cf3a38d371aa0ad6063.jpg,powdery_mildew,powdery_mildew,0.5383338206125505,False,86,False
+CNN,Paper-inspired,powdery_mildew/b575b7dd13dd05174c77d9659036c70d41c04f59.jpg,powdery_mildew,powdery_mildew,0.5498627827630185,False,87,False
+CNN,Paper-inspired,black_rot/d091de447af4dfc1adaa7799f4a3cd84d74f0eb8.jpg,black_rot,healthy,0.5735940605757279,False,88,False
+CNN,Paper-inspired,scab/a1f2dddcc066edd8372d87c389d31017553029b9.jpg,scab,alternaria_leaf_spot,0.6198073692104351,False,89,False
+CNN,Paper-inspired,scab/8bf1a949b24e6c89c15393cc435d5e4049ca18df.jpg,scab,rust,0.6626449194736779,False,90,False
+CNN,Leafy,alternaria_leaf_spot/01d32027562f3f4d40d36a2edc9e4e652ee68fb1.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,1,True
+CNN,Leafy,rust/041d6591327c9c7205b5864a652eadecadac11e5.jpg,rust,rust,0.0,False,2,True
+CNN,Leafy,scab/0b784e09126712cdc450fa7d53226b09a2605adf.jpg,scab,scab,0.0,False,3,True
+CNN,Leafy,alternaria_leaf_spot/11af08e75d127031419858d6244d9b0c858d5fc0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,4,True
+CNN,Leafy,healthy/23607d90da8ea0be80dcb059cd3835b765fec65c.jpg,healthy,healthy,0.0,False,5,True
+CNN,Leafy,alternaria_leaf_spot/24e8c70df16e91e55083c2324195b61b04962332.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,6,True
+CNN,Leafy,healthy/34e38d75a90a9fad7962a9401dd650e639fd7bcc.jpg,healthy,healthy,0.0,False,7,True
+CNN,Leafy,healthy/36f14445cbfb5a210ffed5ce41615a96cc1327a0.jpg,healthy,healthy,0.0,False,8,True
+CNN,Leafy,scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg,scab,scab,0.0,False,9,True
+CNN,Leafy,rust/479d6913049d26ef85ab24887931c85595faba44.jpg,rust,rust,0.0,False,10,True
+CNN,Leafy,scab/53db5563e27894771c1a424185a02de3405b7d01.jpg,scab,scab,0.0,False,11,True
+CNN,Leafy,rust/59e552fb01bfdbd87a30e05ac18f23bcbaba30a0.jpg,rust,rust,0.0,False,12,True
+CNN,Leafy,alternaria_leaf_spot/6e00b58f897f0708f8b04d81f35f509897130fc3.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,13,True
+CNN,Leafy,black_rot/73941bda6e73603369510e8cf2fc515aea6773d6.jpg,black_rot,black_rot,0.0,False,14,True
+CNN,Leafy,healthy/762675df6dc1c17a833c2434e0089ab39afa44d8.jpg,healthy,healthy,0.0,False,15,True
+CNN,Leafy,alternaria_leaf_spot/786ec513fb549e4fa0ba2a28af52de9c488b7f40.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,16,True
+CNN,Leafy,powdery_mildew/7c05e04518bac499de0435071e03da4a62bd5127.jpg,powdery_mildew,powdery_mildew,0.0,False,17,True
+CNN,Leafy,healthy/7daf6e600ae77784038533861b6e346376514054.jpg,healthy,healthy,0.0,False,18,True
+CNN,Leafy,healthy/854b200e3381e37ddd8c6a1a962234fd7c696837.jpg,healthy,healthy,0.0,False,19,True
+CNN,Leafy,black_rot/8bf5a25cfd03ea1e4c391f14009729ee866288bc.jpg,black_rot,black_rot,0.0,False,20,True
+CNN,Leafy,black_rot/91f3d08c986ac24647fee77373f1347d17f68b74.jpg,black_rot,black_rot,0.0,False,21,True
+CNN,Leafy,black_rot/9719f3b66b26cb474d74f70676535bc5011c5ed5.jpg,black_rot,black_rot,0.0,False,22,True
+CNN,Leafy,alternaria_leaf_spot/98acc23b820527a74d4e09ded5acd499fce4f584.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,23,True
+CNN,Leafy,alternaria_leaf_spot/b0193acc52b5f2fe411892d31e9477cc993b3329.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,24,True
+CNN,Leafy,powdery_mildew/b83bf3baa659c2f3507637e6485929c0678e2a9f.jpg,powdery_mildew,powdery_mildew,0.0,False,25,True
+CNN,Leafy,healthy/b935a1fb3781df9ca21af23b1131fef14879c276.jpg,healthy,healthy,0.0,False,26,True
+CNN,Leafy,black_rot/c40970b79502319e72380e7a3f2563690b9cc06c.jpg,black_rot,black_rot,0.0,False,27,True
+CNN,Leafy,powdery_mildew/c807f50c2d9668d2bcebf492161cdd4645f3f3c0.jpg,powdery_mildew,powdery_mildew,0.0,False,28,True
+CNN,Leafy,scab/d544622ab591ff70559b30d11640f8fc95fe2b24.jpg,scab,scab,0.0,False,29,True
+CNN,Leafy,rust/d94294eda3f69373e8e5ffedc191ce9b7ab17136.jpg,rust,rust,0.0,False,30,True
+CNN,Leafy,healthy/e1c6d21c7fd3faef68de192b124a9e39cf67d995.jpg,healthy,healthy,0.0,False,31,True
+CNN,Leafy,scab/e21b9815781b29e42ef519e4dac0035928484f15.jpg,scab,healthy,0.0,False,32,True
+CNN,Leafy,powdery_mildew/e2aaac8d85ea8a118c2928eb84033eb7078b3081.jpg,powdery_mildew,powdery_mildew,0.0,False,33,True
+CNN,Leafy,powdery_mildew/eee90d4e6a721b0eee04ebd9ac56e9d7756d06a5.jpg,powdery_mildew,powdery_mildew,0.0,False,34,True
+CNN,Leafy,alternaria_leaf_spot/f29512ea31fa37976786f3cfbaca0171f7e1704b.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,35,True
+CNN,Leafy,powdery_mildew/fa612e002ebb3f8fef9f4c94f579be6fb2e9a334.jpg,powdery_mildew,powdery_mildew,0.0,False,36,True
+CNN,Leafy,scab/faf69bfe6de4e76f1b9532c20c497756a523b138.jpg,scab,scab,0.0,False,37,True
+CNN,Leafy,alternaria_leaf_spot/fbf6e7e4004635f23f9087dc93e027cd26bb96d0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.0,False,38,True
+CNN,Leafy,powdery_mildew/70372cc8b4c9e115a5380fee7f6d9bd55cbdf8dd.jpg,powdery_mildew,powdery_mildew,0.08674543809653429,False,39,True
+CNN,Leafy,rust/a74d8e8397e7e52fbfd012769bc2b1b8ce341def.jpg,rust,rust,0.09002253203342353,False,40,True
+CNN,Leafy,rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg,rust,rust,0.10250795219359754,False,41,True
+CNN,Leafy,scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg,scab,scab,0.12130963173971243,False,42,True
+CNN,Leafy,black_rot/7191cd4add048f2b40ed3030df65d9cdbdba888d.jpg,black_rot,black_rot,0.12299037846100824,False,43,True
+CNN,Leafy,alternaria_leaf_spot/85949c8d9feb774aa3544ed518224f6bbc20319c.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.12578910564441315,False,44,True
+CNN,Leafy,healthy/eb1bf397fc5a4bc6d09270c97e0d55fd1310b85b.jpg,healthy,healthy,0.13224143840764696,False,45,True
+CNN,Leafy,powdery_mildew/2a5b61aa87cb662bffe2a9f3a3831bcdc59cc77d.jpg,powdery_mildew,powdery_mildew,0.1328156105468148,False,46,True
+CNN,Leafy,rust/5c383e90e0477571730a7bb4fe64f06004a02762.jpg,rust,rust,0.14839189374198514,False,47,True
+CNN,Leafy,healthy/c8059a2f016ebeb973f3bde736faffc0f5f41e32.jpg,healthy,healthy,0.17001962783697405,False,48,True
+CNN,Leafy,healthy/fed04e3d6a1d74f75477b6278a4b83d894209dcb.jpg,healthy,healthy,0.17131372364335945,False,49,True
+CNN,Leafy,scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg,scab,scab,0.18439850828145476,False,50,True
+CNN,Leafy,powdery_mildew/56787863851bbce1504741794f9d0a06e0e83402.jpg,powdery_mildew,powdery_mildew,0.19923770383231043,False,51,True
+CNN,Leafy,healthy/983182cfe5874c8f9de0d6cba97daeaedf179b7c.jpg,healthy,healthy,0.20212419722425312,False,52,True
+CNN,Leafy,rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg,rust,rust,0.20276078204386078,False,53,True
+CNN,Leafy,scab/5ccf89bc47f7def0795df319fde0995427bbd8f0.jpg,scab,scab,0.20803397162391846,False,54,True
+CNN,Leafy,healthy/57fc4790b06c6a736e820ac1e99e9eee743658ea.jpg,healthy,healthy,0.2081136345824129,False,55,True
+CNN,Leafy,alternaria_leaf_spot/c11a08c052474c602b735528f8ea9391e61395c0.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.2094335231821911,False,56,True
+CNN,Leafy,alternaria_leaf_spot/79170431848c85709c4be6a886e6f68d0f0da473.jpg,alternaria_leaf_spot,scab,0.20944192871227418,False,57,True
+CNN,Leafy,healthy/57c366d576b5d37f89cd0f517099b12fdeb6afd2.jpg,healthy,healthy,0.2124880382869589,False,58,True
+CNN,Leafy,black_rot/c6ffe11b8cf1888b589253d4fe1bfe13cd6ca9aa.jpg,black_rot,black_rot,0.218450601488824,False,59,True
+CNN,Leafy,alternaria_leaf_spot/05d5d1ecc5331a2499af97376df32382a9cae7f9.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.23086960746727736,False,60,True
+CNN,Leafy,scab/26b2a7a76fcd13d6be2c4270a2401ebe54e4cc18.jpg,scab,scab,0.2445659319330057,False,61,True
+CNN,Leafy,black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg,black_rot,black_rot,0.25081382956674514,False,62,True
+CNN,Leafy,alternaria_leaf_spot/9a38be52f3ecb2f3b78f8990e762d25d47398547.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.25388386187600154,False,63,True
+CNN,Leafy,rust/3487cff77f8272c13ac101bf0381e4c6e1fcee5a.jpg,rust,rust,0.2876762526615735,False,64,True
+CNN,Leafy,powdery_mildew/9cf682490abf269c032f2cf3a38d371aa0ad6063.jpg,powdery_mildew,scab,0.30419190295803,False,65,True
+CNN,Leafy,scab/a1f2dddcc066edd8372d87c389d31017553029b9.jpg,scab,scab,0.3210237857841338,False,66,True
+CNN,Leafy,powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg,powdery_mildew,powdery_mildew,0.3336330598683762,False,67,True
+CNN,Leafy,black_rot/5b5a079e0834b7fa702f07850d6b32e147c05580.jpg,black_rot,black_rot,0.3632541334501972,False,68,True
+CNN,Leafy,scab/145b3f88c80d912af91106cf565c332fcaa109ea.jpg,scab,black_rot,0.3768188022440897,False,69,True
+CNN,Leafy,rust/dbe25c0a208127fb4b7f7a529e4d658c9baefbd0.jpg,rust,rust,0.40434711148187863,False,70,True
+CNN,Leafy,black_rot/ef5be581b552e38aef83d8456ba4623fea78e1a7.jpg,black_rot,alternaria_leaf_spot,0.4534162673342461,False,71,True
+CNN,Leafy,alternaria_leaf_spot/0559c2eef7a311f34e1d97c8ae0c5d5bffd9163a.jpg,alternaria_leaf_spot,alternaria_leaf_spot,0.48702452378484185,False,72,True
+CNN,Leafy,rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg,rust,rust,0.6656576729032699,False,73,True
+CNN,Leafy,scab/68cd2fd19e824b29e8b1e2b7c682793f7e5d9259.jpg,scab,scab,0.6772459099641652,False,74,True
+CNN,Leafy,black_rot/ad1e068a349fd677f524c6139a65b01e68cf3118.jpg,black_rot,rust,0.734780031833153,False,75,True
+CNN,Leafy,black_rot/23a40c9e340623b53ffce987e6b30c4cf3b2f806.jpg,black_rot,scab,0.7395313197826185,False,76,True
+CNN,Leafy,powdery_mildew/1ccae6683fad5f878e687b315a31c42bec5449a2.jpg,powdery_mildew,powdery_mildew,0.7581193531101221,False,77,True
+CNN,Leafy,rust/fbd301f3c103a79e702ee521fa17097dcff8f0f2.jpg,rust,rust,0.7935335076653864,False,78,True
+CNN,Leafy,healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg,healthy,healthy,0.8730847189373829,False,79,True
+CNN,Leafy,scab/4569c92c21596e397f2c5afac5517c143358492a.jpg,scab,healthy,0.4934719060460975,True,80,False
+CNN,Leafy,powdery_mildew/b575b7dd13dd05174c77d9659036c70d41c04f59.jpg,powdery_mildew,powdery_mildew,0.5108881705622448,True,81,False
+CNN,Leafy,black_rot/53b421231a1e8fc94e6a6904b32d3d8f6eefc4f6.jpg,black_rot,rust,0.583843882655104,True,82,False
+CNN,Leafy,black_rot/6da9d4c22b406dc79eb4d9bb2f6d0141c5bf5e44.jpg,black_rot,scab,0.6221209350662481,True,83,False
+CNN,Leafy,powdery_mildew/59594ad399b0862248272fb2a5b966ab022f7934.jpg,powdery_mildew,healthy,0.6731617937903656,True,84,False
+CNN,Leafy,powdery_mildew/11668e93208455f893a2b54e83348a0e1a8c37c7.jpg,powdery_mildew,powdery_mildew,0.6946184333830889,True,85,False
+CNN,Leafy,black_rot/d091de447af4dfc1adaa7799f4a3cd84d74f0eb8.jpg,black_rot,scab,0.7354003024974312,True,86,False
+CNN,Leafy,rust/d15a5763b1b8d204cfe2c524293ef7e53d7396ff.jpg,rust,rust,0.8316331773841132,True,87,False
+CNN,Leafy,rust/13d74df52f594f6b3e2f05571f7424fdc0e2e4be.jpg,rust,scab,0.8421135552137888,True,88,False
+CNN,Leafy,rust/d0134e8bf226a40f5e98eea03d14920dd6ecbd64.jpg,rust,powdery_mildew,0.8495702740963408,True,89,False
+CNN,Leafy,scab/8bf1a949b24e6c89c15393cc435d5e4049ca18df.jpg,scab,alternaria_leaf_spot,0.8849709862010444,True,90,False

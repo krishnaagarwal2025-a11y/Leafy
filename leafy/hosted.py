@@ -17,6 +17,7 @@ from leafy import LABELS
 PROGRESS = Path("results/progress.csv")
 RETRY = Path("results/retry.json")
 REVIEW = Path("results/rechecks.json")
+BLIND = Path("results/no_prompt.json")
 FULL = Path("artifacts/agents/cloud/full")
 PUBLISHED = Path("results") / FULL
 NAMES = {"gemini-helium": "Gemini Helium", "qwen/qwen3.8-27b": "Qwen 3.8 27B"}
@@ -53,6 +54,18 @@ def plan(data, deadlines, at):
                       or datetime.fromisoformat(deadlines[m]) <= at]
 
 
+def research_plan(data, deadlines, at):
+    stage, models = plan(data, deadlines, at)
+    if stage != "done":
+        return stage, models
+    state = json.loads(BLIND.read_text()) if BLIND.exists() else None
+    if state and state["finished"]:
+        return "done", []
+    return "blind", [m for m in NAMES
+                     if (not state or state["completed"][m] < state["selected"])
+                     and (not deadlines.get(m) or datetime.fromisoformat(deadlines[m]) <= at)]
+
+
 def fetch_images():
     from leafy.agents import ROOT
     from leafy.download import REPOSITORY, REVISION, blob_hash, fetch
@@ -78,7 +91,7 @@ def fetch_images():
         list(pool.map(download, rows()))
 
 
-def attempt(model, cases=None):
+def attempt(model, cases=None, blind=False):
     from leafy import agents
 
     try:
@@ -87,7 +100,7 @@ def attempt(model, cases=None):
         if cases is None:
             agents.run((model,), True, max_new=12)
         else:
-            agents.recheck(cases, (model,), max_new=12)
+            agents.recheck(cases, (model,), max_new=12, blind=blind)
         return None, False
     except Exception as exc:
         # Never send raw provider responses or credentials to Actions logs.
@@ -99,6 +112,35 @@ def attempt(model, cases=None):
         return until, not limited
 
 
+def collect_views(cases, models, outcomes, *, blind=False):
+    from leafy import agents
+
+    agents.recheck(cases, agents.CLOUD_AGENTS, max_new=0, blind=blind)
+    pending = [m for m in models if any(m + "_views" not in c for c in cases)]
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        tasks = {m: pool.submit(attempt, m, cases, blind) for m in pending}
+        outcomes.update({m: task.result() for m, task in tasks.items()})
+    return {m: sum(m + "_views" in c for c in cases) for m in NAMES}
+
+
+def blind_batch(models, outcomes):
+    # Keep the same selected images and prior answers. Exclude all retrieval data
+    # and guided replies from the records passed to the prompt builder.
+    evidence = json.loads((PUBLISHED / "evidence.json").read_text())
+    cases = [{k: c[k] for k in ("path", *NAMES)} for c in evidence if c["revisit"]]
+    if len(cases) != json.loads(REVIEW.read_text())["selected"]:
+        raise ValueError("Review set changed")
+    completed = collect_views(cases, models, outcomes, blind=True)
+    scores = {c["path"]: {m: c[m + "_views"][0] for m in NAMES if m + "_views" in c}
+              for c in cases}
+    if BLIND.exists():
+        for path, prior in json.loads(BLIND.read_text())["scores"].items():
+            if any(scores[path].get(m) != value for m, value in prior.items()):
+                raise ValueError("Previous no-prompt answer changed")
+    return dict(selected=len(cases), completed=completed, scores=scores,
+                finished=all(n == len(cases) for n in completed.values()))
+
+
 def paired_batch(models, outcomes):
     from leafy import agents
 
@@ -107,12 +149,7 @@ def paired_batch(models, outcomes):
     def review(cases):
         state["selected"] = len(cases)
         # Load even the answers belonging to an agent still waiting on quota.
-        agents.recheck(cases, agents.CLOUD_AGENTS, max_new=0)
-        pending = [m for m in models if any(m + "_views" not in c for c in cases)]
-        with ThreadPoolExecutor(max_workers=2) as pool:
-            tasks = {m: pool.submit(attempt, m, cases) for m in pending}
-            outcomes.update({m: task.result() for m, task in tasks.items()})
-        state["completed"] = {m: sum(m + "_views" in c for c in cases) for m in NAMES}
+        state["completed"] = collect_views(cases, models, outcomes)
         return all(n == len(cases) for n in state["completed"].values())
 
     metrics = agents.run(agents.CLOUD_AGENTS, True, max_new=0, paired_review=review)
@@ -168,7 +205,7 @@ def publish_final(data, state, metrics):
         shutil.copyfile(FULL / name, PUBLISHED / name)
 
 
-def document(data, deadlines, total, state=None, metrics=None):
+def document(data, deadlines, total, state=None, metrics=None, blind=None):
     paired = sum(all(r[m] for m in NAMES) for r in data)
     lines = [f"Updated {now().isoformat()} by GitHub Actions. **{paired}/180 paired**. "
              f"The {total} cache records include the local Ollama preview.", "",
@@ -202,6 +239,13 @@ def document(data, deadlines, total, state=None, metrics=None):
         lines += ["", "Both first passes are complete. Selective review starts on the next run."]
     else:
         lines += ["", "Partial coverage. Paired review starts automatically after both first passes."]
+    if blind:
+        lines += ["", "**Second opinions without retrieval in the prompt**", ""]
+        for m, n in blind["completed"].items():
+            retry = "finished" if n == blind["selected"] else deadlines.get(m) or "next run"
+            lines.append(f"- {NAMES[m]} {n}/{blind['selected']} ({retry})")
+        if blind["finished"]:
+            lines += ["", "[Research comparisons](results/research/README.md)"]
     path = Path("HANDOFF.md")
     before, rest = path.read_text(encoding="utf-8").split("<!-- progress:start -->")
     _, after = rest.split("<!-- progress:end -->")
@@ -215,7 +259,7 @@ def run_batch():
 
     old = rows()
     deadlines = json.loads(RETRY.read_text())
-    stage, models = plan(old, deadlines, now())
+    stage, models = research_plan(old, deadlines, now())
     if not models:
         return
     handoff.restore()
@@ -224,7 +268,10 @@ def run_batch():
         raise RuntimeError("Cache mismatch. Stopping before live requests.")
     state = metrics = None
     outcomes = {}
-    if stage == "review":
+    blind = None
+    if stage == "blind":
+        blind = blind_batch(models, outcomes)
+    elif stage == "review":
         state, metrics = paired_batch(models, outcomes)
     else:
         with ThreadPoolExecutor(max_workers=2) as pool:
@@ -234,10 +281,13 @@ def run_batch():
     saved = json.loads(handoff.ANSWERS.read_text())
     if any(saved.get(k) != v for k, v in original.items()):
         raise RuntimeError("Previous answers changed")
+    timings = json.loads(agents.TIMINGS.read_text()) if agents.TIMINGS.exists() else {}
+    timings.update({k: v for k, v in agents.NEW_TIMINGS.items() if k in saved})
+    agents.TIMINGS.write_text(json.dumps(timings, indent=2, sort_keys=True) + "\n")
     data = rows()
     for model, (deadline, failed) in outcomes.items():
         deadlines[model] = deadline
-    for model in (NAMES if state else outcomes):
+    for model in (() if blind else NAMES if state else outcomes):
         if all(r[model] for r in data):
             name = model.replace("/", "-") + ".csv"
             src = agents.OUTPUT / "cloud/full" / name
@@ -249,17 +299,24 @@ def run_batch():
         publish_final(data, state, metrics)
     if state:
         REVIEW.write_text(json.dumps(state, indent=2) + "\n")
-    document(data, deadlines, len(saved), state, metrics)
+    if blind:
+        BLIND.write_text(json.dumps(blind, indent=2) + "\n")
+        document(data, deadlines, len(saved), json.loads(REVIEW.read_text()),
+                 json.loads((PUBLISHED / "metrics.json").read_text()), blind)
+    else:
+        document(data, deadlines, len(saved), state, metrics)
     with open(os.environ["GITHUB_OUTPUT"], "a") as file:
-        print(f"finished={str(metrics is not None).lower()}", file=file)
+        print(f"reviewed={str(metrics is not None).lower()}", file=file)
+        print(f"finished={str(bool(blind and blind['finished'])).lower()}", file=file)
         print(f"failed={str(any(err for _, err in outcomes.values())).lower()}", file=file)
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "plan":
-        stage, ready = plan(rows(), json.loads(RETRY.read_text()), now())
+        stage, ready = research_plan(rows(), json.loads(RETRY.read_text()), now())
         print("ready=" + str(bool(ready)).lower())
         print("reviewed=" + str(stage == "done").lower())
+        print("missing_report=" + str(stage == "blind" and not Path("results/comparison/README.md").exists()).lower())
     elif sys.argv[1] == "fetch":
         fetch_images()
     elif sys.argv[1] == "run":

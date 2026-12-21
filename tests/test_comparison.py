@@ -10,6 +10,7 @@ from unittest.mock import patch
 from PIL import Image
 
 from leafy import comparison as comp
+from leafy import research
 from leafy.reevaluate import risk_cutoff
 
 
@@ -63,3 +64,20 @@ class ComparisonTests(unittest.TestCase):
             self.assertEqual(int(rows[0]["accepted"]), 79)
             self.assertAlmostEqual(float(rows[0]["after"]), 72 / 79)
             self.assertIn("Macro", (out / "README.md").read_text(encoding="utf-8"))
+            profiles = comp.read(comp.ROOT / "trust/profiles.json")
+            (fixture / "trust.json").write_text(json.dumps(
+                {new: profiles[old] for old, new in zip(comp.CNN, comp.NAMES)}))
+            scores = {c["path"]: {m: c[m + "_views"][0] for m in comp.NAMES}
+                      for c in comp.read(fixture / "evidence.json") if c["revisit"]}
+            blind = root / "blind.json"
+            blind.write_text(json.dumps({"scores": scores, "selected": count, "finished": True}))
+            with patch.object(research, "PUBLISHED", fixture), patch.object(research, "BLIND", blind), \
+                    patch.object(research, "REVIEW", status), patch.object(research, "rows",
+                    side_effect=lambda path=None: data if path is None else read_rows(path)):
+                research.build(out=root / "study")
+            with (root / "study/matched.csv").open(newline="") as f:
+                matched = [r for r in csv.DictReader(f) if r["leafy_budget"] == "True"]
+            self.assertEqual(len(matched), 10)
+            self.assertEqual({r["reviewed"] for r in matched}, {"11"})
+            self.assertEqual([r["errors"] for r in matched[:4]], ["14", "8", "12", "7"])
+            self.assertTrue((root / "study/latency.csv").exists())
