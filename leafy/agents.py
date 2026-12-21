@@ -194,7 +194,8 @@ def predict(model, path, context="", *, cache_only=False, snapshot=None):
     return result
 
 
-def recheck(cases, models=AGENTS):
+def recheck(cases, models=AGENTS, *, max_new=None):
+    new_count = 0
     for case in cases:
         for model in models:
             context = (
@@ -203,7 +204,12 @@ def recheck(cases, models=AGENTS):
                 + json.dumps({k: round(v, 3) for k, v in case["support"].items()})
                 + ". Neighbors can be misleading. Revise only if visible symptoms support it."
             )
-            result = predict(model, case["path"], context)
+            result = predict(model, case["path"], context, cache_only=True)
+            if result is None:
+                if max_new is not None and new_count >= max_new:
+                    continue
+                result = predict(model, case["path"], context)
+                new_count += 1
             case[model + "_views"] = [result["probabilities"]]
             case[model + "_rationale"] = result["rationale"]
 
@@ -231,7 +237,7 @@ def cloud_progress(snapshot=None):
     print("Paired:", sum(bool(r[GEMINI] and r[GROQ]) for r in rows))
 
 
-def run(models, full, *, max_new=None):
+def run(models, full, *, max_new=None, paired_review=None):
     queries, _ = read_neighbors()
     if {q["split"] for q in queries} != {"validation", "test"}:
         raise ValueError("Expected only validation and test queries")
@@ -256,6 +262,8 @@ def run(models, full, *, max_new=None):
             result = predict(model, path, cache_only=True) if max_new is not None else None
             if result is None:
                 if max_new is not None and new_count >= max_new:
+                    if paired_review is not None:
+                        raise RuntimeError("Paired evaluation requires complete initial predictions")
                     return
                 result = predict(model, path)
                 new_count += 1
@@ -269,7 +277,8 @@ def run(models, full, *, max_new=None):
             writer.writeheader()
             writer.writerows(rows.values())
     if full and len(models) == 2:
-        evaluate(queries, predictions, models, lambda cases: recheck(cases, models), output)
+        review = paired_review or (lambda cases: recheck(cases, models))
+        return evaluate(queries, predictions, models, review, output)
 
 
 if __name__ == "__main__":

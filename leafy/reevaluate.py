@@ -171,6 +171,10 @@ def report(rows, models=MODELS):
         "initial_errors_on_accepted": sum(r["initial"] != r["true_label"] for r in accepted),
         "final_errors_on_accepted": sum(r["final"] != r["true_label"] for r in accepted),
         "coverage": len(accepted) / len(rows),
+        "initial_accuracy_on_accepted": (sum(r["initial"] == r["true_label"] for r in accepted)
+                                         / len(accepted)) if accepted else None,
+        "final_accuracy_on_accepted": (sum(r["final"] == r["true_label"] for r in accepted)
+                                       / len(accepted)) if accepted else None,
         "accepted_macro_f1": f1_score(
             [r["true_label"] for r in accepted], [r["final"] for r in accepted],
             labels=LABELS, average="macro", zero_division=0,
@@ -183,8 +187,9 @@ def evaluate(queries, predictions, models, recheck, output):
     cases = [evidence(q, predictions, profiles, models) for q in queries]
     selected = [case for case in cases if case["revisit"]]
     print(f"Rechecking {len(selected)} of {len(cases)} images", flush=True)
-    if selected:
-        recheck(selected)
+    if selected and recheck(selected) is False:
+        # A bounded hosted batch may have only one agent's second opinion.
+        return None
     output.mkdir(parents=True, exist_ok=True)
     (output / "trust.json").write_text(json.dumps(profiles, indent=2), encoding="utf-8")
     primary = max(models, key=lambda m: sum(p["correct"] for p in profiles[m].values()))
@@ -207,6 +212,7 @@ def evaluate(queries, predictions, models, recheck, output):
         writer.writerows(decisions)
     (output / "metrics.json").write_text(json.dumps(metrics, indent=2), encoding="utf-8")
     print(json.dumps(metrics, indent=2))
+    return metrics
 
 
 if __name__ == "__main__":

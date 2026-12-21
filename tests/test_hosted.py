@@ -1,4 +1,8 @@
+import json
+import tempfile
 import unittest
+from contextlib import chdir
+from pathlib import Path
 from datetime import timedelta
 from unittest.mock import patch
 
@@ -6,6 +10,54 @@ from leafy import agents, hosted
 
 
 class HostedTests(unittest.TestCase):
+    def test_paired_resume_and_final_publication(self):
+        queries = []
+        for split in ("validation", "test"):
+            for label in hosted.LABELS:
+                for i in range(15):
+                    queries.append({"path": str(len(queries)), "split": split, "true_label": label,
+                                    "neighbors": [{"label": "rust", "similarity": 0.9}] * 5})
+        cache = set()
+        blocked = True
+
+        def predict(model, path, context="", *, cache_only=False):
+            if context and (model, path) not in cache:
+                if cache_only:
+                    return None
+                if model == agents.GEMINI and blocked:
+                    raise RuntimeError(model + " quota reached. Retry after 850s.")
+                cache.add((model, path))
+            self.assertTrue(context or cache_only)
+            scores = {label: float(label == "rust") for label in hosted.LABELS}
+            return {"predicted_label": "rust", "probabilities": scores, "rationale": "Test",
+                    "confidence": 0.6 if int(path) < 13 else 1.0}
+
+        with tempfile.TemporaryDirectory() as tmp, chdir(tmp), patch("builtins.print"), \
+                patch.dict(hosted.os.environ, GEMINI_API_KEY="test", GROQ_API_KEY="test"), \
+                patch.object(agents, "read_neighbors", return_value=(queries, {})), \
+                patch.object(agents, "predict", side_effect=predict):
+            outcomes = {}
+            state, metrics = hosted.paired_batch(agents.CLOUD_AGENTS, outcomes)
+            self.assertIsNone(metrics)
+            self.assertEqual(state["completed"], {agents.GEMINI: 0, agents.GROQ: 12})
+            self.assertFalse((hosted.FULL / "metrics.json").exists())
+            state, metrics = hosted.paired_batch([agents.GROQ], {})
+            self.assertEqual(state["completed"][agents.GROQ], 13)
+            blocked = False
+            state, metrics = hosted.paired_batch([agents.GEMINI], {})
+            self.assertIsNone(metrics)
+            state, metrics = hosted.paired_batch([agents.GEMINI], {})
+            self.assertTrue(state["finished"])
+            self.assertEqual(len(cache), 26)
+            hosted.publish_final(queries, state, metrics)
+            self.assertEqual(len(hosted.rows(hosted.PUBLISHED / "decisions.csv")), 180)
+            self.assertEqual(metrics["validation"]["rechecked"], 13)
+            self.assertEqual(metrics["test"]["rechecked"], 0)
+            self.assertEqual(set(metrics["first_pass"]), set(agents.CLOUD_AGENTS))
+            Path("results/rechecks.json").write_text(json.dumps(state))
+            complete = [{m: "rust" for m in hosted.NAMES}]
+            self.assertEqual(hosted.plan(complete, {}, hosted.now()), ("done", []))
+
     def test_independent_deadlines_and_completion(self):
         at = hosted.now()
         data = [{m: "" for m in hosted.NAMES}]

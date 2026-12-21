@@ -1,4 +1,4 @@
-"""Bounded first-pass jobs for GitHub Actions. All checkpoint times are UTC."""
+"""Bounded first-pass and selective review jobs. All checkpoint times are UTC."""
 
 import csv
 import json
@@ -16,6 +16,9 @@ from leafy import LABELS
 
 PROGRESS = Path("results/progress.csv")
 RETRY = Path("results/retry.json")
+REVIEW = Path("results/rechecks.json")
+FULL = Path("artifacts/agents/cloud/full")
+PUBLISHED = Path("results") / FULL
 NAMES = {"gemini-helium": "Gemini Helium", "qwen/qwen3.8-27b": "Qwen 3.8 27B"}
 
 
@@ -37,6 +40,17 @@ def rows(path=PROGRESS):
 def due(data, deadlines, at):
     return [m for m in NAMES if any(not r[m] for r in data)
             and (not deadlines.get(m) or datetime.fromisoformat(deadlines[m]) <= at)]
+
+
+def plan(data, deadlines, at):
+    if not all(r[m] for r in data for m in NAMES):
+        return "initial", due(data, deadlines, at)
+    state = json.loads(REVIEW.read_text()) if REVIEW.exists() else None
+    if state and state["finished"] and (PUBLISHED / "metrics.json").exists():
+        return "done", []
+    missing = [m for m in NAMES if not state or state["completed"][m] < state["selected"]]
+    return "review", [m for m in missing if not deadlines.get(m)
+                      or datetime.fromisoformat(deadlines[m]) <= at]
 
 
 def fetch_images():
@@ -64,13 +78,16 @@ def fetch_images():
         list(pool.map(download, rows()))
 
 
-def attempt(model):
+def attempt(model, cases=None):
     from leafy import agents
 
     try:
         if not os.getenv(agents.API_KEYS[model], "").strip():
             raise ValueError("Missing key")
-        agents.run((model,), True, max_new=12)
+        if cases is None:
+            agents.run((model,), True, max_new=12)
+        else:
+            agents.recheck(cases, (model,), max_new=12)
         return None, False
     except Exception as exc:
         # Never send raw provider responses or credentials to Actions logs.
@@ -82,7 +99,76 @@ def attempt(model):
         return until, not limited
 
 
-def document(data, deadlines, total):
+def paired_batch(models, outcomes):
+    from leafy import agents
+
+    state = {"selected": 0, "completed": dict.fromkeys(NAMES, 0)}
+
+    def review(cases):
+        state["selected"] = len(cases)
+        # Load even the answers belonging to an agent still waiting on quota.
+        agents.recheck(cases, agents.CLOUD_AGENTS, max_new=0)
+        pending = [m for m in models if any(m + "_views" not in c for c in cases)]
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            tasks = {m: pool.submit(attempt, m, cases) for m in pending}
+            outcomes.update({m: task.result() for m, task in tasks.items()})
+        state["completed"] = {m: sum(m + "_views" in c for c in cases) for m in NAMES}
+        return all(n == len(cases) for n in state["completed"].values())
+
+    metrics = agents.run(agents.CLOUD_AGENTS, True, max_new=0, paired_review=review)
+    state["finished"] = metrics is not None
+    return state, metrics
+
+
+def first_pass_metrics(model, expected):
+    from sklearn.metrics import classification_report, confusion_matrix
+
+    predictions = rows(FULL / (model.replace("/", "-") + ".csv"))
+    if {r["path"]: (r["split"], r["true_label"]) for r in predictions} != expected:
+        raise ValueError("Prediction split mismatch")
+    scores = {}
+    for split in ("validation", "test"):
+        part = [r for r in predictions if r["split"] == split]
+        truth = [r["true_label"] for r in part]
+        labels = [r["predicted_label"] for r in part]
+        bins = [0.0] * 10
+        for row in part:
+            confidence = float(row["confidence"])
+            correct = row["true_label"] == row["predicted_label"]
+            bins[min(int(confidence * 10), 9)] += confidence - correct
+        scores[split] = {
+            "report": classification_report(truth, labels, labels=LABELS, output_dict=True, zero_division=0),
+            "labels": list(LABELS),
+            "confusion_matrix": confusion_matrix(truth, labels, labels=LABELS).tolist(),
+            "top_label_ece_10_equal_width_bins": sum(map(abs, bins)) / len(part),
+        }
+    return scores
+
+
+def publish_final(data, state, metrics):
+    expected = {r["path"]: (r["split"], r["true_label"]) for r in data}
+    decisions = rows(FULL / "decisions.csv")
+    if {r["path"]: (r["split"], r["true_label"]) for r in decisions} != expected:
+        raise ValueError("Final decisions do not match the original split")
+    if any(n != state["selected"] for n in state["completed"].values()):
+        raise ValueError("Incomplete paired review")
+    for split in ("validation", "test"):
+        part = metrics[split]
+        actions = Counter(r["action"] for r in decisions if r["split"] == split)
+        if (part["new_detector"]["images"] != 90 or
+                [actions[k] for k in ("retain", "revise", "defer")] !=
+                [part[k] for k in ("retained", "revised", "deferred")]):
+            raise ValueError("Decision totals differ from reported metrics")
+    if sum(metrics[s]["rechecked"] for s in ("validation", "test")) != state["selected"]:
+        raise ValueError("Recheck count mismatch")
+    metrics["first_pass"] = {m: first_pass_metrics(m, expected) for m in NAMES}
+    (FULL / "metrics.json").write_text(json.dumps(metrics, indent=2, allow_nan=False) + "\n")
+    PUBLISHED.mkdir(parents=True, exist_ok=True)
+    for name in ("decisions.csv", "evidence.json", "trust.json", "metrics.json"):
+        shutil.copyfile(FULL / name, PUBLISHED / name)
+
+
+def document(data, deadlines, total, state=None, metrics=None):
     paired = sum(all(r[m] for m in NAMES) for r in data)
     lines = [f"Updated {now().isoformat()} by GitHub Actions. **{paired}/180 paired**. "
              f"The {total} cache records include the local Ollama preview.", "",
@@ -94,8 +180,28 @@ def document(data, deadlines, total):
         retry = "Finished" if n == 180 else deadlines.get(m) or "Next scheduled run"
         lines.append("| " + " | ".join([label, *[str(c[k]) for k in LABELS],
                                          f"{n}/180", str(180-n), retry]) + " |")
-    lines += ["", "Both first passes are complete. Continue with paired re-evaluation."
-              if paired == 180 else "Partial coverage. Wait for both first passes before paired evaluation."]
+    if state:
+        lines += ["", f"**Selective review** covers {state['selected']} images.", ""]
+        for m, n in state["completed"].items():
+            retry = deadlines.get(m) or "next scheduled run"
+            suffix = "" if n == state["selected"] else f" (resume from {retry})"
+            lines.append(f"- {NAMES[m]} completed {n}/{state['selected']}{suffix}")
+        if metrics:
+            lines += ["", f"[Final results]({PUBLISHED.as_posix()}/metrics.json) include 90 validation "
+                      "and 90 test decisions. Accuracy below uses the same accepted images before "
+                      "and after review.", "",
+                      "| Split | Retained | Revised | Deferred | Coverage | Before | After | Macro-F1 |",
+                      "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
+            for split in ("validation", "test"):
+                r = metrics[split]
+                values = [r[k] for k in ("coverage", "initial_accuracy_on_accepted",
+                                         "final_accuracy_on_accepted", "accepted_macro_f1")]
+                scores = " | ".join("N/A" if v is None else f"{v:.2%}" for v in values)
+                lines.append(f"| {split} | {r['retained']} | {r['revised']} | {r['deferred']} | {scores} |")
+    elif paired == 180:
+        lines += ["", "Both first passes are complete. Selective review starts on the next run."]
+    else:
+        lines += ["", "Partial coverage. Paired review starts automatically after both first passes."]
     path = Path("HANDOFF.md")
     before, rest = path.read_text(encoding="utf-8").split("<!-- progress:start -->")
     _, after = rest.split("<!-- progress:end -->")
@@ -109,15 +215,20 @@ def run_batch():
 
     old = rows()
     deadlines = json.loads(RETRY.read_text())
-    models = due(old, deadlines, now())
+    stage, models = plan(old, deadlines, now())
     if not models:
         return
     handoff.restore()
     agents.cloud_progress()
     if rows(agents.OUTPUT / "cloud/progress.csv") != old:
         raise RuntimeError("Cache mismatch. Stopping before live requests.")
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        outcomes = dict(zip(models, pool.map(attempt, models)))
+    state = metrics = None
+    outcomes = {}
+    if stage == "review":
+        state, metrics = paired_batch(models, outcomes)
+    else:
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            outcomes = dict(zip(models, pool.map(attempt, models)))
     original = json.loads(handoff.ANSWERS.read_text())
     handoff.export()
     saved = json.loads(handoff.ANSWERS.read_text())
@@ -126,6 +237,7 @@ def run_batch():
     data = rows()
     for model, (deadline, failed) in outcomes.items():
         deadlines[model] = deadline
+    for model in (NAMES if state else outcomes):
         if all(r[model] for r in data):
             name = model.replace("/", "-") + ".csv"
             src = agents.OUTPUT / "cloud/full" / name
@@ -133,15 +245,19 @@ def run_batch():
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(src, dest)
     RETRY.write_text(json.dumps(deadlines, indent=2) + "\n")
-    paired = document(data, deadlines, len(saved))
+    if metrics:
+        publish_final(data, state, metrics)
+    if state:
+        REVIEW.write_text(json.dumps(state, indent=2) + "\n")
+    document(data, deadlines, len(saved), state, metrics)
     with open(os.environ["GITHUB_OUTPUT"], "a") as file:
-        print(f"finished={str(paired == 180).lower()}", file=file)
+        print(f"finished={str(metrics is not None).lower()}", file=file)
         print(f"failed={str(any(err for _, err in outcomes.values())).lower()}", file=file)
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "plan":
-        ready = due(rows(), json.loads(RETRY.read_text()), now())
+        stage, ready = plan(rows(), json.loads(RETRY.read_text()), now())
         print("ready=" + str(bool(ready)).lower())
     elif sys.argv[1] == "fetch":
         fetch_images()

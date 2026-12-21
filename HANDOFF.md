@@ -1,6 +1,6 @@
 # Leafy project handoff
 
-GitHub Actions runs both first passes on hosted Linux runners. [Check the workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) before starting any manual run. Avoid running local jobs alongside it. The original team allocation is obsolete.
+GitHub Actions runs both first passes and paired selective review on hosted Linux runners. [Check the workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) before starting any manual run. Avoid running local jobs alongside it. The original team allocation is obsolete.
 
 ## Research question and progress
 
@@ -36,7 +36,7 @@ Updated 2026-12-21T17:49:02+00:00 by GitHub Actions. **35/180 paired**. The 154 
 | Gemini Helium | 17 | 4 | 4 | 4 | 4 | 2 | 35/180 | 145 | 2026-12-22T08:00:00+00:00 |
 | Qwen 3.8 27B | 30 | 24 | 16 | 16 | 16 | 16 | 118/180 | 62 | 2026-12-21T18:06:28+00:00 |
 
-Partial coverage. Wait for both first passes before paired evaluation.
+Partial coverage. Paired review starts automatically after both first passes.
 <!-- progress:end -->
 
 ## Continue in order
@@ -77,7 +77,11 @@ If one provider stops, continue with the other. Wait for the indicated reset bef
 
 ### 3. Run paired selective re-evaluation
 
-Once both providers reach 180, run the following command. Repeat after quota resets until the metrics file exists. The progress command tracks first passes only.
+Once both providers reach 180, the next scheduled job selects cases with the existing evidence rules. Each eligible provider can complete up to 12 new rechecks per run. The workflow stores answers in `results/answers.json`, review counts in `results/rechecks.json` and independent UTC retry deadlines in `results/retry.json`. The progress command tracks first passes only.
+
+Only after every selected image has both second opinions does the workflow publish [final outputs](results/artifacts/agents/cloud/full/) and disable itself after verifying the push. Trust and the risk cutoff use validation only. Check the decision counts, coverage, matched accuracy, accepted macro-F1 and detector comparisons in `metrics.json`.
+
+For local recovery only, disable the workflow, restore the latest checkpoint and run the following command.
 
 ```powershell
 .venv\Scripts\python.exe -m leafy.agents --agent cloud --full

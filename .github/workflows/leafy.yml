@@ -1,4 +1,4 @@
-name: Leafy first passes
+name: Leafy predictions and paired review
 on:
   schedule:
     - cron: '13,43 * * * *'
@@ -26,15 +26,17 @@ jobs:
       - id: plan
         run: python3 -m leafy.hosted plan >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
-        if: steps.plan.outputs.ready == 'true'
+        if: steps.plan.outputs.ready == 'true' || github.event_name == 'workflow_dispatch'
         with:
           python-version: '3.13'
-      - name: Test and verify pinned images
-        if: steps.plan.outputs.ready == 'true'
+      - name: Test prediction and paired review pipelines offline
+        if: steps.plan.outputs.ready == 'true' || github.event_name == 'workflow_dispatch'
         run: |
           python -m pip install --only-binary=:all: Pillow==12.2.0 numpy==2.3.4 python-dotenv==1.2.2 scikit-learn==1.9.0
           python -m unittest discover -s tests -v
-          python -m leafy.hosted fetch
+      - name: Verify pinned images
+        if: steps.plan.outputs.ready == 'true'
+        run: python -m leafy.hosted fetch
       - id: run
         if: steps.plan.outputs.ready == 'true'
         env:
@@ -50,12 +52,12 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           gh auth setup-git
           git add HANDOFF.md results/{answers.json,progress.csv,retry.json}
-          for f in results/artifacts/agents/cloud/full/{gemini-helium,qwen-qwen3.8-27b}.csv; do
+          for f in results/rechecks.json results/artifacts/agents/cloud/full/{gemini-helium.csv,qwen-qwen3.8-27b.csv,decisions.csv,evidence.json,trust.json,metrics.json}; do
             if test -f "$f"; then git add -- "$f"; fi
           done
           git -c core.whitespace=cr-at-eol diff --cached --check
           if ! git diff --cached --quiet; then
-            git commit -m "Checkpoint Leafy first-pass predictions and retry times"
+            git commit -m "Checkpoint Leafy predictions, selective review and evaluation results"
             git push origin HEAD:main
           fi
           test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
