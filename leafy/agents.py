@@ -231,7 +231,7 @@ def cloud_progress(snapshot=None):
     print("Paired:", sum(bool(r[GEMINI] and r[GROQ]) for r in rows))
 
 
-def run(models, full):
+def run(models, full, *, max_new=None):
     queries, _ = read_neighbors()
     if {q["split"] for q in queries} != {"validation", "test"}:
         raise ValueError("Expected only validation and test queries")
@@ -250,9 +250,15 @@ def run(models, full):
     predictions = {}
     for model in models:
         rows = {}
+        new_count = 0
         for i, query in enumerate(queries, 1):
             path = query["path"]
-            result = predict(model, path)
+            result = predict(model, path, cache_only=True) if max_new is not None else None
+            if result is None:
+                if max_new is not None and new_count >= max_new:
+                    return
+                result = predict(model, path)
+                new_count += 1
             rows[path] = {"path": path, "split": query["split"], "true_label": query["true_label"],
                           **result, "probabilities": json.dumps(result["probabilities"])}
             print(f"{model} {i}/{len(queries)}: {result['predicted_label']} ({result['confidence']:.2f})", flush=True)

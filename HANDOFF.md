@@ -1,6 +1,6 @@
 # Leafy project handoff
 
-**Snapshot taken 21 December 2026.** Start with the cloud experiment below. The local pipeline has finished. The original team allocation is obsolete. Both cloud jobs have stopped at provider limits. After restoring the checkpoint, resume each provider when its quota is available. GitHub stores a snapshot and does not sync running jobs.
+GitHub Actions runs both first passes on hosted Linux runners. [Check the workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) before starting any manual run. Avoid running local jobs alongside it. The original team allocation is obsolete.
 
 ## Research question and progress
 
@@ -15,7 +15,7 @@ Can two vision models recognize six apple leaf conditions and use evidence from 
 | Consensus failure | Flag matching predictions contradicted by the neighbor majority. Revised detector adds trust and risk checks. | [Original metrics](results/artifacts/consensus/metrics.json) |
 | Selective re-evaluation | Use similarity-weighted evidence to select second looks. CNNs use alternate views. Cloud models receive their prior label and retrieval support. Retain, revise or defer. | [CNN decisions and metrics](results/artifacts/reevaluation) |
 | Vision agents | Implemented GPT-4o and Ollama Qwen2.5-VL 7B. Only the local Qwen preview ran for this pair. It misclassified one healthy leaf and took roughly three minutes on CPU. GPT-4o requires separate API access. | [Agent code](leafy/agents.py) |
-| Free cloud pair | Both live APIs responded and resumed from cache. Latest exported snapshot saves **35/180 Gemini** and **117/180 Qwen** answers (**35 paired**, **153 total cached records** incl. 1 local Ollama preview). Responses are validated and cached. | [Previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
+| Free cloud pair | Gemini Helium and Qwen 3.8 27B on Groq. See the checkpoint below. | [Previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
 
 ## What can be reported now
 
@@ -28,6 +28,7 @@ Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair a
 
 The second pass revisited 52 test images. It retained 74 decisions, revised five and deferred 11 overall. Three mistakes were corrected and two correct answers were lost. On the **same 79 accepted images**, accuracy moved from 89.87% to 91.14% at 87.78% coverage. This is exploratory given the small split and repeated test inspection.
 
+<!-- progress:start -->
 **Cloud experiment incomplete.** On 21 December 2026 we restored all 140 records from `ebd1c12` and added 13 Qwen answers. The exported 153 records include one local Ollama preview. Both jobs stopped at HTTP 429. All earlier answers and the original split were verified unchanged.
 
 | First pass | Healthy | Black rot | Rust | Scab | Powdery mildew | Alternaria leaf spot | Complete | Remaining |
@@ -39,6 +40,8 @@ The second pass revisited 52 test images. It retained 74 decisions, revised five
 - **Gemini** requested a wait of 52,613 seconds at about 22:53 IST on 21 December. Retry from approximately 13:30 IST on 22 December.
 - These are earliest retry estimates for the keys used in this run. Follow the provider response for your account. Run each provider separately and export after each cutoff.
 - **35/180 paired predictions** are available. Class coverage is uneven. Wait for both first passes to finish before paired re-evaluation, ablations, final comparisons, graphs and demo preparation. Selective rechecks can require up to 180 additional requests per provider.
+
+<!-- progress:end -->
 
 ## Continue in order
 
@@ -56,9 +59,13 @@ python -m venv .venv
 .venv\Scripts\python.exe -m leafy.agents --progress
 ```
 
-Verify the split against the saved manifest. On a fresh clone expect **153 restored records** including one local Ollama preview (**35 Gemini, 117 Qwen, 35 paired**). The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
+Verify the split against the saved manifest. Compare the restored counts with the checkpoint above. The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
 
 ### 2. Finish both first passes
+
+The hosted workflow checks every 30 minutes, skips providers until their UTC deadlines in `results/retry.json`, and processes up to 12 new images per eligible provider. It verifies the 180 pinned source images, restores the answers, checks the cache, runs tests and publishes results on main. It disables its schedule after verifying the final push. The workflow uses repository Actions secrets `GEMINI_API_KEY` and `GROQ_API_KEY`. Check the Actions tab for failures. Start a manual workflow run there to retry after a deadline.
+
+Use these local commands only if the workflow is disabled.
 
 Create personal keys in [Google AI Studio](https://aistudio.google.com/apikey) and [Groq Console](https://console.groq.com/keys). Copy `.env.example` to `.env` if absent and fill the two values privately. Check free-tier limits. Only use public dataset images. Never commit credentials. A cached preview does not validate a new key.
 
