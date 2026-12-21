@@ -296,9 +296,9 @@ trust scores, evidence, decisions and metrics in `artifacts/agents/full/`.
 The [base paper](https://doi.org/10.1109/ACCESS.2026.3662282) motivates the
 agent pair. Leafy uses its own six-class prompts, dataset and controller.
 
-### Remaining research components
+### Automated final comparisons
 
-- Measure the effect of each contribution on the same held-out test set.
+After paired review, GitHub Actions publishes a [comparison report](results/comparison/README.md) with four charts and five CSV tables. The link becomes available once the job succeeds. Reproduce the report from the completed checkpoint with `python -m leafy.comparison`. It uses the saved evidence and validation-derived cutoffs without API access. See [the handoff](HANDOFF.md) for current progress and limitations.
 
 ### Dataset attribution
 

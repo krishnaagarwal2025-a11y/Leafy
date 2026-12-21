@@ -84,7 +84,7 @@ def second_pass(cases):
                 ]
 
 
-def assess(case, profiles, primary, models=MODELS):
+def assess(case, profiles, primary, models=MODELS, *, retrieval_weight=0.2):
     original = case[primary]
     case["initial"] = original
     if not case["revisit"]:
@@ -99,7 +99,7 @@ def assess(case, profiles, primary, models=MODELS):
             views = case[model + "_views"]
             probability = sum(view[label] for view in views) / len(views)
             score += probability * profiles[model][label]["trust"] / len(models)
-        combined[label] = 0.8 * score + 0.2 * case["support"][label]
+        combined[label] = (1 - retrieval_weight) * score + retrieval_weight * case["support"][label]
     for model in models:
         votes.extend(max(view, key=view.get) for view in case[model + "_views"])
     candidate = max(combined, key=combined.get)
@@ -120,11 +120,11 @@ def assess(case, profiles, primary, models=MODELS):
                 reason="corroborated alternative" if revise else "insufficient evidence to switch")
 
 
-def decide(case, threshold, models=MODELS):
+def decide(case, threshold, models=MODELS, *, gate=True):
     agreement = case["original_status"] != "disagreement"
     conflict = case["original_status"] == "review"
     weak_trust = min(case["trust"]) < 0.75
-    flagged = conflict and (weak_trust or case["risk"] >= threshold)
+    flagged = conflict and (not gate or weak_trust or case["risk"] >= threshold)
     status = "disagreement"
     if agreement:
         status = "review" if flagged else "unflagged_agreement"
@@ -182,6 +182,12 @@ def report(rows, models=MODELS):
     }
 
 
+def risk_cutoff(cases):
+    risks = [c["risk"] for c in cases
+             if c["split"] == "validation" and c["original_status"] != "disagreement"]
+    return max(0.5, float(np.quantile(risks, 0.9))) if risks else 0.5
+
+
 def evaluate(queries, predictions, models, recheck, output):
     profiles = {m: trust_profile(predictions[m].values()) for m in models}
     cases = [evidence(q, predictions, profiles, models) for q in queries]
@@ -196,9 +202,7 @@ def evaluate(queries, predictions, models, recheck, output):
     for case in cases:
         assess(case, profiles, primary, models)
     # Set the risk cutoff on validation agreements only, targeting 10% flags.
-    risks = [c["risk"] for c in cases
-             if c["split"] == "validation" and c["original_status"] != "disagreement"]
-    threshold = max(0.5, float(np.quantile(risks, 0.9))) if risks else 0.5
+    threshold = risk_cutoff(cases)
     decisions = [decide(case, threshold, models) for case in cases]
     for row, query in zip(decisions, queries):
         row["true_label"] = query["true_label"]

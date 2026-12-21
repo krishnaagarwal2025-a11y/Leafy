@@ -259,6 +259,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "plan":
         stage, ready = plan(rows(), json.loads(RETRY.read_text()), now())
         print("ready=" + str(bool(ready)).lower())
+        print("reviewed=" + str(stage == "done").lower())
     elif sys.argv[1] == "fetch":
         fetch_images()
     elif sys.argv[1] == "run":

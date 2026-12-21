@@ -1,4 +1,4 @@
-name: Leafy predictions and paired review
+name: Leafy predictions, paired review and comparisons
 on:
   schedule:
     - cron: '13,43 * * * *'
@@ -17,7 +17,7 @@ jobs:
     permissions:
       contents: write
     outputs:
-      finished: ${{ steps.run.outputs.finished }}
+      finished: ${{ steps.run.outputs.finished || steps.plan.outputs.reviewed }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -32,7 +32,7 @@ jobs:
       - name: Test prediction and paired review pipelines offline
         if: steps.plan.outputs.ready == 'true' || github.event_name == 'workflow_dispatch'
         run: |
-          python -m pip install --only-binary=:all: Pillow==12.2.0 numpy==2.3.4 python-dotenv==1.2.2 scikit-learn==1.9.0
+          python -m pip install --only-binary=:all: Pillow==12.2.0 numpy==2.3.4 python-dotenv==1.2.2 scikit-learn==1.9.0 matplotlib==3.10.8
           python -m unittest discover -s tests -v
       - name: Verify pinned images
         if: steps.plan.outputs.ready == 'true'
@@ -63,9 +63,42 @@ jobs:
           test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
       - if: steps.run.outputs.failed == 'true'
         run: exit 1
-  finish:
+  compare:
     needs: batch
     if: needs.batch.outputs.finished == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: '3.13'
+      - name: Replay ablations and render the final report offline
+        run: |
+          python -m pip install --only-binary=:all: Pillow==12.2.0 numpy==2.3.4 scikit-learn==1.9.0 matplotlib==3.10.8
+          python -m leafy.comparison
+      - name: Publish and verify final comparisons
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          gh auth setup-git
+          git add results/comparison/{README.md,models.csv,class_f1.csv,expansion.csv,detectors.csv,ablations.csv,models.png,class_f1.png,confusion.png,ablations.png}
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish verified Leafy ablations, comparison charts and test tables"
+            git push origin HEAD:main
+          fi
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+  finish:
+    needs: compare
+    if: needs.compare.result == 'success'
     runs-on: ubuntu-latest
     permissions:
       actions: write

@@ -79,7 +79,7 @@ If one provider stops, continue with the other. Wait for the indicated reset bef
 
 Once both providers reach 180, the next scheduled job selects cases with the existing evidence rules. Each eligible provider can complete up to 12 new rechecks per run. The workflow stores answers in `results/answers.json`, review counts in `results/rechecks.json` and independent UTC retry deadlines in `results/retry.json`. The progress command tracks first passes only.
 
-Only after every selected image has both second opinions does the workflow publish [final outputs](results/artifacts/agents/cloud/full/) and disable itself after verifying the push. Trust and the risk cutoff use validation only. Check the decision counts, coverage, matched accuracy, accepted macro-F1 and detector comparisons in `metrics.json`.
+Only after every selected image has both second opinions does the workflow publish [final outputs](results/artifacts/agents/cloud/full/). Trust and the risk cutoff use validation only. The schedule stops after the separate comparison job verifies its own push.
 
 For local recovery only, disable the workflow, restore the latest checkpoint and run the following command.
 
@@ -89,7 +89,11 @@ For local recovery only, disable the workflow, restore the latest checkpoint and
 
 Check `artifacts/agents/cloud/full/` for both prediction CSVs, trust.json, evidence.json, decisions.csv and metrics.json. Verify 90 validation and 90 test decisions. Copy reviewed final outputs to the corresponding results folder for sharing.
 
-### 4. Evaluate and write up
+### 4. Automated comparisons and write-up
+
+The offline job runs `python -m leafy.comparison` after the paired results are on main. It verifies that replay reproduces the full CNN and cloud decisions, then publishes [the comparison report](results/comparison/README.md), four PNG charts and five CSV tables. If this stage fails, the next run retries it without API calls. The report link becomes available after publication.
+
+The decision-rule ablations reuse the saved model answers. Removing the retrieval score does not undo evidence already supplied in the prompt. Four-versus-six-class training comparisons apply to the CNNs only. For the final write-up, review the following items.
 
 1. Compute individual cloud accuracy, macro-F1, class recall, confusion matrices and calibration from the prediction CSVs. Highlight both added diseases. Compare the original four labels on identical images.
 2. Compare raw agreement, majority conflict, risk gating and selective re-evaluation. Report shared errors caught and missed, false alarms, matched flag counts, revisions, lost correct answers, deferrals and accuracy at matched coverage.
