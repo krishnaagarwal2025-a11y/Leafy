@@ -23,6 +23,10 @@ class InferenceTests(unittest.TestCase):
         Image.new("RGB", (10, 40)).save(raw, "PNG")
         with self.assertRaises(ValueError):
             inference.read_image(raw.getvalue())
+        wide = io.BytesIO()
+        Image.new("RGB", (1024, 32)).save(wide, "PNG")
+        with self.assertRaisesRegex(ValueError, "aspect ratio"):
+            inference.read_image(wide.getvalue())
 
     def test_orientation_and_overlay(self):
         raw = io.BytesIO()
@@ -48,17 +52,19 @@ class InferenceTests(unittest.TestCase):
         self.assertEqual(request.call_count, 2)
         self.assertEqual(photo.size, (700, 500))
 
+    @patch.dict(os.environ, LEAFY_ENABLE_CLOUD="1")
     @unittest.skipUnless(os.getenv("LEAFY_TEST_MODELS") == "1", "Requires local image and model assets")
     def test_real_streamlit_decisions_and_upload(self):
         from streamlit.testing.v1 import AppTest
         from leafy.demo import _load_csv
         saved = _load_csv(inference.RESULTS / "artifacts/reevaluation/decisions.csv")
-        app = AppTest.from_file(str(Path("app.py").resolve()), default_timeout=300).run()
+        app = AppTest.from_file(str(Path("hosted/streamlit_app.py").resolve()), default_timeout=300).run()
         self.assertFalse(app.exception)
         for i, (_, path) in enumerate(DEFAULT_CASES):
             app.selectbox[0].select_index(i).run()
             app.button[0].click().run()
             self.assertFalse(app.exception or app.error)
+            self.assertFalse(app.checkbox)
             result, maps = app.session_state["analysis"]
             for field in ("action", "initial", "final", *inference.MODELS):
                 self.assertEqual(result["decision"][field], saved[path][field])

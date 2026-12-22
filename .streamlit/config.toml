@@ -8,8 +8,6 @@ font = "sans serif"
 
 [server]
 maxUploadSize = 12
-fileWatcherType = "none"
-address = "127.0.0.1"
 
 [browser]
 gatherUsageStats = false

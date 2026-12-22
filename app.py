@@ -14,6 +14,7 @@ from leafy.consensus import MODELS
 from leafy.demo import DEFAULT_CASES
 from leafy.inference import Pipeline, RESULTS, cloud_opinions, overlay, read_image, reference
 
+public_demo = globals().get("PUBLIC_DEMO", False)
 st.set_page_config(page_title="Leafy · Apple leaf analysis", page_icon="🌿", layout="wide")
 st.markdown("""
 <style>
@@ -66,7 +67,7 @@ def manifest():
         return {r["path"]: r for r in csv.DictReader(file)}
 
 
-@st.cache_data(show_spinner=False, max_entries=80)
+@st.cache_data(show_spinner=False, max_entries=12)
 def example(path):
     return reference(manifest()[path])
 
@@ -132,7 +133,9 @@ def show_result(result, maps, image):
                 bars({k: sum(v[k] for v in views)/len(views) for k in LABELS})
         st.caption("The controller combines class trust, confidence, agreement and retrieval. It can leave the final label blank for human review.")
     with cloud:
-        if os.getenv("LEAFY_ENABLE_CLOUD") == "1":
+        if public_demo:
+            st.info("This demo uses the two CNNs and CLIP. Photos stay on the app server during analysis.")
+        elif os.getenv("LEAFY_ENABLE_CLOUD") == "1" and st.get_option("server.address") in {"127.0.0.1", "::1", "localhost"}:
             st.write("A separate comparison sends the resized photo to Google and Groq using the server’s API keys. Requests use quota and may incur charges. Use only photos you can share.")
             ok = st.checkbox("I agree to send this photo to both providers", key="consent_" + st.session_state.photo_id)
             if st.button("Request cloud opinions", disabled=not ok):
@@ -159,6 +162,8 @@ with left:
     raw = None
     try:
         if mode == "Upload":
+            if public_demo:
+                st.caption("Your photo will be processed on the Streamlit server. Use a leaf photo without personal information.")
             upload = st.file_uploader("Choose one apple leaf photo", type=["jpg","jpeg","png","webp"])
             if upload is not None:
                 raw = upload.getvalue()
@@ -180,7 +185,7 @@ with left:
         st.image(preview, width="stretch")
         st.caption(f"{image.width} × {image.height} px  ·  " + ("AppleLeaf9 test image" if mode == "Example" else "Your upload"))
     start = st.button("Analyze leaf", type="primary", width="stretch", disabled=image is None)
-    st.caption("Local analysis keeps your photo on the Streamlit host. The first run may download model weights.")
+    st.caption("The first analysis may take a few minutes while the server downloads model weights.")
 with right:
     tag("02  /  Analysis")
     if start:

@@ -3,6 +3,15 @@
 
 Apple leaf disease diagnosis exploring disease expansion, class-specific trust, image retrieval, and selective re-evaluation.
 
+## Deploy the public demo
+
+1. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub as a repository admin. Select **Create app**, **Yup, I have an app**, then **Paste GitHub URL**.
+2. Paste `https://github.com/krishnaagarwal2025-a11y/Leafy/blob/main/hosted/streamlit_app.py`.
+3. In **Advanced settings**, choose **Python 3.12** and leave secrets empty. The [hosted dependencies](hosted/requirements.txt) use Linux x86-64 CPU wheels for that interpreter. Keep the app public and select **Deploy**.
+4. Open the assigned URL in a private browser window. Analyze the first example, check both Grad-CAM overlays and five neighbors, and try the deferred case. The first analysis downloads weights. Share the URL once this check passes.
+
+Visitors send uploads to the Streamlit server. The public entry point disables external model opinions even if provider keys are configured. The app retrieves public examples and neighbors by dataset path. It never needs the research API secrets. Free apps [sleep after inactivity](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app) and may need time to wake up. If the build fails, check the Python version and entry point in the app settings and inspect the deployment logs.
+
 ## Analyze one leaf
 
 From the repository root in PowerShell, use the existing environment or set up a fresh one.
@@ -10,7 +19,7 @@ From the repository root in PowerShell, use the existing environment or set up a
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m streamlit run app.py
+.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1 --server.fileWatcherType=none
 ```
 
 Open [Leafy locally](http://localhost:8501), choose an example or upload a JPEG, PNG or WebP photo and select **Analyze leaf**. Use one centered apple leaf. Files must be still images up to 12 MB and 24 megapixels, at least 32 pixels on each side. There is no non-leaf or unknown-class detector.

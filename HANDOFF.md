@@ -4,7 +4,7 @@ GitHub Actions runs both first passes and paired selective review on hosted Linu
 
 ## Research question and progress
 
-For a live demonstration, run `.venv\Scripts\python.exe -m streamlit run app.py` from the project root. The [single-image guide](README.md#analyze-one-leaf) covers uploads, Grad-CAM, local CLI exports and optional cloud opinions. Keep the [offline case studies](results/demo/README.md) available as a backup.
+Use the [public deployment guide](README.md#deploy-the-public-demo) for Community Cloud with Python 3.12 and no API keys. For a local demonstration, run `.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1 --server.fileWatcherType=none` from the project root. The [single-image guide](README.md#analyze-one-leaf) covers uploads, Grad-CAM, local CLI exports and optional cloud opinions. Keep the [offline case studies](results/demo/README.md) available as a backup.
 
 Can two vision models recognize six apple leaf conditions and use evidence from similar leaves to catch cases where both agree on a wrong diagnosis? The base paper motivates a GPT-4o and Qwen2.5-VL pair. Our free-tier Gemini and Qwen experiment changes the models and dataset, so report it as an adaptation. The [README](README.md) contains implementation details, dataset attribution, setup and reproduction commands.
 

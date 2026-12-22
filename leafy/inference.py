@@ -27,6 +27,9 @@ def read_image(data):
         with Image.open(io.BytesIO(data), formats=["JPEG", "PNG", "WEBP"]) as image:
             if image.width * image.height > 24_000_000 or min(image.size) < 32:
                 raise ValueError("Use a photo at least 32 pixels on each side and at most 24 megapixels.")
+            # The CNNs resize the short side before cropping, which can expand panoramas enormously.
+            if max(image.size) > 8 * min(image.size):
+                raise ValueError("Crop the photo around one leaf to an aspect ratio of 8:1 or narrower.")
             if getattr(image, "is_animated", False):
                 raise ValueError("Choose a single still photo.")
             return ImageOps.exif_transpose(image).convert("RGB")
