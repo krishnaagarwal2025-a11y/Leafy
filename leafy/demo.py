@@ -10,8 +10,7 @@ import json
 from pathlib import Path
 
 from leafy import LABELS
-from leafy.agents import GEMINI, GROQ, predict
-from leafy.consensus import read_neighbors
+from leafy.agents import GEMINI, GROQ, parse_answer
 
 RESULTS = Path("results")
 DEFAULT_CASES = (
@@ -31,7 +30,7 @@ def _fmt_scores(probs, top=3):
     return ", ".join(f"`{k}`: {v:.3f}" for k, v in items)
 
 
-def load_case(title, path, snapshot, neighbors, decisions, evidence, trust):
+def load_case(title, path, snapshot, neighbors, decisions, evidence, trust, keys):
     nbr = neighbors[path]
     dec = decisions[path]
     ev = evidence[path]
@@ -60,9 +59,7 @@ def load_case(title, path, snapshot, neighbors, decisions, evidence, trust):
         "models": {},
     }
     for model in (GEMINI, GROQ):
-        result = predict(model, path, cache_only=True, snapshot=snapshot)
-        if result is not None:
-            record["models"][model] = result
+        record["models"][model] = parse_answer(snapshot[keys[path][model]])
     return record
 
 
@@ -148,7 +145,8 @@ def main(argv=None):
     )
     args = parser.parse_args(argv)
     snapshot = json.loads((RESULTS / "answers.json").read_text(encoding="utf-8"))
-    queries, _ = read_neighbors()
+    keys = json.loads((RESULTS / "demo/cache_keys.json").read_text(encoding="utf-8"))
+    queries = json.loads((RESULTS / "artifacts/retrieval/neighbors.json").read_text(encoding="utf-8"))
     neighbors = {q["path"]: q for q in queries}
     decisions = _load_csv(RESULTS / "artifacts/reevaluation/decisions.csv")
     evidence = {
@@ -159,7 +157,7 @@ def main(argv=None):
     }
     trust = json.loads((RESULTS / "artifacts/trust/profiles.json").read_text(encoding="utf-8"))
     cases = [
-        load_case(title, path, snapshot, neighbors, decisions, evidence, trust)
+        load_case(title, path, snapshot, neighbors, decisions, evidence, trust, keys)
         for title, path in DEFAULT_CASES
     ]
     cloud_complete = (RESULTS / "artifacts/agents/cloud/full/metrics.json").exists()

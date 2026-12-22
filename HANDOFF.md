@@ -15,7 +15,7 @@ Can two vision models recognize six apple leaf conditions and use evidence from 
 | Consensus failure | Flag matching predictions contradicted by the neighbor majority. Revised detector adds trust and risk checks. | [Original metrics](results/artifacts/consensus/metrics.json) |
 | Selective re-evaluation | Use similarity-weighted evidence to select second looks. CNNs use alternate views. Cloud models receive their prior label and retrieval support. Retain, revise or defer. | [CNN decisions and metrics](results/artifacts/reevaluation) |
 | Vision agents | Implemented GPT-4o and Ollama Qwen2.5-VL 7B. Only the local Qwen preview ran for this pair. It misclassified one healthy leaf and took roughly three minutes on CPU. GPT-4o requires separate API access. | [Agent code](leafy/agents.py) |
-| Free cloud pair | Qwen 3.8 27B (Groq) first pass is **180/180 complete**; Gemini Helium is **53/180 partial** (127 remaining, quota resets `2026-12-23T08:00:02+00:00`). See [analysis report](results/REPORT.md) and checkpoint below. | [Qwen CSV](results/artifacts/agents/cloud/full/qwen-qwen3.8-27b.csv), [previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
+| Free cloud pair | Qwen 3.8 27B (Groq) first pass is **180/180 complete**; the live Gemini counts and retry time are in the checkpoint below. See [analysis report](results/REPORT.md) and checkpoint below. | [Qwen CSV](results/artifacts/agents/cloud/full/qwen-qwen3.8-27b.csv), [previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
 | Case-study demo | Offline CLI demo showing verified agreement, corrected revision, and deferred human-review cases with neighbors, scores, and cached VLM rationales. | [Demo report](results/demo/README.md) and [script](leafy/demo.py) |
 
 ## What can be reported now
@@ -26,7 +26,7 @@ Can two vision models recognize six apple leaf conditions and use evidence from 
 | ResNet-18 | 86.67% | 81.11% | 83.33% | 83.43% |
 | Qwen 3.8 27B (Groq, zero-shot, 180/180) | N/A | 56.67% | 41.11% | 37.33% |
 
-See the [full analysis report](results/REPORT.md) for confusion matrices, calibration (ECE), partial `gemini-helium` metrics (53/180, not final), Cornell field results, ablations, and limitations. See the [case-study demo](results/demo/README.md) for concrete agreement, revision, and deferral examples.
+See the [full analysis report](results/REPORT.md) for confusion matrices, calibration (ECE), a dated snapshot of partial Gemini metrics, Cornell field results, ablations, and limitations. See the [case-study demo](results/demo/README.md) for concrete agreement, revision, and deferral examples.
 
 Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair agreed 71 times, including four shared errors. Both detectors caught one. False alarms fell from six to three, precision rose from 14.29% to 25%, and recall stayed at 25%. At equal flag counts the improvement disappeared.
 
@@ -113,7 +113,7 @@ The decision-rule ablations reuse the saved model answers. Removing the retrieva
 ### 5. Cornell field evaluation
 
 See the [protocol](README.md#cornell-field-evaluation) and [field report](results/cornell/README.md).
-The CNN and retrieval run is independent of the API queue. The cloud field
+The frozen CNN evaluation covered 1,559 eligible images. Of 1,327 accepted decisions, revisions fixed 58 errors and lost 65 correct answers. Accuracy on those same images fell from 77.17% to 76.64%. The CNN and retrieval run is independent of the API queue. The cloud field
 workflow checks hourly and waits until both the field metrics and the
 main study's latency table exist. It needs 45 initial predictions and at
 most 45 selective rechecks per provider. It reuses the existing GitHub

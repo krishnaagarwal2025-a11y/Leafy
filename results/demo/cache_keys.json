@@ -1,0 +1,14 @@
+{
+  "healthy/34e38d75a90a9fad7962a9401dd650e639fd7bcc.jpg": {
+    "gemini-helium": "995ae1190a885bf39053af5a6cff46a75f9dcd24a9d9fa0d35e6e66ce8552238",
+    "qwen/qwen3.8-27b": "2d8d4fc9a214506b3a4cca64c835844210d0288a751bdfe42a96b8ac9d95dc29"
+  },
+  "healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg": {
+    "gemini-helium": "9e51db6f32f85ee983721d02b7537de52fd09faa1984cc4551bb88bd2b81df5a",
+    "qwen/qwen3.8-27b": "594b009e3f04d919ed57b4c54fed908b368be52f68c16a455f236bcff79e12df"
+  },
+  "black_rot/53b421231a1e8fc94e6a6904b32d3d8f6eefc4f6.jpg": {
+    "gemini-helium": "cae7658e4e1f1541409a858ab8d4daf98f7f2b3110a4dbe93ff7e479fd325361",
+    "qwen/qwen3.8-27b": "b5e466e3b22e6d221d95ce16de7b71e457ca5f0bcb94535144444200d9f9cd9f"
+  }
+}
