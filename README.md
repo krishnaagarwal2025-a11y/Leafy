@@ -1,5 +1,5 @@
 # Leafy
-[Start here for the teammate handoff, saved experiments and ordered next steps](HANDOFF.md).
+[Start here for the teammate handoff, saved experiments and ordered next steps](HANDOFF.md) · [Final analysis report](results/REPORT.md) · [Offline case-study demo](results/demo/README.md).
 
 Apple leaf disease diagnosis exploring disease expansion, class-specific trust, image retrieval, and selective re-evaluation.
 
@@ -339,6 +339,15 @@ Find preview predictions in `artifacts/agents/preview/` and full predictions,
 trust scores, evidence, decisions and metrics in `artifacts/agents/full/`.
 The [base paper](https://doi.org/10.1109/ACCESS.2026.3662282) motivates the
 agent pair. Leafy uses its own six-class prompts, dataset and controller.
+
+The completed **zero-shot `qwen/qwen3.8-27b` (Groq, 180/180)** first pass achieved **56.67%** validation accuracy (`49.79%` macro-F1, ECE `0.2175`) and **41.11%** test accuracy (`37.33%` macro-F1, ECE `0.3630`), with strong `powdery_mildew` recognition (`0.786` test F1) and `0.000` recall on `alternaria_leaf_spot`. **`gemini-helium`** is currently **53/180** (127 remaining; daily free-tier quota resets `2026-12-23T08:00:02+00:00`). See the [final analysis report](results/REPORT.md) and [case-study demo](results/demo/README.md).
+
+Run the offline case-study demo (no API keys required):
+
+```powershell
+.venv\Scripts\python.exe -m leafy.demo
+.venv\Scripts\python.exe -m leafy.demo --output results/demo/README.md
+```
 
 ### Automated final comparisons
 

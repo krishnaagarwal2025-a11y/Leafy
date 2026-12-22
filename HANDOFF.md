@@ -15,7 +15,8 @@ Can two vision models recognize six apple leaf conditions and use evidence from 
 | Consensus failure | Flag matching predictions contradicted by the neighbor majority. Revised detector adds trust and risk checks. | [Original metrics](results/artifacts/consensus/metrics.json) |
 | Selective re-evaluation | Use similarity-weighted evidence to select second looks. CNNs use alternate views. Cloud models receive their prior label and retrieval support. Retain, revise or defer. | [CNN decisions and metrics](results/artifacts/reevaluation) |
 | Vision agents | Implemented GPT-4o and Ollama Qwen2.5-VL 7B. Only the local Qwen preview ran for this pair. It misclassified one healthy leaf and took roughly three minutes on CPU. GPT-4o requires separate API access. | [Agent code](leafy/agents.py) |
-| Free cloud pair | Gemini Helium and Qwen 3.8 27B on Groq. See the checkpoint below. | [Previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
+| Free cloud pair | Qwen 3.8 27B (Groq) first pass is **180/180 complete**; Gemini Helium is **53/180 partial** (127 remaining, quota resets `2026-12-23T08:00:02+00:00`). See [analysis report](results/REPORT.md) and checkpoint below. | [Qwen CSV](results/artifacts/agents/cloud/full/qwen-qwen3.8-27b.csv), [previews](results/artifacts/agents/cloud/preview) and [coverage](results/progress.csv) |
+| Case-study demo | Offline CLI demo showing verified agreement, corrected revision, and deferred human-review cases with neighbors, scores, and cached VLM rationales. | [Demo report](results/demo/README.md) and [script](leafy/demo.py) |
 
 ## What can be reported now
 
@@ -23,20 +24,23 @@ Can two vision models recognize six apple leaf conditions and use evidence from 
 | --- | ---: | ---: | ---: | ---: |
 | EfficientNet-B0 | 76.67% | 93.33% | 82.22% | 82.17% |
 | ResNet-18 | 86.67% | 81.11% | 83.33% | 83.43% |
+| Qwen 3.8 27B (Groq, zero-shot, 180/180) | N/A | 56.67% | 41.11% | 37.33% |
+
+See the [full analysis report](results/REPORT.md) for confusion matrices, calibration (ECE), partial `gemini-helium` metrics (53/180, not final), Cornell field results, ablations, and limitations. See the [case-study demo](results/demo/README.md) for concrete agreement, revision, and deferral examples.
 
 Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair agreed 71 times, including four shared errors. Both detectors caught one. False alarms fell from six to three, precision rose from 14.29% to 25%, and recall stayed at 25%. At equal flag counts the improvement disappeared.
 
 The second pass revisited 52 test images. It retained 74 decisions, revised five and deferred 11 overall. Three mistakes were corrected and two correct answers were lost. On the **same 79 accepted images**, accuracy moved from 89.87% to 91.14% at 87.78% coverage. This is exploratory given the small split and repeated test inspection.
 
 <!-- progress:start -->
-Updated 2026-12-22T07:04:34+00:00 by GitHub Actions. **35/180 paired**. The 179 cache records include the local Ollama preview.
+Updated 2026-12-22T10:23:00+00:00 locally (checkpoint exported). **53/180 paired**. The 234 cache records include the local Ollama preview.
 
 | First pass | Healthy | Black rot | Rust | Scab | Powdery mildew | Alternaria leaf spot | Complete | Remaining | Earliest retry (UTC) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Gemini Helium | 17 | 4 | 4 | 4 | 4 | 2 | 35/180 | 145 | 2026-12-22T08:00:00+00:00 |
-| Qwen 3.8 27B | 30 | 26 | 22 | 22 | 22 | 21 | 143/180 | 37 | Next scheduled run |
+| Gemini Helium | 19 | 8 | 8 | 6 | 6 | 6 | 53/180 | 127 | 2026-12-23T08:00:02+00:00 |
+| Qwen 3.8 27B | 30 | 30 | 30 | 30 | 30 | 30 | 180/180 | 0 | Finished |
 
-Partial coverage. Paired review starts automatically after both first passes.
+Partial coverage (Qwen 3.8 27B first pass complete; Gemini Helium awaiting daily quota reset). Paired review starts automatically after both first passes.
 <!-- progress:end -->
 
 ## Continue in order
