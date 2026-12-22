@@ -3,6 +3,32 @@
 
 Apple leaf disease diagnosis exploring disease expansion, class-specific trust, image retrieval, and selective re-evaluation.
 
+## Analyze one leaf
+
+From the repository root in PowerShell, use the existing environment or set up a fresh one.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Open [Leafy locally](http://localhost:8501), choose an example or upload a JPEG, PNG or WebP photo and select **Analyze leaf**. Use one centered apple leaf. Files must be still images up to 12 MB and 24 megapixels, at least 32 pixels on each side. There is no non-leaf or unknown-class detector.
+
+The local pipeline needs no API keys or training. It uses the checked-in classifier parameters, training embeddings and validation settings. On a fresh machine the first analysis downloads the ImageNet encoders and pinned CLIP model. Public examples and neighbor previews use local data when available, otherwise verified AppleLeaf9 downloads. For a disconnected demo, first run `python -m leafy.download --per-class 100` and analyze an example while online. The app keeps the current analysis in session memory. It does not add uploaded photos to the experiment folders.
+
+### Command line
+
+```powershell
+.venv\Scripts\python.exe -m leafy.inference "C:\photos\leaf.jpg" --out artifacts/inference/example
+```
+
+The output directory receives analysis.json, two center crops and two Grad-CAM PNGs. Choose a different output directory to preserve earlier files. Each heatmap uses the gradient of the CNN's predicted class logit through the fitted scaler and logistic head with respect to its last spatial feature map. Positive activations are normalized independently. A zero map has no positive contribution. The map describes the first-pass crop, not the revised label, lesion boundaries or a cloud model.
+
+The Cloud tab is optional. For a trusted local session only, configure `.env` as described below and set `$env:LEAFY_ENABLE_CLOUD = "1"` before starting Streamlit. Confirm each upload before requesting cloud opinions. The CLI equivalent is `--cloud`. This sends a re-encoded JPEG up to 512 pixels to Google and Groq, uses API quota and may incur charges depending on the account. Separate cloud opinions do not change the CNN decision, call the paired research workflow or write to its cache. Keep the option disabled on a shared server.
+
+To exercise the real app with the dataset and weights present, set `$env:LEAFY_TEST_MODELS = "1"` and run `.venv\Scripts\python.exe -m unittest discover -s tests -v`. The test checks the recorded agreement, revision and deferral, heatmaps, invalid inputs and an uploaded example.
+
 ## Dataset and classification baselines
 
 Leafy extends the original four classes (healthy, black rot, rust, scab) with

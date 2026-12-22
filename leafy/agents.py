@@ -72,12 +72,12 @@ def parse_answer(answer):
             "probabilities": probabilities, "rationale": rationale.strip()}
 
 
-def request_answer(model, prompt, image):
+def request_answer(model, prompt, image, *, api_key=None):
     headers = {"Content-Type": "application/json", "User-Agent": "Leafy/1.0 (Python; apple leaf research)"}
     if model in (GPT, GROQ):
         url = ("https://api.openai.com/v1/chat/completions" if model == GPT
                else "https://api.groq.com/openai/v1/chat/completions")
-        headers["Authorization"] = "Bearer " + os.environ[API_KEYS[model]]
+        headers["Authorization"] = "Bearer " + (api_key or os.environ[API_KEYS[model]])
         content = [{"type": "text", "text": prompt},
                    {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + image}}]
         payload = {
@@ -92,7 +92,7 @@ def request_answer(model, prompt, image):
             payload.update(reasoning_effort="none", max_completion_tokens=512)
     elif model == GEMINI:
         url = "https://generativelanguage.googleapis.com/v1beta/interactions"
-        headers["x-goog-api-key"] = os.environ[API_KEYS[model]]
+        headers["x-goog-api-key"] = api_key or os.environ[API_KEYS[model]]
         headers["Api-Revision"] = "2026-05-20"
         payload = {
             "model": model,
@@ -141,8 +141,9 @@ def request_answer(model, prompt, image):
                 raise RuntimeError(f"{model} quota reached.{hint} Rerun after your quota resets to resume from cache.") from error
             detail = error.read(350).decode(errors="replace")
             key_name = API_KEYS.get(model)
-            if key_name and os.environ.get(key_name):
-                detail = detail.replace(os.environ[key_name], "[redacted]")
+            secret = api_key or (key_name and os.environ.get(key_name))
+            if secret:
+                detail = detail.replace(secret, "[redacted]")
             raise RuntimeError(f"{model} returned HTTP {error.code}: {detail}") from error
         except (URLError, TimeoutError) as error:
             raise RuntimeError(f"Cannot reach {model}: {error}") from error
