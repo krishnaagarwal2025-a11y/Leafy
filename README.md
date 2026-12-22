@@ -1,9 +1,32 @@
 # Leafy
-[Start here for the teammate handoff, saved experiments and ordered next steps](HANDOFF.md) · [Analysis snapshot](results/REPORT.md) · [Offline case-study demo](results/demo/README.md).
 
-Apple leaf disease diagnosis exploring disease expansion, class-specific trust, image retrieval, and selective re-evaluation.
+**[Try Leafy in your browser](https://leafy-apple-diagnosis.streamlit.app/)** · [Teammate handoff](HANDOFF.md) · [Analysis snapshot](results/REPORT.md) · [Offline demo](results/demo/README.md)
+
+Leafy classifies apple leaf photos into six categories and uses evidence from similar leaves to decide when to keep a prediction, change it or defer to a person. The two added diseases are **powdery mildew** and **Alternaria leaf spot**.
+
+Choose **Example** or **Upload**, then **Analyze leaf**. Open **Grad-CAM** to inspect each CNN’s first prediction or **Similar leaves** to see the five nearest training examples. The public demo works without signing in. It runs EfficientNet-B0, ResNet-18 and CLIP on Streamlit’s server. Gemini and Qwen run separately in the research workflows.
+
+## Project status
+
+Snapshot from **22 December 2026**. See the [automatically updated checkpoint](HANDOFF.md#cloud-checkpoint) for newer counts.
+
+| Area | Verified result |
+| --- | --- |
+| Public app | Deployed on Streamlit Community Cloud. Tested agreement, corrected revision and deferral. Verified signed-out access, both Grad-CAM controls and five retrieved neighbors. |
+| AppleLeaf9 | Completed four- and six-class CNN baselines, validation-only trust estimates, CLIP/FAISS retrieval, consensus detectors and selective review. The six-class split has 418 training, 90 validation and 90 test images. |
+| CNN comparisons | On the same 79 accepted test images, accuracy rose from 89.87% to 91.14%. Eleven were deferred. [Matched review budgets and risk–coverage curves](results/research/README.md) are available. |
+| Cornell field evaluation | On 1,327 accepted images out of 1,559, accuracy fell from 77.17% to 76.64% after review. The [field study](results/cornell/README.md) covers healthy, rust and scab. Possible source overlap limits generalization claims. |
+| Cloud experiments | Qwen completed 180/180 first passes. Gemini completed 53/180, leaving 127. Only 53 images have both first predictions. Paired selective review is pending. |
+
+### Remaining work
+
+1. [GitHub Actions](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) resumes Gemini as quota allows, then runs paired review. Verify 90 validation and 90 test decisions before reporting final cloud results.
+2. Check the automated comparison tables, charts and ablations, including second opinions without retrieval evidence, matched coverage and latency. The [Cornell cloud workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/cornell-cloud.yml) then evaluates 45 field images.
+3. Finalize the semester report and presentation. Compare both added diseases separately, discuss missed shared errors and the decline on Cornell, and label any unfinished experiments as partial. See the [ordered handoff](HANDOFF.md#continue-in-order).
 
 ## Deploy the public demo
+
+The [live deployment](https://leafy-apple-diagnosis.streamlit.app/) tracks `main`. Use these steps only to recreate it.
 
 1. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub as a repository admin. Select **Create app**, **Yup, I have an app**, then **Paste GitHub URL**.
 2. Paste `https://github.com/krishnaagarwal2025-a11y/Leafy/blob/main/hosted/streamlit_app.py`.
@@ -388,7 +411,7 @@ Run the offline case-study demo (no API keys required):
 
 [Matched review budgets and risk–coverage curves](results/research/README.md) include the completed CNN study. GitHub Actions adds the cloud comparisons after the paired review and the extra second opinions without neighbor evidence. Run `python -m leafy.research` from the finished checkpoint to regenerate them.
 
-After paired review, GitHub Actions publishes a [comparison report](results/comparison/README.md) with four charts and five CSV tables. The link becomes available once the job succeeds. Reproduce the report from the completed checkpoint with `python -m leafy.comparison`. It uses the saved evidence and validation-derived cutoffs without API access. See [the handoff](HANDOFF.md) for current progress and limitations.
+After paired review, GitHub Actions publishes `results/comparison/README.md` with four charts and five CSV tables. Reproduce the report from the completed checkpoint with `python -m leafy.comparison`. It uses the saved evidence and validation-derived cutoffs without API access. See [the handoff](HANDOFF.md) for current progress and limitations.
 
 ### Dataset attribution
 

@@ -1,10 +1,28 @@
 # Leafy project handoff
 
-GitHub Actions runs both first passes and paired selective review on hosted Linux runners. [Check the workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) before starting any manual run. Avoid running local jobs alongside it. The original team allocation is obsolete.
+**[Open the live Leafy app](https://leafy-apple-diagnosis.streamlit.app/)** · [Cloud checkpoint](#cloud-checkpoint) · [Remaining work](#continue-in-order) · [Analysis snapshot](results/REPORT.md)
+
+## Current status
+
+As of **22 December 2026**, the public demo, internal CNN experiments and screened Cornell CNN evaluation are complete. Qwen finished its first pass. Gemini is waiting for quota. The [latest main run checked](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/runs/51068791174) and [Cornell run checked](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/runs/51002246866) succeeded but skipped inference. Use the checkpoint below to track actual progress.
+
+**Next action for the teammate** — check [GitHub Actions](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) after the Gemini retry time. Compare the new counts with [progress.csv](results/progress.csv). Allow the hosted jobs to finish before starting manual recovery. While waiting, draft the methods and completed CNN results.
+
+### Live demo and fallback
+
+The public deployment runs [hosted/streamlit_app.py](hosted/streamlit_app.py) on `main` using Python 3.12 and [CPU dependencies](hosted/requirements.txt). Keep Streamlit secrets empty. The app uses the frozen CNN heads and training embeddings. It does not call Gemini or Groq or write to the research checkpoint.
+
+Before presenting, open the link in a signed-out window and allow time for model downloads. Select each example and click **Analyze leaf**. These outcomes were verified on the hosted app.
+
+| Example | Expected result | What to show |
+| --- | --- | --- |
+| Agreement | Retained healthy | Both CNN predictions and their Grad-CAM overlays |
+| Corrected revision | Alternaria leaf spot revised to healthy | Five healthy neighbors and the second-look decision |
+| Deferred human review | Initial rust prediction deferred | Conflicting evidence and no final class |
+
+Grad-CAM explains each CNN’s initial choice. It does not outline lesions or explain a revised label. If hosting is unavailable, use the [local app](README.md#analyze-one-leaf) or [offline case studies](results/demo/README.md). The [deployment guide](README.md#deploy-the-public-demo) covers rebuilding the hosted app.
 
 ## Research question and progress
-
-Use the [public deployment guide](README.md#deploy-the-public-demo) for Community Cloud with Python 3.12 and no API keys. For a local demonstration, run `.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1 --server.fileWatcherType=none` from the project root. The [single-image guide](README.md#analyze-one-leaf) covers uploads, Grad-CAM, local CLI exports and optional cloud opinions. Keep the [offline case studies](results/demo/README.md) available as a backup.
 
 Can two vision models recognize six apple leaf conditions and use evidence from similar leaves to catch cases where both agree on a wrong diagnosis? The base paper motivates a GPT-4o and Qwen2.5-VL pair. Our free-tier Gemini and Qwen experiment changes the models and dataset, so report it as an adaptation. The [README](README.md) contains implementation details, dataset attribution, setup and reproduction commands.
 
@@ -34,6 +52,10 @@ Validation selected EfficientNet-B0 as primary. On 90 test images the CNN pair a
 
 The second pass revisited 52 test images. It retained 74 decisions, revised five and deferred 11 overall. Three mistakes were corrected and two correct answers were lost. On the **same 79 accepted images**, accuracy moved from 89.87% to 91.14% at 87.78% coverage. This is exploratory given the small split and repeated test inspection.
 
+## Cloud checkpoint
+
+GitHub Actions refreshes the block below. Paired counts refer to images with both first predictions. Final selective review requires additional responses on selected images.
+
 <!-- progress:start -->
 Updated 2026-12-22T10:23:00+00:00 locally (checkpoint exported). **53/180 paired**. The 234 cache records include the local Ollama preview.
 
@@ -47,7 +69,9 @@ Partial coverage (Qwen 3.8 27B first pass complete; Gemini Helium awaiting daily
 
 ## Continue in order
 
-### 1. Restore the exact experiment
+### 1. Monitor the hosted run or restore locally for recovery
+
+The hosted jobs already have the saved answers. Skip local setup when monitoring them. For a fresh checkout or recovery, pull `main` first and preserve the existing splits and cached predictions.
 
 Use PowerShell from the cloned repository root. The tested environment used Python 3.13. See [recorded versions](results/versions.txt) for package details. Use the same Pillow version where possible because JPEG bytes affect cache matches.
 
@@ -63,7 +87,7 @@ python -m venv .venv
 
 Verify the split against the saved manifest. Compare the restored counts with the checkpoint above. The progress check is offline. If counts differ, check the dataset, Pillow version and prompt before using API quota. Restore preserves existing files. Use a clean checkout if switching datasets. This shortcut restores saved neighbor records. To rebuild the FAISS index and CNN models, run the [full local sequence](README.md#set-up-and-run).
 
-### 2. Finish both first passes
+### 2. Finish the remaining Gemini first passes
 
 The hosted workflow checks every 30 minutes, skips providers until their UTC deadlines in `results/retry.json`, and processes up to 12 new images per eligible provider. It verifies the 180 pinned source images, restores the answers, checks the cache, runs tests and publishes results on main. It disables its schedule after verifying the final push. The workflow uses repository Actions secrets `GEMINI_API_KEY` and `GROQ_API_KEY`. Check the Actions tab for failures. Start a manual workflow run there to retry after a deadline.
 
@@ -79,7 +103,7 @@ if (!(Test-Path .env)) { Copy-Item .env.example .env }
 .venv\Scripts\python.exe -m leafy.agents --progress
 ```
 
-If one provider stops, continue with the other. Wait for the indicated reset before rerunning the affected command. Successful results are reused. For another handoff, stop at a batch boundary, pull the latest results, restore, then run `python -m leafy.handoff export` with the virtual environment active. Review and commit the updated answers and progress together. Update the counts above. Coordinate exports to avoid conflicting snapshots.
+Skip any provider already at 180/180. Wait for the indicated reset before rerunning the affected command. Successful results are reused. For another handoff, stop at a batch boundary, pull the latest results, restore, then run `python -m leafy.handoff export` with the virtual environment active. Review and commit the updated answers and progress together. Coordinate exports to avoid conflicting snapshots.
 
 ### 3. Run paired selective re-evaluation
 
@@ -103,14 +127,14 @@ The workflow tracks this stage in `results/no_prompt.json` and reuses the same c
 
 The paper-inspired reference uses reliability-weighted voting instead of the paper's LLM judge. Compare it with the no-retrieval rule to isolate the prompt under that baseline. Compare Leafy with the no-prompt-evidence arm to isolate the prompt while retaining the controller. Neither is a replication of the original dataset or models.
 
-The offline job runs `python -m leafy.comparison` after the paired results are on main. It verifies that replay reproduces the full CNN and cloud decisions, then publishes [the comparison report](results/comparison/README.md), four PNG charts and five CSV tables. If this stage fails, the next run retries it without API calls. The report link becomes available after publication.
+The offline job runs `python -m leafy.comparison` after the paired results are on main. It verifies that replay reproduces the full CNN and cloud decisions, then publishes `results/comparison/README.md`, four PNG charts and five CSV tables. If this stage fails, the next run retries it without API calls.
 
 The decision-rule ablations reuse the saved model answers. Removing the retrieval score does not undo evidence already supplied in the prompt. Four-versus-six-class training comparisons apply to the CNNs only. For the final write-up, review the following items.
 
 1. Compute individual cloud accuracy, macro-F1, class recall, confusion matrices and calibration from the prediction CSVs. Highlight both added diseases. Compare the original four labels on identical images.
 2. Compare raw agreement, majority conflict, risk gating and selective re-evaluation. Report shared errors caught and missed, false alarms, matched flag counts, revisions, lost correct answers, deferrals and accuracy at matched coverage.
 3. Tune only on validation. Check for source overlap before an independent field evaluation. AppleLeaf9 includes Plant Pathology Challenge material. Seek a fresh holdout for stronger claims.
-4. Prepare a demo with an agreement, a correction and a deferral. Show retrieved leaves and model reasoning. Finish the report with methods, limitations, citations and reproducible commands. If time runs short, present completed CNN results and explicitly label cloud coverage as partial.
+4. Rehearse the [three verified examples](#live-demo-and-fallback). Finish the report and slides with methods, limitations, citations and reproducible commands. If time runs short, present completed CNN results and explicitly label cloud coverage as partial.
 
 ### 5. Cornell field evaluation
 
@@ -123,6 +147,12 @@ secrets. Retry times and saved answers live in `results/cornell/cloud/checkpoint
 Do not mix these predictions into the internal 90/90 split. Shared source
 material limits generalization claims even after overlap screening.
 
+### 6. Final submission checks
+
+- Verify that the [Cornell cloud workflow](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/cornell-cloud.yml) publishes the 45-image comparison. Report it separately from the full Cornell CNN study and the internal test set.
+- Refresh [the analysis snapshot](results/REPORT.md), README and this handoff using published metrics. Include results for powdery mildew and Alternaria leaf spot separately. Record any missing runs and avoid claims about either added disease from the three-class Cornell sample.
+- Run the tests, check chart and table links, and confirm that the public app still works signed out. Save the final Git commit in the submission.
+
 ## Repository boundaries
 
-The snapshot includes project source, tests, manifests, predictions, evidence, metrics and validated model answers. Raw photos, virtual environments, logs, model weights, binary indexes, serialized classifiers and private keys stay local. The original reference PDFs, course documents and superseded allocation are outside this repository. The code does not require them.
+The repository includes source, tests, manifests, predictions, evidence, metrics, validated model answers and [frozen classifier parameters and CLIP vectors](results/frozen/). Keep raw photos, virtual environments, logs, downloaded encoder weights, FAISS indexes and private keys out of Git. The original reference PDFs and course documents are outside this repository.
