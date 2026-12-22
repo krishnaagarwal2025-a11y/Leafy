@@ -1,8 +1,80 @@
 {
+  "23be548d15e57cdd7d1803f46711c831b67a1e4e004f744c7f217eb5c41e686e": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg",
+    "phase": "initial",
+    "seconds": 22.589612
+  },
+  "24746f948b5847f2832df533da7fb7c93f4c03953a9b36490e48a313facb5980": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "rust/26b9e6b533b626bf1f1a5b4bf272af3006934d55.jpg",
+    "phase": "initial",
+    "seconds": 1.569872
+  },
+  "355ef9d0f021dcd59bdc7424f38740757abd08330dfc08af533a4c03e0397227": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "powdery_mildew/71d7e0965df15a062766967ee715f93540e3c921.jpg",
+    "phase": "initial",
+    "seconds": 22.604383
+  },
+  "3f7ff4c6793eb3617bf0a280090de3538219c716490dfcef534db33ccf2b05dc": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "alternaria_leaf_spot/85949c8d9feb774aa3544ed518224f6bbc20319c.jpg",
+    "phase": "initial",
+    "seconds": 21.368679
+  },
   "45350199b34c62ade3f287a9730930272c062e8b44922374ac09caa46410ba9c": {
     "model": "qwen/qwen3.8-27b",
     "path": "rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg",
     "phase": "initial",
     "seconds": 2.658731
+  },
+  "616c19e9b732b6f4e859e3efc3a49fc1eb7bb7493d509c8b3309a435ca0a8bbb": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "scab/26b2a7a76fcd13d6be2c4270a2401ebe54e4cc18.jpg",
+    "phase": "initial",
+    "seconds": 21.127366
+  },
+  "74677241023b7e64bfce4cd193186c1cb5c41321926a8675a79a05fc70dc5871": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg",
+    "phase": "initial",
+    "seconds": 0.766505
+  },
+  "7533b601499b5ebf555b603f9680f9c44a0de4456a15ff341253ee4cd4476547": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "scab/aec8ea54b7fff747726cfab2f0dd76b0e4e44fd7.jpg",
+    "phase": "initial",
+    "seconds": 21.327266
+  },
+  "8dd62d3ea69a78c98432e7c6b4d54b87287babcfa6f2234e57e544751809c4cc": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "alternaria_leaf_spot/b723ca7b778c5ab3fa4e9d2416f34adae6f05d47.jpg",
+    "phase": "initial",
+    "seconds": 21.512263
+  },
+  "a1ce711ad8c039d822bc16c50cd3cd2f4946f9918bb93318a42498ec5aa63d88": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg",
+    "phase": "initial",
+    "seconds": 22.369758
+  },
+  "af0d2f81641834efcca67116c1712f1ac9144f383d3fa9dec9ebc207173e4da2": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "black_rot/f9751e5062f91e108b8102e95115bb1d408e570c.jpg",
+    "phase": "initial",
+    "seconds": 21.692868
+  },
+  "ba6c6663d4536fdd544798bb29ba055e056fc95284c2650580f1dfe57b716ed6": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "scab/a7852919d9a98e58c9b81cdeda147cc7a1f282e5.jpg",
+    "phase": "initial",
+    "seconds": 23.3704
+  },
+  "ff4f04f873b29628a82045f11eeb8d43b1be84f1cc4098b75080f92fdb39b86d": {
+    "model": "qwen/qwen3.8-27b",
+    "path": "rust/6d431d958953bc75e9fef8bc8a72e52512d23996.jpg",
+    "phase": "initial",
+    "seconds": 20.413091
   }
 }
