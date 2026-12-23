@@ -1,0 +1,197 @@
+{
+  "manifest_6class_sha256": "0fac05c482815bf598dfb900a54709c26739740af654185dd62c2c1b1639bb3f",
+  "manifest_9class_sha256": "8d12b27ebb5ce70bbe4e2ff40864066d857c0fa21305301edc4b8f2e62d00448",
+  "cornell_excluded_count": 1821,
+  "excluded_6class_reasons": {
+    "duplicate": 171,
+    "v1_overlap": 41,
+    "cornell_overlap": 1363
+  },
+  "excluded_6class_by_label_reason": {
+    "alternaria_leaf_spot:duplicate": 5,
+    "alternaria_leaf_spot:v1_overlap": 1,
+    "black_rot:duplicate": 1,
+    "healthy:cornell_overlap": 412,
+    "healthy:duplicate": 3,
+    "healthy:v1_overlap": 4,
+    "rust:cornell_overlap": 751,
+    "rust:duplicate": 161,
+    "rust:v1_overlap": 35,
+    "scab:cornell_overlap": 200,
+    "scab:duplicate": 1,
+    "scab:v1_overlap": 1
+  },
+  "excluded_extra3_reasons": {
+    "duplicate": 36,
+    "v1_overlap": 3
+  },
+  "excluded_extra3_by_label_reason": {
+    "brown_spot:duplicate": 30,
+    "grey_spot:duplicate": 2,
+    "grey_spot:v1_overlap": 3,
+    "mosaic:duplicate": 4
+  },
+  "dataset_6class": {
+    "total": 7035,
+    "by_split": {
+      "test": 90,
+      "validation": 90,
+      "train": 5411,
+      "val_v2": 722,
+      "test_v2": 722
+    },
+    "by_split_v2": {
+      "test": 812,
+      "validation": 812,
+      "train": 5411
+    },
+    "by_label_total": {
+      "healthy": 1430,
+      "black_rot": 1430,
+      "rust": 1150,
+      "scab": 1430,
+      "powdery_mildew": 1184,
+      "alternaria_leaf_spot": 411
+    },
+    "by_label_train": {
+      "healthy": 1130,
+      "black_rot": 1130,
+      "rust": 850,
+      "scab": 1130,
+      "powdery_mildew": 884,
+      "alternaria_leaf_spot": 287
+    },
+    "by_label_val_v2": {
+      "healthy": 150,
+      "black_rot": 150,
+      "rust": 150,
+      "scab": 150,
+      "powdery_mildew": 150,
+      "alternaria_leaf_spot": 62
+    },
+    "by_label_test_v2": {
+      "healthy": 150,
+      "black_rot": 150,
+      "rust": 150,
+      "scab": 150,
+      "powdery_mildew": 150,
+      "alternaria_leaf_spot": 62
+    },
+    "by_label_and_repo_train": {
+      "healthy": {
+        "JasonYangCode/AppleLeaf9": 70,
+        "spMohanty/PlantVillage-Dataset": 1060
+      },
+      "black_rot": {
+        "JasonYangCode/AppleLeaf9": 867,
+        "spMohanty/PlantVillage-Dataset": 263
+      },
+      "rust": {
+        "JasonYangCode/AppleLeaf9": 778,
+        "spMohanty/PlantVillage-Dataset": 72
+      },
+      "scab": {
+        "JasonYangCode/AppleLeaf9": 880,
+        "spMohanty/PlantVillage-Dataset": 250
+      },
+      "powdery_mildew": {
+        "JasonYangCode/AppleLeaf9": 884
+      },
+      "alternaria_leaf_spot": {
+        "JasonYangCode/AppleLeaf9": 287
+      }
+    }
+  },
+  "dataset_9class": {
+    "total": 8117,
+    "by_split": {
+      "test": 90,
+      "validation": 90,
+      "train": 6169,
+      "val_v2": 884,
+      "test_v2": 884
+    },
+    "by_split_v2": {
+      "test": 974,
+      "validation": 974,
+      "train": 6169
+    },
+    "by_label_total": {
+      "healthy": 1430,
+      "black_rot": 1430,
+      "rust": 1150,
+      "scab": 1430,
+      "powdery_mildew": 1184,
+      "alternaria_leaf_spot": 411,
+      "brown_spot": 381,
+      "grey_spot": 334,
+      "mosaic": 367
+    },
+    "by_label_train": {
+      "healthy": 1130,
+      "black_rot": 1130,
+      "rust": 850,
+      "scab": 1130,
+      "powdery_mildew": 884,
+      "alternaria_leaf_spot": 287,
+      "brown_spot": 267,
+      "grey_spot": 234,
+      "mosaic": 257
+    },
+    "by_label_val_v2": {
+      "healthy": 150,
+      "black_rot": 150,
+      "rust": 150,
+      "scab": 150,
+      "powdery_mildew": 150,
+      "alternaria_leaf_spot": 62,
+      "brown_spot": 57,
+      "grey_spot": 50,
+      "mosaic": 55
+    },
+    "by_label_test_v2": {
+      "healthy": 150,
+      "black_rot": 150,
+      "rust": 150,
+      "scab": 150,
+      "powdery_mildew": 150,
+      "alternaria_leaf_spot": 62,
+      "brown_spot": 57,
+      "grey_spot": 50,
+      "mosaic": 55
+    },
+    "by_label_and_repo_train": {
+      "healthy": {
+        "JasonYangCode/AppleLeaf9": 70,
+        "spMohanty/PlantVillage-Dataset": 1060
+      },
+      "black_rot": {
+        "JasonYangCode/AppleLeaf9": 867,
+        "spMohanty/PlantVillage-Dataset": 263
+      },
+      "rust": {
+        "JasonYangCode/AppleLeaf9": 778,
+        "spMohanty/PlantVillage-Dataset": 72
+      },
+      "scab": {
+        "JasonYangCode/AppleLeaf9": 880,
+        "spMohanty/PlantVillage-Dataset": 250
+      },
+      "powdery_mildew": {
+        "JasonYangCode/AppleLeaf9": 884
+      },
+      "alternaria_leaf_spot": {
+        "JasonYangCode/AppleLeaf9": 287
+      },
+      "brown_spot": {
+        "JasonYangCode/AppleLeaf9": 267
+      },
+      "grey_spot": {
+        "JasonYangCode/AppleLeaf9": 234
+      },
+      "mosaic": {
+        "JasonYangCode/AppleLeaf9": 257
+      }
+    }
+  }
+}

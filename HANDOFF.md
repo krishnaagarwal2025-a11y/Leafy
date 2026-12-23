@@ -4,9 +4,19 @@
 
 ## V2 continuation
 
-**[Open the V2 notebook directly in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb)** · [CPU pilot report](experiments/v2/README.md) · [Phase 2 manifest](experiments/v2/phase2/manifest.csv)
+**[Open expanded V2 GPU notebook in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/expanded/Leafy_V2_GPU.ipynb)** · [Expanded dataset & segmentation audit](experiments/v2/expanded/README.md) · [Phase 2 notebook](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb) · [CPU pilot report](experiments/v2/README.md)
 
 Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 checkpoint below is a snapshot from branch creation. Check [main](https://github.com/krishnaagarwal2025-a11y/Leafy/blob/main/HANDOFF.md#cloud-checkpoint) for later automated updates.
+
+### Completed V2 Phase 1 & 3 upgrades (ready for free T4 GPU training)
+
+- **Expanded AppleLeaf9 + PlantVillage dataset ([details](experiments/v2/expanded/README.md)):** Screened 10,608 candidate images against frozen V1 (598) and all 1,821 Cornell Plant Pathology 2020 images using exact pixel SHA-256 + 4-variant dHash (Hamming ≤ 4). Excluded **1,363 Cornell overlaps**, **207 duplicates**, and **44 V1 overlaps** (0 cross-class conflicts).
+  - **`manifest_6class.csv`:** **7,035 clean images** (`train`: **5,411**, frozen V1 `validation`: **90**, frozen V1 `test`: **90**, stratified `val_v2`: **812**, `test_v2`: **812**). PlantVillage studio images blended into `black_rot` (23.3%), `scab` (22.1%), and `rust` (8.5%) alongside `healthy` to reduce studio-background shortcut bias.
+  - **`manifest_9class.csv`:** **8,117 clean images** (adds `brown_spot`: 381, `mosaic`: 367, `grey_spot`: 334; `train`: **6,169**, `val_v2`: **974**, `test_v2`: **974**).
+- **Fixed disease-aware leaf segmentation (`leafy/v2/segment.py`):** Diagnosed the Phase 2 mask bug (legacy HSV mask hit **91.3% of PlantVillage** vs **8.3% of AppleLeaf9** and **0.0% of `powdery_mildew`**). Upgraded to CIELAB studio segmentation + symptom-aware GrabCut (dilation `0.045`, hole fill). On 247 audited train/val photos, **domain gap dropped 80.00 pp → 0.00 pp** and **class gap dropped 96.67 pp → 0.00 pp** (see `experiments/v2/expanded/segmentation_comparison.png`).
+- **Upgraded V2 training, inference & novelty modules:** `leafy/v2/train.py` (`resnet18`, `efficientnet_b0`, `efficientnet_b3`, `convnext_tiny`, cosine LR, AMP, strict `--require-gpu`, logit export, 4-view TTA), `leafy/v2/quality.py` (quality checks, TTA, temperature scaling, ECE/NLL, OOD calibration), `leafy/v2/research_v2.py` (expanded CLIP/FAISS index, upgraded consensus failure detector, Grad-CAM, training curves), `leafy/v2/app_helpers.py`.
+- **Unit tests:** **34/34 passing** (1 skipped for missing local V1 assets).
+- **GPU training status:** **NOT run yet.** Run `experiments/v2/expanded/Leafy_V2_GPU.ipynb` on a free Google Colab T4 GPU to generate actual checkpoints, curves, and metrics.
 
 ### Get the files
 

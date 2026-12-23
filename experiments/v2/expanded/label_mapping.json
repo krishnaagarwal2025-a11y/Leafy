@@ -1,0 +1,31 @@
+{
+  "source_repository": "JasonYangCode/AppleLeaf9",
+  "source_revision": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+  "supplementary_repository": "spMohanty/PlantVillage-Dataset",
+  "supplementary_revision": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+  "core_6_classes": {
+    "Health": "healthy",
+    "Frogeye leaf spot": "black_rot",
+    "Rust": "rust",
+    "Scab": "scab",
+    "Powdery mildew": "powdery_mildew",
+    "Alternaria leaf spot": "alternaria_leaf_spot"
+  },
+  "expanded_9_classes": {
+    "Health": "healthy",
+    "Frogeye leaf spot": "black_rot",
+    "Rust": "rust",
+    "Scab": "scab",
+    "Powdery mildew": "powdery_mildew",
+    "Alternaria leaf spot": "alternaria_leaf_spot",
+    "Brown spot": "brown_spot",
+    "Grey spot": "grey_spot",
+    "Mosaic": "mosaic"
+  },
+  "notes": {
+    "Frogeye leaf spot": "Leaf-spot symptom of apple black rot (Botryosphaeria obtusa), per Penn State Extension.",
+    "Brown spot": "Marssonina blotch / brown spot (new research class in 9-class taxonomy).",
+    "Grey spot": "Grey leaf spot (new research class in 9-class taxonomy).",
+    "Mosaic": "Apple mosaic virus (new research class in 9-class taxonomy)."
+  }
+}
