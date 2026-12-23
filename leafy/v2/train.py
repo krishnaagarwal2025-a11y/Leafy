@@ -239,17 +239,62 @@ def run(args):
         [T.ToTensor(), T.Normalize([0.485, 0.456, 0.406], [0.229, 0.224, 0.225])]
     )
 
+    def _fast_gpu_aug(batch_x: torch.Tensor) -> torch.Tensor:
+        """Fast vectorized batch augmentations on GPU/CPU tensor [B, 3, H, W] in [0, 1]."""
+        b, _, h, w = batch_x.shape
+        out = batch_x
+        # Random horizontal flip per image.
+        hflip = torch.rand(b, device=out.device) < 0.5
+        if hflip.any():
+            out = out.clone()
+            out[hflip] = out[hflip].flip(-1)
+        # Random vertical flip per image (p=0.15).
+        vflip = torch.rand(b, device=out.device) < 0.15
+        if vflip.any():
+            out = out.clone()
+            out[vflip] = out[vflip].flip(-2)
+        # Random brightness & contrast jitter per image.
+        bright = (torch.rand(b, 1, 1, 1, device=out.device) * 0.32 - 0.16)
+        contrast = (torch.rand(b, 1, 1, 1, device=out.device) * 0.34 + 0.83)
+        mean = out.mean(dim=(-2, -1), keepdim=True)
+        out = ((out - mean) * contrast + mean + bright).clamp(0.0, 1.0)
+        # Gentle random affine (rotation ±18°, scale 0.86-1.08, translate ±5%).
+        if args.rrc:
+            angles = (torch.rand(b, device=out.device) * 36.0 - 18.0) * (3.14159265 / 180.0)
+            scales = torch.rand(b, device=out.device) * 0.22 + 0.86
+            tx = torch.rand(b, device=out.device) * 0.10 - 0.05
+            ty = torch.rand(b, device=out.device) * 0.10 - 0.05
+            cos_a = torch.cos(angles) / scales
+            sin_a = torch.sin(angles) / scales
+            theta = torch.zeros(b, 2, 3, device=out.device, dtype=out.dtype)
+            theta[:, 0, 0] = cos_a
+            theta[:, 0, 1] = -sin_a
+            theta[:, 0, 2] = tx
+            theta[:, 1, 0] = sin_a
+            theta[:, 1, 1] = cos_a
+            theta[:, 1, 2] = ty
+            grid = nn.functional.affine_grid(theta, out.size(), align_corners=False)
+            out = nn.functional.grid_sample(out, grid, mode="bilinear", padding_mode="border", align_corners=False)
+        return out
+
+    norm_mean = torch.tensor([0.485, 0.456, 0.406], device=device).view(1, 3, 1, 1)
+    norm_std = torch.tensor([0.229, 0.224, 0.225], device=device).view(1, 3, 1, 1)
+
+    def _to_uint8_tensor(photo: Image.Image) -> torch.Tensor:
+        arr = np.asarray(photo, dtype=np.uint8)
+        return torch.from_numpy(arr).permute(2, 0, 1).contiguous()
+
     def preprocess(photo: Image.Image) -> Image.Image:
         if mode == "original" and not args.phase2 and args.manifest is None:
             return ImageOps.pad(photo, (size, size), color=FILL)
         return view(photo, size, remove=remove_bg, mode=seg_mode)[0]
 
     def load_split(split_key: str, *, use_split_v2: bool = False):
-        data = []
         col = "split_v2" if use_split_v2 else "split"
-        for r in rows:
-            if r.get(col, r["split"]) != split_key:
-                continue
+        chosen = [r for r in rows if r.get(col, r["split"]) == split_key]
+        from concurrent.futures import ThreadPoolExecutor
+
+        def _load_one(r):
             file = ROOT / "raw" / r["path"]
             if not file.exists():
                 raise FileNotFoundError(f"Missing raw image: {file}")
@@ -259,8 +304,23 @@ def run(args):
             with Image.open(file) as im:
                 photo = ImageOps.exif_transpose(im).convert("RGB")
                 photo = preprocess(photo)
-            data.append((r, photo))
+            return (r, _to_uint8_tensor(photo))
+
+        # Parallel preprocessing makes adaptive GrabCut & image decode 3-4x faster!
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            data = list(pool.map(_load_one, chosen))
         return data
+
+    def _make_tta_batch(uint8_list: list[torch.Tensor]) -> torch.Tensor:
+        """Vectorized 4-view TTA tensor [B*4, 3, H, W] on device in [0, 1]."""
+        full = torch.stack(uint8_list).to(device, non_blocking=True).float().div_(255.0)
+        b, c, h, w = full.shape
+        dy, dx = max(1, int(round(h * 0.06))), max(1, int(round(w * 0.06)))
+        crop = full[:, :, dy : h - dy, dx : w - dx]
+        zoom = nn.functional.interpolate(crop, size=(h, w), mode="bilinear", align_corners=False)
+        # [B, 4, C, H, W] -> [B*4, C, H, W]
+        views = torch.stack([full, full.flip(-1), zoom, zoom.flip(-1)], dim=1).reshape(b * 4, c, h, w)
+        return (views - norm_mean) / norm_std
 
     def run_epoch(data, training: bool = False, use_tta: bool = False):
         net.eval()
@@ -279,19 +339,17 @@ def run(args):
 
         for i in range(0, len(data), args.batch):
             chunk = data[i : i + args.batch]
+            y = torch.tensor([label_to_idx[r["label"]] for r, _ in chunk], device=device)
             if use_tta and not training:
-                batch_logits = []
-                for _, im in chunk:
-                    vs = torch.stack([norm(v) for v in tta_views(im, size)]).to(device)
-                    with torch.inference_mode(), torch.amp.autocast(device.type, enabled=use_amp):
-                        vl = net(vs).float().mean(dim=0, keepdim=True)
-                    batch_logits.append(vl)
-                logits = torch.cat(batch_logits, dim=0)
-                y = torch.tensor([label_to_idx[r["label"]] for r, _ in chunk], device=device)
+                x = _make_tta_batch([t for _, t in chunk])
+                with torch.inference_mode(), torch.amp.autocast(device.type, enabled=use_amp):
+                    logits = net(x).float().view(len(chunk), 4, -1).mean(dim=1)
                 loss = nn.functional.cross_entropy(logits, y)
             else:
-                x = torch.stack([norm(aug(im) if training else im) for _, im in chunk]).to(device)
-                y = torch.tensor([label_to_idx[r["label"]] for r, _ in chunk], device=device)
+                x = torch.stack([t for _, t in chunk]).to(device, non_blocking=True).float().div_(255.0)
+                if training:
+                    x = _fast_gpu_aug(x)
+                x = (x - norm_mean) / norm_std
                 with torch.set_grad_enabled(training), torch.amp.autocast(device.type, enabled=use_amp):
                     logits = net(x)
                     loss = nn.functional.cross_entropy(

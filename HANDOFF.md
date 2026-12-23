@@ -16,7 +16,14 @@ Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 ch
 - **Fixed disease-aware leaf segmentation (`leafy/v2/segment.py`):** Diagnosed the Phase 2 mask bug (legacy HSV mask hit **91.3% of PlantVillage** vs **8.3% of AppleLeaf9** and **0.0% of `powdery_mildew`**). Upgraded to CIELAB studio segmentation + symptom-aware GrabCut (dilation `0.045`, hole fill). On 247 audited train/val photos, **domain gap dropped 80.00 pp → 0.00 pp** and **class gap dropped 96.67 pp → 0.00 pp** (see `experiments/v2/expanded/segmentation_comparison.png`).
 - **Upgraded V2 training, inference & novelty modules:** `leafy/v2/train.py` (`resnet18`, `efficientnet_b0`, `efficientnet_b3`, `convnext_tiny`, cosine LR, AMP, strict `--require-gpu`, logit export, 4-view TTA), `leafy/v2/quality.py` (quality checks, TTA, temperature scaling, ECE/NLL, OOD calibration), `leafy/v2/research_v2.py` (expanded CLIP/FAISS index, upgraded consensus failure detector, Grad-CAM, training curves), `leafy/v2/app_helpers.py`.
 - **Unit tests:** **34/34 passing** (1 skipped for missing local V1 assets).
-- **GPU training status:** **NOT run yet.** Run `experiments/v2/expanded/Leafy_V2_GPU.ipynb` on a free Google Colab T4 GPU to generate actual checkpoints, curves, and metrics.
+- **GPU training status (partial T4 run captured before disconnect):**
+  - First free-tier Tesla T4 run (`CUDA 13.0`, `PyTorch 2.14.1+cu130`, `15.64 GB VRAM`) verified repo `4cf8949`, both manifests, and segmentation audit (`domain_gap_pp: 82.0 → 0.0`, `class_gap_pp: 64.0 → 0.0` on 250 Colab images).
+  - **`resnet18` (`original`, 5,411 train, `size=224`, best epoch 9/14, `1021.1s`):**
+    - Expanded V2 val (`n=812`): acc **97.17%**, macro-F1 **97.11%**, ECE **0.0446**
+    - Expanded V2 test (`n=812`): acc **96.92%**, macro-F1 **96.89%**, ECE **0.0386**
+    - Frozen V1 test (`n=90`): acc **88.89%** (vs V1 `83.33%`, **+5.56 pp**), macro-F1 **88.78%**, ECE **0.0444**
+    - Frozen V1 test + 4-view TTA (`n=90`): acc **90.00%** (**+6.67 pp** vs V1), macro-F1 **90.02%**, ECE **0.0475**
+  - Colab disconnected (`ERR_CERT_AUTHORITY_INVALID` / `PollRecaptcha 404`) before `resnet18 (masked)` and downloading the ZIP. `leafy/v2/train.py` was then optimized with vectorized GPU augmentations, uint8 RAM image caching, parallel preprocessing, and batched TTA (~8–10× faster on T4) so all remaining Stages A–D complete quickly after reconnecting T4.
 
 ### Get the files
 

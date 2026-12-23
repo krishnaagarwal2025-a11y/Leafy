@@ -237,6 +237,14 @@ for model, mode, size, epochs in core_runs:
             require_gpu=True, no_amp=False, overwrite=False, tta=use_tta,
             out_dir=dest, evaluate=True, predict=None,
         ))
+    for jf in ("test.json", "test_tta.json", "test_v2.json", "test_v2_tta.json"):
+        fp = dest / jf
+        if fp.exists():
+            m = json.loads(fp.read_text())
+            scab = m.get("scab", {}).get("f1-score", 0.0)
+            pm = m.get("powdery_mildew", {}).get("f1-score", 0.0)
+            alt = m.get("alternaria_leaf_spot", {}).get("f1-score", 0.0)
+            print(f"  [{dest.name}] {jf}: acc={m['accuracy']:.4f} f1={m['macro avg']['f1-score']:.4f} ece={m.get('ece',0):.4f} | scab={scab:.3f} pm={pm:.3f} alt={alt:.3f}", flush=True)
     (dest / "complete.json").write_text(json.dumps({"gpu": torch.cuda.get_device_name(0), "model": model, "mode": mode}))
     shutil.make_archive("/content/leafy-v2-expanded-results", "zip", str(OUT_ROOT))
     torch.cuda.empty_cache()
