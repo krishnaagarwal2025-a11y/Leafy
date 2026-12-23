@@ -92,7 +92,7 @@ rust/7c5c2a2df70165a997ab583b6c61de9fb33139cb.jpg,validation,rust,,black_rot
 scab/68cd2fd19e824b29e8b1e2b7c682793f7e5d9259.jpg,test,scab,scab,black_rot
 scab/faf69bfe6de4e76f1b9532c20c497756a523b138.jpg,test,scab,healthy,powdery_mildew
 scab/e21b9815781b29e42ef519e4dac0035928484f15.jpg,test,scab,scab,scab
-scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg,test,scab,,rust
+scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg,test,scab,healthy,rust
 scab/a1f2dddcc066edd8372d87c389d31017553029b9.jpg,test,scab,,rust
 scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg,test,scab,,scab
 scab/0b784e09126712cdc450fa7d53226b09a2605adf.jpg,test,scab,,healthy

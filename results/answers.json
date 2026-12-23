@@ -43,6 +43,17 @@
       "scab": 0.02
     }
   },
+  "042884ebb8e158f3ea4ada312f72ea11738a39381ef98ccf1a1847672970d7d4": {
+    "scores": {
+      "healthy": 0.9,
+      "black_rot": 0.02,
+      "rust": 0.02,
+      "scab": 0.02,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.02
+    },
+    "rationale": "The leaf is predominantly green and vibrant with no significant lesions, spots, or powdery growth."
+  },
   "060862e85e873c3ead7282a93417dc8f7eccb9f73a815c0c794239b5191e6f0f": {
     "rationale": "The leaf exhibits distinct dark, necrotic lesions with irregular borders and a reddish-brown halo, characteristic of black rot (including frogeye leaf spot).",
     "scores": {

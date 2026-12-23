@@ -5,6 +5,12 @@
     "phase": "initial",
     "seconds": 21.142118
   },
+  "042884ebb8e158f3ea4ada312f72ea11738a39381ef98ccf1a1847672970d7d4": {
+    "model": "gemini-helium",
+    "path": "scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg",
+    "phase": "initial",
+    "seconds": 17.230716
+  },
   "101822d810c0829b4b97777ad068f68633eb2f839da09e32b140d05ec575e7ce": {
     "model": "qwen/qwen3.8-27b",
     "path": "rust/a3039e5734a7b16dd778573486459ee52bbc79a7.jpg",
