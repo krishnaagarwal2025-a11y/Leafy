@@ -1,5 +1,7 @@
 # Leafy
 
+**Research branch** · [Open V2 in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb) · [Continue the experiment](HANDOFF.md#v2-continuation) · [CPU pilot results](experiments/v2/README.md)
+
 **[Try Leafy in your browser](https://leafy-apple-diagnosis.streamlit.app/)** · [Teammate handoff](HANDOFF.md) · [Analysis snapshot](results/REPORT.md) · [Offline demo](results/demo/README.md)
 
 Leafy classifies apple leaf photos into six categories and uses evidence from similar leaves to decide when to keep a prediction, change it or defer to a person. The two added diseases are **powdery mildew** and **Alternaria leaf spot**.
@@ -22,7 +24,7 @@ Snapshot from **23 December 2026**. See the [automatically updated checkpoint](H
 
 **V1 remains live.** The five-epoch CPU pilot expanded training from 418 to 1,532 images. With the same 90 test photos, ResNet-18 fell from 75 to 73 correct and EfficientNet-B0 fell from 74 to 71. Both V2 models caught 9 of 15 scab cases. These single-model results include all images. The deployed V1 pipeline can defer a case.
 
-Phase 2 adds 726 screened [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color) photos for 2,258 training images. Balanced sampling and optional background removal are implemented locally. **Colab training has not started.** The [V2 handoff](HANDOFF.md#v2-continuation) explains where to get the separate experiment bundle, how to start the GPU run and which checks are still required.
+Phase 2 adds 726 screened [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color) photos for 2,258 training images. Balanced sampling and optional background removal are included on `leafy-v2`. **Colab training has not started.** The [V2 handoff](HANDOFF.md#v2-continuation) explains how to start the GPU run and which checks are still required.
 
 ### Remaining work
 

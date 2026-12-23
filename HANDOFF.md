@@ -4,13 +4,20 @@
 
 ## V2 continuation
 
-**Start here for the next training experiment.** The public app and scheduled workflows still use V1. GitHub main was at ecb8e39 before this documentation update. The latest teammate contribution found on main was [f5b425a](https://github.com/krishnaagarwal2025-a11y/Leafy/commit/f5b425a), which completed Qwen, advanced Gemini and added the report and demo.
+**[Open the V2 notebook directly in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb)** · [CPU pilot report](experiments/v2/README.md) · [Phase 2 manifest](experiments/v2/phase2/manifest.csv)
+
+Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 checkpoint below is a snapshot from branch creation. Check [main](https://github.com/krishnaagarwal2025-a11y/Leafy/blob/main/HANDOFF.md#cloud-checkpoint) for later automated updates.
 
 ### Get the files
 
-This GitHub update contains documentation only. Ask the project owner for the separately prepared `Leafy-V2-handoff.zip`. Its SHA-256 is `be3c79c713776555f897289d8aa87b54a5b92f0299340da459f0090935258958`. The archive contains the V2 modules, tests, CPU results, manifests, mask audit and self-contained Colab notebook. Raw images, credentials and trained weights are excluded. The owner retains the CPU checkpoints locally under `artifacts/v2/d2f5f52c54bb/`.
+```bash
+git clone --branch leafy-v2 --single-branch https://github.com/krishnaagarwal2025-a11y/Leafy.git Leafy-V2
+cd Leafy-V2
+```
 
-For local work, clone the repo, create a V2 branch and extract the archive into the repository root so `leafy/v2/train.py` is beside the existing package modules. See `experiments/v2/README.md` for the CPU pilot. Install OpenCV in the separate V2 environment for phase 2. For Colab alone, the notebook in the archive is sufficient.
+For an existing clean checkout, run `git fetch origin leafy-v2:refs/remotes/origin/leafy-v2`, then `git switch leafy-v2` and `git pull --ff-only origin leafy-v2`. Preserve local work if a switch would conflict. Use a fresh clone in that case.
+
+The branch includes the source, tests, CPU results, manifests, mask audit and self-contained GPU notebook. No handoff archive is needed. The original CPU weights remain local. The Colab experiment starts from ImageNet weights. Use Python 3.13 locally with `python -m pip install -r experiments/v2/requirements.txt`. To run the entire repository test suite, install the root requirements as well.
 
 ### What has been measured
 
@@ -22,9 +29,9 @@ The color and contour mask replaced the background on 798 of 2,348 training and 
 
 ### Resume the free GPU experiment
 
-1. Upload `experiments/v2/phase2/Leafy_GPU.ipynb` to [Google Colab](https://colab.research.google.com/). Select a free T4 GPU if available. Leave paid compute disabled. The first cell stops without CUDA. No API keys or Drive mount are needed.
+1. Open [Leafy GPU in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb). Select a free T4 GPU if available. Leave paid compute disabled. The first cell stops without CUDA. No API keys or Drive mount are needed.
 2. Review and run the cells. They reconstruct the code, verify the manifest and download only training and validation photos. Compare ResNet-18 and EfficientNet-B0 with original versus masked inputs at 224 pixels, up to eight epochs per run. Each completed run refreshes `leafy-v2-results.zip`. Download it before the runtime expires. A fresh runtime loses unsaved files.
-3. Choose the model and preprocessing using validation macro-F1 only. Archive the histories and checkpoints privately. For local evaluation, extract the results under `artifacts/v2/`, run `python -m leafy.v2.expand` to restore the photos and check that the manifest matches the archive. Then run `python -m leafy.v2.train --model resnet18 --phase2 masked --size 224 --evaluate` with the selected model and mode. Use `original` for the unmasked arm. Keep phase 2 outputs separate from the CPU pilot.
+3. Choose the model and preprocessing using validation macro-F1 only. Archive the histories and checkpoints privately. For local evaluation, extract the results under `artifacts/v2/`, restore the held-out photos from the pinned manifest using `python -c "from leafy.v2.train import phase2_rows; from leafy.v2.data import collect; collect([r for r in phase2_rows()[0] if r['split']=='test'])"`. Then run `python -m leafy.v2.train --model resnet18 --phase2 masked --size 224 --evaluate` with the selected model and mode. Use `original` for the unmasked arm. Keep phase 2 outputs separate from the CPU pilot.
 4. Compare scab recall, false healthy calls and per-class F1 with V1. Validate on screened Cornell images and independently labeled phone photos. Rebuild training-only retrieval and recalibrate trust and deferral on validation before considering a public release. Keep the existing V1 automation running independently.
 
 ## Current status
