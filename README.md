@@ -8,7 +8,7 @@ Choose **Example** or **Upload**, then **Analyze leaf**. Open **Grad-CAM** to in
 
 ## Project status
 
-Snapshot from **22 December 2026**. See the [automatically updated checkpoint](HANDOFF.md#cloud-checkpoint) for newer counts.
+Snapshot from **23 December 2026**. See the [automatically updated checkpoint](HANDOFF.md#cloud-checkpoint) for newer counts.
 
 | Area | Verified result |
 | --- | --- |
@@ -17,6 +17,12 @@ Snapshot from **22 December 2026**. See the [automatically updated checkpoint](H
 | CNN comparisons | On the same 79 accepted test images, accuracy rose from 89.87% to 91.14%. Eleven were deferred. [Matched review budgets and risk–coverage curves](results/research/README.md) are available. |
 | Cornell field evaluation | On 1,327 accepted images out of 1,559, accuracy fell from 77.17% to 76.64% after review. The [field study](results/cornell/README.md) covers healthy, rust and scab. Possible source overlap limits generalization claims. |
 | Cloud experiments | Qwen completed 180/180 first passes. Gemini completed 53/180, leaving 127. Only 53 images have both first predictions. Paired selective review is pending. |
+
+### Leafy V2 research status
+
+**V1 remains live.** The five-epoch CPU pilot expanded training from 418 to 1,532 images. With the same 90 test photos, ResNet-18 fell from 75 to 73 correct and EfficientNet-B0 fell from 74 to 71. Both V2 models caught 9 of 15 scab cases. These single-model results include all images. The deployed V1 pipeline can defer a case.
+
+Phase 2 adds 726 screened [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color) photos for 2,258 training images. Balanced sampling and optional background removal are implemented locally. **Colab training has not started.** The [V2 handoff](HANDOFF.md#v2-continuation) explains where to get the separate experiment bundle, how to start the GPU run and which checks are still required.
 
 ### Remaining work
 

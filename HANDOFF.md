@@ -2,11 +2,36 @@
 
 **[Open the live Leafy app](https://leafy-apple-diagnosis.streamlit.app/)** · [Cloud checkpoint](#cloud-checkpoint) · [Remaining work](#continue-in-order) · [Analysis snapshot](results/REPORT.md)
 
+## V2 continuation
+
+**Start here for the next training experiment.** The public app and scheduled workflows still use V1. GitHub main was at ecb8e39 before this documentation update. The latest teammate contribution found on main was [f5b425a](https://github.com/krishnaagarwal2025-a11y/Leafy/commit/f5b425a), which completed Qwen, advanced Gemini and added the report and demo.
+
+### Get the files
+
+This GitHub update contains documentation only. Ask the project owner for the separately prepared `Leafy-V2-handoff.zip`. Its SHA-256 is `be3c79c713776555f897289d8aa87b54a5b92f0299340da459f0090935258958`. The archive contains the V2 modules, tests, CPU results, manifests, mask audit and self-contained Colab notebook. Raw images, credentials and trained weights are excluded. The owner retains the CPU checkpoints locally under `artifacts/v2/d2f5f52c54bb/`.
+
+For local work, clone the repo, create a V2 branch and extract the archive into the repository root so `leafy/v2/train.py` is beside the existing package modules. See `experiments/v2/README.md` for the CPU pilot. Install OpenCV in the separate V2 environment for phase 2. For Colab alone, the notebook in the archive is sufficient.
+
+### What has been measured
+
+The five-epoch CPU pilot used 1,532 training photos. Epoch four won by validation macro-F1 for both CNNs. Test accuracy fell from 83.33% to 81.11% for ResNet-18 and from 82.22% to 78.89% for EfficientNet-B0. Both got 9/15 scab photos right. See `experiments/v2/paired.csv` for image-matched changes. Do not promote these checkpoints.
+
+Phase 2 screened 750 [PlantVillage apple images](https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color) and excluded 24 overlaps. The training counts are healthy 420, black rot 400, rust 386, scab 416, powdery mildew 320 and Alternaria leaf spot 316. The original 90 validation and 90 test images remain fixed. Each epoch draws 420 examples per class with repeat sampling, for 2,520 draws from 2,258 distinct training rows.
+
+The color and contour mask replaced the background on 798 of 2,348 training and validation images. It kept 1,550 originals, including every powdery mildew example. This is mask usage, not segmentation accuracy. Inspect `experiments/v2/phase2/mask-audit.csv` for class and source bias. No GPU scores exist yet.
+
+### Resume the free GPU experiment
+
+1. Upload `experiments/v2/phase2/Leafy_GPU.ipynb` to [Google Colab](https://colab.research.google.com/). Select a free T4 GPU if available. Leave paid compute disabled. The first cell stops without CUDA. No API keys or Drive mount are needed.
+2. Review and run the cells. They reconstruct the code, verify the manifest and download only training and validation photos. Compare ResNet-18 and EfficientNet-B0 with original versus masked inputs at 224 pixels, up to eight epochs per run. Each completed run refreshes `leafy-v2-results.zip`. Download it before the runtime expires. A fresh runtime loses unsaved files.
+3. Choose the model and preprocessing using validation macro-F1 only. Archive the histories and checkpoints privately. For local evaluation, extract the results under `artifacts/v2/`, run `python -m leafy.v2.expand` to restore the photos and check that the manifest matches the archive. Then run `python -m leafy.v2.train --model resnet18 --phase2 masked --size 224 --evaluate` with the selected model and mode. Use `original` for the unmasked arm. Keep phase 2 outputs separate from the CPU pilot.
+4. Compare scab recall, false healthy calls and per-class F1 with V1. Validate on screened Cornell images and independently labeled phone photos. Rebuild training-only retrieval and recalibrate trust and deferral on validation before considering a public release. Keep the existing V1 automation running independently.
+
 ## Current status
 
-As of **22 December 2026**, the public demo, internal CNN experiments and screened Cornell CNN evaluation are complete. Qwen finished its first pass. Gemini is waiting for quota. The [latest main run checked](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/runs/51068791174) and [Cornell run checked](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/runs/51002246866) succeeded but skipped inference. Use the checkpoint below to track actual progress.
+As of **23 December 2026**, the public demo, internal CNN experiments and screened Cornell CNN evaluation are complete. Qwen finished its first pass. Gemini is waiting for quota. The [latest main run checked](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/runs/51216904398) and [Cornell run checked](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/runs/51229986878) succeeded but skipped inference. Use the checkpoint below to track actual progress.
 
-**Next action for the teammate** — check [GitHub Actions](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) after the Gemini retry time. Compare the new counts with [progress.csv](results/progress.csv). Allow the hosted jobs to finish before starting manual recovery. While waiting, draft the methods and completed CNN results.
+**V1 monitoring** — check [GitHub Actions](https://github.com/krishnaagarwal2025-a11y/Leafy/actions/workflows/leafy.yml) after the Gemini retry time. Compare the new counts with [progress.csv](results/progress.csv). Allow the hosted jobs to finish before starting manual recovery. While waiting, draft the methods and completed CNN results.
 
 ### Live demo and fallback
 
