@@ -802,6 +802,17 @@
     },
     "rationale": "The leaf displays a distinct orange-yellow lesion with a darker center, characteristic of apple rust."
   },
+  "4fd43702f032fa1eb13f17416803000ab1dea6239e6a12cff96de1822464cb5a": {
+    "scores": {
+      "healthy": 0.02,
+      "black_rot": 0.78,
+      "rust": 0.02,
+      "scab": 0.03,
+      "powdery_mildew": 0.0,
+      "alternaria_leaf_spot": 0.15
+    },
+    "rationale": "The leaf shows distinct circular to irregular light-brown necrotic lesions with darker margins along the edges, characteristic of frogeye leaf spot caused by black rot."
+  },
   "50a3a6f2b30b0d2d5c6b99531a15c028a3db9ecda46a8cde36ff9146d5feba1f": {
     "rationale": "The leaf exhibits a distinct white, powdery coating on the underside, which is the primary symptom of powdery mildew infection.",
     "scores": {
@@ -834,6 +845,17 @@
       "rust": 0.65,
       "scab": 0.05
     }
+  },
+  "56652e4232c69da2fb739c18bec55052c638bb1119c1e985f3cdc62a70bba9e8": {
+    "scores": {
+      "healthy": 0.1,
+      "black_rot": 0.05,
+      "rust": 0.75,
+      "scab": 0.03,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.05
+    },
+    "rationale": "The leaf displays a small, distinct orange-yellow circular spot with a slightly darker center, which is characteristic of early apple rust."
   },
   "56a0ea03948d8406f9b36057234fab638fb2dd3d8f9e80774007122460fb33d9": {
     "scores": {
@@ -977,6 +999,17 @@
       "rust": 0.65,
       "scab": 0.05
     }
+  },
+  "64c6db492d65321e175b2238ef6b5207039403365febaf181dd954a4756492c3": {
+    "scores": {
+      "healthy": 0.05,
+      "black_rot": 0.72,
+      "rust": 0.12,
+      "scab": 0.03,
+      "powdery_mildew": 0.01,
+      "alternaria_leaf_spot": 0.07
+    },
+    "rationale": "The leaf shows a distinct small, circular tan-to-reddish-brown lesion with a darker border characteristic of frogeye leaf spot caused by black rot."
   },
   "6539ea352c9e220d1eed2170adde6a11fe82b567ec5c8263fdc2c9f74c22ceca": {
     "rationale": "The apple leaf shown is uniformly green with a healthy sheen, clear venation, and no visible spots, lesions, discoloration, or powdery growth, indicating it is free of common diseases like black rot, rust, scab, powdery mildew, or alternaria.",
@@ -1285,6 +1318,17 @@
       "rust": 0.05,
       "scab": 0.05
     }
+  },
+  "853458a4afc1a509e7f5c002b1b949591cdd58cc7395068caf89dcd717d65cb9": {
+    "scores": {
+      "healthy": 0.9,
+      "black_rot": 0.02,
+      "rust": 0.02,
+      "scab": 0.02,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.02
+    },
+    "rationale": "The apple leaf appears generally healthy with a uniform green color and no distinct lesions, spots, or fungal growth."
   },
   "868139262c2e01b1fcbec4b799ec9f2167617d52d8d8b716b62e136d24b35559": {
     "rationale": "The leaf exhibits distinct dark, circular to irregular spots with slightly raised, olive-green centers and brown margins, characteristic of apple scab lesions, along with general yellowing and necrosis.",
@@ -1693,6 +1737,17 @@
       "scab": 0.05
     }
   },
+  "ad78d6c7658910b460eda5eb5fe730d62fa487c2e42506f7b7daa37aba48d370": {
+    "scores": {
+      "healthy": 0.05,
+      "black_rot": 0.05,
+      "rust": 0.8,
+      "scab": 0.03,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.05
+    },
+    "rationale": "The leaf shows a distinct small, bright yellow-orange spot with a darker center near the lower edge, which is characteristic of apple rust."
+  },
   "ae057f9067ee976658dce06756ed3fdf1442bf94fb5e39857b8fc1803681cdd7": {
     "scores": {
       "healthy": 0.9,
@@ -1825,6 +1880,17 @@
     },
     "rationale": "The leaf displays distinct, bright orange-red circular spots, one on the upper left side and another near the bottom tip, which are characteristic of cedar apple rust."
   },
+  "b48fe37f044b57a9e4c57753cf8d570c6b03bd56d1f4305fe043a106dbb40933": {
+    "scores": {
+      "healthy": 0.85,
+      "black_rot": 0.05,
+      "rust": 0.02,
+      "scab": 0.04,
+      "powdery_mildew": 0.01,
+      "alternaria_leaf_spot": 0.03
+    },
+    "rationale": "The apple leaf is predominantly green and healthy-looking, with only a couple of very tiny dark specks near the lower edge and faint mottling that does not strongly indicate any specific fungal disease."
+  },
   "b559a450606c98490c9df7636201107c3d8f06eb0fec3108b7ab88fc5bceee82": {
     "rationale": "The apple leaf appears healthy with no visible signs of disease such as spots, discoloration, or lesions.",
     "scores": {
@@ -1857,6 +1923,17 @@
       "rust": 0.7,
       "scab": 0.1
     }
+  },
+  "b710d77c3d5372b0426c4fdfff82af1a8fe104e9c58a451f0ae6e801f6e7d9d0": {
+    "scores": {
+      "healthy": 0.05,
+      "black_rot": 0.7,
+      "rust": 0.05,
+      "scab": 0.1,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.08
+    },
+    "rationale": "The leaf displays a few small, circular, purplish-brown lesions with slightly lighter centers, which are characteristic of frogeye leaf spot caused by black rot."
   },
   "b8860cb72818a61ff2062897c24a5054a4550c3f8d89912aceef3e6ddc02c3dd": {
     "rationale": "The leaf exhibits distinct circular to oval spots with reddish-brown centers and lighter, tan-colored margins, which are characteristic symptoms of apple scab.",
@@ -1901,6 +1978,17 @@
       "rust": 0.1,
       "scab": 0.1
     }
+  },
+  "bc22084a94a0d7beaf97f8e820734ff1152fcc9a96decf5f6b7596d5f814e819": {
+    "scores": {
+      "healthy": 0.05,
+      "black_rot": 0.65,
+      "rust": 0.15,
+      "scab": 0.05,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.08
+    },
+    "rationale": "The leaf displays two small, circular brown lesions with distinct dark purple-to-black borders, characteristic of frogeye leaf spot caused by black rot."
   },
   "bf48f9587071e0b20dfa25a788394c1a7093ff8dd751fab240f8bb9a86bfa462": {
     "rationale": "The leaf exhibits distinct, small, circular spots with reddish-brown centers and lighter halos, which are characteristic symptoms of black rot (including frogeye leaf spot).",
@@ -2089,6 +2177,17 @@
       "scab": 0.05
     }
   },
+  "d3d53a0a8a324ec680c0e74cd5d030c0a8d0c0e65a7a616289fc04e1e16f2017": {
+    "scores": {
+      "healthy": 0.9,
+      "black_rot": 0.04,
+      "rust": 0.02,
+      "scab": 0.02,
+      "powdery_mildew": 0.01,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The leaf is predominantly green and healthy with only minor, insignificant surface debris or a tiny isolated spot."
+  },
   "da214aceb7907ed4b2c3b5359f811be8dec8b65f7e9aa48dab6d64bb96110756": {
     "scores": {
       "healthy": 0.01,
@@ -2242,6 +2341,17 @@
       "alternaria_leaf_spot": 0.01
     },
     "rationale": "The leaf is heavily covered in a white, powdery fungal growth characteristic of powdery mildew, causing slight curling and distortion of the leaf blade."
+  },
+  "e2479801c4e459870e7c2d8ed533c641f92e74b3b5287f31bc1bc04be7616aa8": {
+    "scores": {
+      "healthy": 0.01,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.01,
+      "powdery_mildew": 0.95,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The leaf underside, petiole, and adjacent stems are covered in a dense, whitish-gray powdery fungal coating characteristic of powdery mildew."
   },
   "e2877d894e86f0f76ca497d4280497176fd94524e8d7d1877d47c0e1be361f42": {
     "scores": {
@@ -2430,6 +2540,17 @@
       "scab": 0.0
     }
   },
+  "f72ed21676b10f43509765141e6557f63f9c0181490f8c19d0da26e069da048e": {
+    "scores": {
+      "healthy": 0.01,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.02,
+      "powdery_mildew": 0.94,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The leaf is covered in a white, powdery fungal coating and shows slight curling, which is characteristic of powdery mildew."
+  },
   "f78a3a321b356af6ca538a9493b76f60b21e5578b62715da664d8f909711e23f": {
     "rationale": "The leaf exhibits a distinct white, powdery coating on its surface, which is the primary symptom of powdery mildew infection.",
     "scores": {
@@ -2462,6 +2583,17 @@
       "rust": 0.02,
       "scab": 0.03
     }
+  },
+  "f8fb84f5016e505ab626af607420310a79c953adfbbe7b63db8c1321501f7811": {
+    "scores": {
+      "healthy": 0.96,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.01,
+      "powdery_mildew": 0.005,
+      "alternaria_leaf_spot": 0.005
+    },
+    "rationale": "The apple leaf is uniformly green and smooth with no visible lesions, spots, discoloration, or powdery growth, indicating it is healthy."
   },
   "fa24a539cd538f106763a1a420a8ecd4f676f81e9471e92f70bd7ed008cc2624": {
     "rationale": "The leaf surface is covered in a distinct white, powdery fungal growth that obscures the green tissue, which is the primary symptom of powdery mildew.",

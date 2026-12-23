@@ -82,11 +82,11 @@ The second pass revisited 52 test images. It retained 74 decisions, revised five
 GitHub Actions refreshes the block below. Paired counts refer to images with both first predictions. Final selective review requires additional responses on selected images.
 
 <!-- progress:start -->
-Updated 2026-12-23T15:47:04+00:00 by GitHub Actions. **54/180 paired**. The 235 cache records include the local Ollama preview.
+Updated 2026-12-23T21:20:21+00:00 by GitHub Actions. **66/180 paired**. The 247 cache records include the local Ollama preview.
 
 | First pass | Healthy | Black rot | Rust | Scab | Powdery mildew | Alternaria leaf spot | Complete | Remaining | Earliest retry (UTC) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Gemini Helium | 19 | 8 | 8 | 7 | 6 | 6 | 54/180 | 126 | 2026-12-23T16:46:58+00:00 |
+| Gemini Helium | 20 | 10 | 10 | 10 | 8 | 8 | 66/180 | 114 | Next scheduled run |
 | Qwen 3.8 27B | 30 | 30 | 30 | 30 | 30 | 30 | 180/180 | 0 | Finished |
 
 Partial coverage. Paired review starts automatically after both first passes.
