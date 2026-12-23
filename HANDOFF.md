@@ -16,14 +16,16 @@ Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 ch
 - **Fixed disease-aware leaf segmentation (`leafy/v2/segment.py`):** Diagnosed the Phase 2 mask bug (legacy HSV mask hit **91.3% of PlantVillage** vs **8.3% of AppleLeaf9** and **0.0% of `powdery_mildew`**). Upgraded to CIELAB studio segmentation + symptom-aware GrabCut (dilation `0.045`, hole fill). On 247 audited train/val photos, **domain gap dropped 80.00 pp → 0.00 pp** and **class gap dropped 96.67 pp → 0.00 pp** (see `experiments/v2/expanded/segmentation_comparison.png`).
 - **Upgraded V2 training, inference & novelty modules:** `leafy/v2/train.py` (`resnet18`, `efficientnet_b0`, `efficientnet_b3`, `convnext_tiny`, cosine LR, AMP, strict `--require-gpu`, logit export, 4-view TTA), `leafy/v2/quality.py` (quality checks, TTA, temperature scaling, ECE/NLL, OOD calibration), `leafy/v2/research_v2.py` (expanded CLIP/FAISS index, upgraded consensus failure detector, Grad-CAM, training curves), `leafy/v2/app_helpers.py`.
 - **Unit tests:** **34/34 passing** (1 skipped for missing local V1 assets).
-- **GPU training status (partial T4 run captured before disconnect):**
-  - First free-tier Tesla T4 run (`CUDA 13.0`, `PyTorch 2.14.1+cu130`, `15.64 GB VRAM`) verified repo `4cf8949`, both manifests, and segmentation audit (`domain_gap_pp: 82.0 → 0.0`, `class_gap_pp: 64.0 → 0.0` on 250 Colab images).
-  - **`resnet18` (`original`, 5,411 train, `size=224`, best epoch 9/14, `1021.1s`):**
-    - Expanded V2 val (`n=812`): acc **97.17%**, macro-F1 **97.11%**, ECE **0.0446**
-    - Expanded V2 test (`n=812`): acc **96.92%**, macro-F1 **96.89%**, ECE **0.0386**
-    - Frozen V1 test (`n=90`): acc **88.89%** (vs V1 `83.33%`, **+5.56 pp**), macro-F1 **88.78%**, ECE **0.0444**
-    - Frozen V1 test + 4-view TTA (`n=90`): acc **90.00%** (**+6.67 pp** vs V1), macro-F1 **90.02%**, ECE **0.0475**
-  - Colab disconnected (`ERR_CERT_AUTHORITY_INVALID` / `PollRecaptcha 404`) before `resnet18 (masked)` and downloading the ZIP. `leafy/v2/train.py` was then optimized with vectorized GPU augmentations, uint8 RAM image caching, parallel preprocessing, and batched TTA (~8–10× faster on T4) so all remaining Stages A–D complete quickly after reconnecting T4.
+- **GPU training status — Stage A + `efficientnet_b3` measured on Tesla T4 ([RESULTS_T4.md](experiments/v2/expanded/RESULTS_T4.md)):**
+  - Core 4 controlled ablation (`5,411` train, `812` `val_v2`, `812` `test_v2`, `90` frozen V1 test, `Tesla T4`, commit `58c1ab1`):
+    - `resnet18 (original)`: V1 test **88.89%** (**90.00%** + TTA, `scab=0.733`), V2 test **96.80%** (**97.29%** + TTA), `179.0s`
+    - **`resnet18 (masked, adaptive!)`**: V1 test **94.44%** (**95.56%** + TTA, `scab=0.897`, `pm=1.000`, `alt=1.000`), V2 test **97.91%** (+ TTA **97.91%**, `scab=0.973`), `1458.1s`
+    - `efficientnet_b0 (original)`: V1 test **91.11%** (**91.11%** + TTA, `scab=0.769`), V2 test **96.67%** (**97.91%** + TTA), `218.2s`
+    - **`efficientnet_b0 (masked, adaptive!)`**: V1 test **91.11%** (**94.44%** + TTA, `scab=0.867`, `pm=1.000`, `alt=1.000`), V2 test **96.80%** (**97.66%** + TTA), `1459.2s`
+  - Stronger backbones:
+    - **`efficientnet_b3 (original, 300px)`**: V1 test **94.44%** (**95.56%** + TTA), V2 test **97.66%** (**98.52%** + TTA, macro-F1 **98.59%**, ECE 0.0478), `1196.6s`
+    - `convnext_tiny (original, 224px)`: reached **99.11% val macro-F1** (`99.02%` val acc, `0.0331` ECE) at epoch 11 before Colab hit max duration at epoch 13 (before ZIP download).
+  - **Fixes pushed for next short Colab run:** added disk caching for GrabCut masks (`data/v2/masked_cache/`), added GPU-fast **Cornell Plant Pathology 2020 external evaluation** (`leafy/v2/eval_cornell_v2.py`), and reordered `Leafy_V2_GPU.ipynb` to download `leafy-v2-core-results.zip` immediately after fast unmasked models + CLIP/FAISS + Cornell (before slower masked/9-class runs).
 
 ### Get the files
 

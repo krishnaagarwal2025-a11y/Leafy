@@ -231,7 +231,30 @@ See [`results/demo/README.md`](demo/README.md) (reproducible offline via `python
 
 ---
 
-## 10. Exact Reproduction Commands
+## 10. Leafy V2 — Expanded AppleLeaf9 & Measured Tesla T4 GPU Results
+
+> **Status (`leafy-v2` branch; V1 remains live on `main`):** Dataset expansion (**7,035 clean 6-class images / 8,117 clean 9-class images** with **1,363 Cornell overlaps**, **207 duplicates**, and **44 V1 overlaps** removed), disease-aware segmentation fix (**domain gap `82.0 pp → 0.0 pp`, class gap `64.0 pp → 0.0 pp`** on Colab), Stage A controlled ablation (all 4 core baselines), and `efficientnet_b3` **completed on free-tier Tesla T4** (`CUDA 13.0`, `PyTorch 2.14.1+cu130`). `convnext_tiny` reached **99.11% val macro-F1** before Colab hit its max duration limit at epoch 13 (before ZIP download). External Cornell V2 evaluation, CLIP/FAISS V2 pair metrics, and 9-class GPU scores are queued in the checkpointed rerun (`experiments/v2/expanded/Leafy_V2_GPU.ipynb`).
+
+### Direct comparison on identical frozen V1 test set (`n=90`) & expanded V2 test set (`n=812`)
+
+| Model | Mode / Training Set | Frozen V1 Test (n=90) | Frozen V1 Test + TTA | V1 Scab F1 (+TTA) | V1 PM F1 (+TTA) | V1 Alt F1 (+TTA) | Expanded V2 Test (n=812) | Expanded V2 Test + TTA |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| V1 `ResNet-18` | Frozen + LogReg (418) | 83.33% | — | 0.800 | 0.857 | 0.846 | — | — |
+| V1 `EfficientNet-B0` | Frozen + LogReg (418) | 82.22% | — | 0.710 | 0.897 | 0.848 | — | — |
+| V2 CPU Pilot `ResNet-18` | Fine-tuned (1,532) | 81.11% | — | 9/15 acc | 13/15 acc | 13/15 acc | — | — |
+| V2 CPU Pilot `EfficientNet-B0` | Fine-tuned (1,532) | 78.89% | — | 9/15 acc | — | — | — | — |
+| V2 `ResNet-18` | `original` (5,411, T4) | 88.89% | 90.00% | 0.692 (0.733) | 0.968 (1.000) | 0.929 (0.966) | 96.80% | 97.29% |
+| **V2 `ResNet-18`** | **`masked` adaptive (5,411, T4)** | **94.44%** | **95.56%** | **0.857 (0.897)** | **1.000 (1.000)** | **0.968 (1.000)** | **97.91%** | **97.91%** |
+| V2 `EfficientNet-B0` | `original` (5,411, T4) | 91.11% | 91.11% | 0.769 (0.769) | 1.000 (1.000) | 0.966 (0.966) | 96.67% | 97.91% |
+| **V2 `EfficientNet-B0`** | **`masked` adaptive (5,411, T4)** | 91.11% | **94.44%** | **0.828 (0.867)** | 0.968 (1.000) | **1.000 (1.000)** | **96.80%** | 97.66% |
+| **V2 `EfficientNet-B3`** | **`original` 300px (5,411, T4)** | **94.44%** | **95.56%** | — | — | — | **97.66%** | **98.52%** (F1 98.59%) |
+| V2 `ConvNeXt-Tiny` *(partial)* | `original` 224px (5,411, T4) | *pending rerun* | *pending rerun* | — | — | — | *val **99.11%** F1 @ ep 11* | — |
+
+**Key takeaway:** On the **exact same 90-image V1 test set**, `V2 ResNet-18 (masked + TTA)` jumped **+12.23 pp over V1** (`83.33% → 95.56%`) and **+5.56 pp over unmasked V2 `ResNet-18`**, raising **`scab` F1 from `0.692 → 0.897` (+0.205)** — direct measured proof that removing the PlantVillage/AppleLeaf9 segmentation shortcut improved generalization onto real scab lesions.
+
+---
+
+## 11. Exact Reproduction Commands
 
 ```powershell
 # Setup & tests

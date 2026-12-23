@@ -198,8 +198,8 @@ print("Legacy class gap  (pp):", seg_stats["legacy"]["class_gap_pp"], "-> Adapti
 
     cells.append(
         _cell(
-            """# STAGE A — Core 4 baseline experiments on expanded 6-class dataset:
-# (resnet18, efficientnet_b0) x (original, masked)
+            """# STAGE A (FAST ~18 min on T4) — Core unmasked 6-class models + stronger backbones!
+# Downloads immediately in the next cell before any slower GrabCut masked runs.
 from argparse import Namespace
 from leafy.v2.train import run as train_run
 
@@ -207,33 +207,32 @@ MANIFEST_6 = Path("experiments/v2/expanded/manifest_6class.csv")
 OUT_ROOT = Path("artifacts/v2/expanded_runs")
 OUT_ROOT.mkdir(parents=True, exist_ok=True)
 
-core_runs = [
-    ("resnet18", "original", 224, 15),
-    ("resnet18", "masked", 224, 15),
-    ("efficientnet_b0", "original", 224, 15),
-    ("efficientnet_b0", "masked", 224, 15),
+fast_runs = [
+    ("resnet18", "original", 224, 15, 32, False, None, None),
+    ("efficientnet_b0", "original", 224, 15, 32, False, None, None),
+    ("efficientnet_b3", "original", 300, 12, 24, True, 5e-5, 5e-4),
+    ("convnext_tiny", "original", 224, 12, 24, True, 5e-5, 5e-4),
 ]
 
-for model, mode, size, epochs in core_runs:
+for model, mode, size, epochs, batch, unfreeze, lr, hlr in fast_runs:
     dest = OUT_ROOT / f"6class_{model}_{mode}"
     if (dest / "complete.json").exists():
         print("Skipping completed:", dest)
         continue
     train_run(Namespace(
-        model=model, manifest=MANIFEST_6, phase2=mode, size=size, batch=32,
-        epochs=epochs, patience=5, seed=42, lr=None, head_lr=None,
-        weight_decay=0.01, label_smoothing=0.05, scheduler="cosine",
-        samples_per_class=None, rrc=True, unfreeze_all=False,
+        model=model, manifest=MANIFEST_6, phase2=mode, size=size, batch=batch,
+        epochs=epochs, patience=4, seed=42, lr=lr, head_lr=hlr,
+        weight_decay=0.02 if unfreeze else 0.01, label_smoothing=0.05, scheduler="cosine",
+        samples_per_class=None, rrc=True, unfreeze_all=unfreeze,
         require_gpu=True, no_amp=False, overwrite=False, tta=False,
         out_dir=dest, evaluate=False, predict=None,
     ))
-    # Evaluate single-view and 4-view TTA on frozen V1 90 test + expanded V2 test!
     for use_tta in (False, True):
         train_run(Namespace(
-            model=model, manifest=MANIFEST_6, phase2=mode, size=size, batch=32,
-            epochs=epochs, patience=5, seed=42, lr=None, head_lr=None,
-            weight_decay=0.01, label_smoothing=0.05, scheduler="cosine",
-            samples_per_class=None, rrc=False, unfreeze_all=False,
+            model=model, manifest=MANIFEST_6, phase2=mode, size=size, batch=batch,
+            epochs=epochs, patience=4, seed=42, lr=lr, head_lr=hlr,
+            weight_decay=0.02 if unfreeze else 0.01, label_smoothing=0.05, scheduler="cosine",
+            samples_per_class=None, rrc=False, unfreeze_all=unfreeze,
             require_gpu=True, no_amp=False, overwrite=False, tta=use_tta,
             out_dir=dest, evaluate=True, predict=None,
         ))
@@ -246,105 +245,38 @@ for model, mode, size, epochs in core_runs:
             alt = m.get("alternaria_leaf_spot", {}).get("f1-score", 0.0)
             print(f"  [{dest.name}] {jf}: acc={m['accuracy']:.4f} f1={m['macro avg']['f1-score']:.4f} ece={m.get('ece',0):.4f} | scab={scab:.3f} pm={pm:.3f} alt={alt:.3f}", flush=True)
     (dest / "complete.json").write_text(json.dumps({"gpu": torch.cuda.get_device_name(0), "model": model, "mode": mode}))
-    shutil.make_archive("/content/leafy-v2-expanded-results", "zip", str(OUT_ROOT))
+    shutil.make_archive("/content/leafy-v2-core-results", "zip", str(OUT_ROOT))
     torch.cuda.empty_cache()
-print("Core 4 baselines complete! Saved /content/leafy-v2-expanded-results.zip")"""
+print("Fast 6-class core + strong backbones complete!")"""
         )
     )
 
     cells.append(
         _cell(
-            """# STAGE B — Stronger backbones on expanded 6-class dataset:
-# EfficientNet-B3 (300px) & ConvNeXt-Tiny (224px), full fine-tuning with cosine LR + AMP
-strong_runs = [
-    ("efficientnet_b3", "original", 300, 15, 24, True),
-    ("convnext_tiny", "original", 224, 15, 24, True),
-]
-for model, mode, size, epochs, batch, unfreeze in strong_runs:
-    dest = OUT_ROOT / f"6class_{model}_{mode}"
-    if (dest / "complete.json").exists():
-        print("Skipping completed:", dest)
-        continue
-    train_run(Namespace(
-        model=model, manifest=MANIFEST_6, phase2=mode, size=size, batch=batch,
-        epochs=epochs, patience=5, seed=42, lr=5e-5, head_lr=5e-4,
-        weight_decay=0.02, label_smoothing=0.05, scheduler="cosine",
-        samples_per_class=None, rrc=True, unfreeze_all=unfreeze,
-        require_gpu=True, no_amp=False, overwrite=False, tta=False,
-        out_dir=dest, evaluate=False, predict=None,
-    ))
-    for use_tta in (False, True):
-        train_run(Namespace(
-            model=model, manifest=MANIFEST_6, phase2=mode, size=size, batch=batch,
-            epochs=epochs, patience=5, seed=42, lr=5e-5, head_lr=5e-4,
-            weight_decay=0.02, label_smoothing=0.05, scheduler="cosine",
-            samples_per_class=None, rrc=False, unfreeze_all=unfreeze,
-            require_gpu=True, no_amp=False, overwrite=False, tta=use_tta,
-            out_dir=dest, evaluate=True, predict=None,
-        ))
-    (dest / "complete.json").write_text(json.dumps({"gpu": torch.cuda.get_device_name(0), "model": model, "mode": mode}))
-    shutil.make_archive("/content/leafy-v2-expanded-results", "zip", str(OUT_ROOT))
-    torch.cuda.empty_cache()
-print("Stronger backbones complete! Saved /content/leafy-v2-expanded-results.zip")"""
-        )
-    )
-
-    cells.append(
-        _cell(
-            """# STAGE C — 9-class disease taxonomy expansion (adds brown_spot, grey_spot, mosaic)
-MANIFEST_9 = Path("experiments/v2/expanded/manifest_9class.csv")
-if MANIFEST_9.exists():
-    for model, mode, size, batch in [("convnext_tiny", "original", 224, 24), ("efficientnet_b0", "original", 224, 32)]:
-        dest = OUT_ROOT / f"9class_{model}_{mode}"
-        if (dest / "complete.json").exists():
-            continue
-        train_run(Namespace(
-            model=model, manifest=MANIFEST_9, phase2=mode, size=size, batch=batch,
-            epochs=15, patience=5, seed=42, lr=5e-5, head_lr=5e-4,
-            weight_decay=0.02, label_smoothing=0.05, scheduler="cosine",
-            samples_per_class=None, rrc=True, unfreeze_all=(model=="convnext_tiny"),
-            require_gpu=True, no_amp=False, overwrite=False, tta=False,
-            out_dir=dest, evaluate=False, predict=None,
-        ))
-        train_run(Namespace(
-            model=model, manifest=MANIFEST_9, phase2=mode, size=size, batch=batch,
-            epochs=15, patience=5, seed=42, lr=5e-5, head_lr=5e-4,
-            weight_decay=0.02, label_smoothing=0.05, scheduler="cosine",
-            samples_per_class=None, rrc=False, unfreeze_all=(model=="convnext_tiny"),
-            require_gpu=True, no_amp=False, overwrite=False, tta=True,
-            out_dir=dest, evaluate=True, predict=None,
-        ))
-        (dest / "complete.json").write_text(json.dumps({"gpu": torch.cuda.get_device_name(0), "model": model, "mode": mode}))
-        shutil.make_archive("/content/leafy-v2-expanded-results", "zip", str(OUT_ROOT))
-        torch.cuda.empty_cache()
-print("9-class expansion complete!")"""
-        )
-    )
-
-    cells.append(
-        _cell(
-            """# STAGE D — Build training-only CLIP/FAISS retrieval index & evaluate top pair + training curves!
+            """# STAGE B — Expanded CLIP/FAISS retrieval, upgraded consensus detector,
+# training curves, AND untouched Cornell Plant Pathology 2020 external evaluation (1,559 images)!
 from leafy.v2.research_v2 import build_clip_index, evaluate_pair_v2, generate_training_curves
+from leafy.v2.eval_cornell_v2 import eval_models_on_cornell
 
 RET_DIR = Path("artifacts/v2/retrieval_6class")
 build_clip_index(MANIFEST_6, RET_DIR, batch_size=64)
 
-# Generate training curves across all completed 6-class runs.
 run_dirs = {p.name: p for p in sorted(OUT_ROOT.glob("6class_*")) if (p / "history.csv").exists()}
 generate_training_curves(run_dirs, OUT_ROOT / "training_curves_6class.png")
 
-# Evaluate strongest pair (convnext_tiny + efficientnet_b3 if present, else resnet18 + efficientnet_b0).
 pair_a = OUT_ROOT / ("6class_convnext_tiny_original" if (OUT_ROOT / "6class_convnext_tiny_original/best.pt").exists() else "6class_resnet18_original")
 pair_b = OUT_ROOT / ("6class_efficientnet_b3_original" if (OUT_ROOT / "6class_efficientnet_b3_original/best.pt").exists() else "6class_efficientnet_b0_original")
 evaluate_pair_v2(pair_a, pair_b, RET_DIR, OUT_ROOT / "pair_eval")
 
-# Copy compact JSON/CSV metrics into archive (without large raw datasets!).
-shutil.copytree(RET_DIR, OUT_ROOT / "retrieval_meta", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.faiss"))
-shutil.make_archive("/content/leafy-v2-expanded-results", "zip", str(OUT_ROOT))
+# Run full untouched Cornell Plant Pathology 2020 external field evaluation (1,559 eligible images)!
+eval_runs = [OUT_ROOT / n for n in ("6class_resnet18_original", "6class_efficientnet_b0_original", "6class_efficientnet_b3_original", "6class_convnext_tiny_original") if (OUT_ROOT / n / "best.pt").exists()]
+eval_models_on_cornell(eval_runs, OUT_ROOT / "cornell_v2", retrieval_dir=RET_DIR, use_tta=True, batch_size=32)
 
-# Print clean summary table!
-print("\\n=== SUMMARY OF MEASURED RESULTS ===")
-for d in sorted(OUT_ROOT.glob("*class_*")):
+# Save compact metadata + ZIP (exclude raw datasets) and download immediately!
+shutil.copytree(RET_DIR, OUT_ROOT / "retrieval_meta", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.faiss"))
+shutil.make_archive("/content/leafy-v2-core-results", "zip", str(OUT_ROOT))
+print("\\n=== CORE + CORNELL COMPLETE! READY TO DOWNLOAD ===")
+for d in sorted(OUT_ROOT.glob("6class_*")):
     for jf in ("test.json", "test_tta.json", "test_v2.json", "test_v2_tta.json"):
         fp = d / jf
         if fp.exists():
@@ -355,9 +287,62 @@ for d in sorted(OUT_ROOT.glob("*class_*")):
 
     cells.append(
         _cell(
-            """# Download complete results & best checkpoints BEFORE the Colab runtime expires!
+            """# DOWNLOAD CHECKPOINT 1 IMMEDIATELY (before running masked or 9-class models)!
 from google.colab import files
-files.download("/content/leafy-v2-expanded-results.zip")"""
+files.download("/content/leafy-v2-core-results.zip")"""
+        )
+    )
+
+    cells.append(
+        _cell(
+            """# STAGE C (Optional same/second session) — Cached Adaptive-Masked Ablation & 9-Class Expansion!
+# Masks are cached ONCE to data/v2/masked_cache/ so subsequent masked models load in seconds.
+MANIFEST_9 = Path("experiments/v2/expanded/manifest_9class.csv")
+extra_runs = [
+    (MANIFEST_6, "6class", "resnet18", "masked", 224, 15, 32, False, None, None),
+    (MANIFEST_6, "6class", "efficientnet_b0", "masked", 224, 15, 32, False, None, None),
+    (MANIFEST_9, "9class", "convnext_tiny", "original", 224, 12, 24, True, 5e-5, 5e-4),
+    (MANIFEST_9, "9class", "efficientnet_b0", "original", 224, 12, 32, False, None, None),
+]
+for mf, tag, model, mode, size, epochs, batch, unfreeze, lr, hlr in extra_runs:
+    if not mf.exists():
+        continue
+    dest = OUT_ROOT / f"{tag}_{model}_{mode}"
+    if (dest / "complete.json").exists():
+        continue
+    train_run(Namespace(
+        model=model, manifest=mf, phase2=mode, size=size, batch=batch,
+        epochs=epochs, patience=4, seed=42, lr=lr, head_lr=hlr,
+        weight_decay=0.02 if unfreeze else 0.01, label_smoothing=0.05, scheduler="cosine",
+        samples_per_class=None, rrc=True, unfreeze_all=unfreeze,
+        require_gpu=True, no_amp=False, overwrite=False, tta=False,
+        out_dir=dest, evaluate=False, predict=None,
+    ))
+    train_run(Namespace(
+        model=model, manifest=mf, phase2=mode, size=size, batch=batch,
+        epochs=epochs, patience=4, seed=42, lr=lr, head_lr=hlr,
+        weight_decay=0.02 if unfreeze else 0.01, label_smoothing=0.05, scheduler="cosine",
+        samples_per_class=None, rrc=False, unfreeze_all=unfreeze,
+        require_gpu=True, no_amp=False, overwrite=False, tta=True,
+        out_dir=dest, evaluate=True, predict=None,
+    ))
+    for jf in ("test_tta.json", "test_v2_tta.json"):
+        fp = dest / jf
+        if fp.exists():
+            m = json.loads(fp.read_text())
+            print(f"  [{dest.name}] {jf}: acc={m['accuracy']:.4f} f1={m['macro avg']['f1-score']:.4f} ece={m.get('ece',0):.4f}", flush=True)
+    (dest / "complete.json").write_text(json.dumps({"gpu": torch.cuda.get_device_name(0), "model": model, "mode": mode}))
+    shutil.make_archive("/content/leafy-v2-full-results", "zip", str(OUT_ROOT))
+    torch.cuda.empty_cache()
+print("All masked ablations & 9-class models complete! Download /content/leafy-v2-full-results.zip")"""
+        )
+    )
+
+    cells.append(
+        _cell(
+            """# Download complete results & best checkpoints!
+from google.colab import files
+files.download("/content/leafy-v2-full-results.zip")"""
         )
     )
 
