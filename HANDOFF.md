@@ -8,27 +8,21 @@
 
 Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 checkpoint below is a snapshot from branch creation. Check [main](https://github.com/krishnaagarwal2025-a11y/Leafy/blob/main/HANDOFF.md#cloud-checkpoint) for later automated updates.
 
-### Completed V2 Phase 1 & 3 upgrades (ready for free T4 GPU training)
+### Completed Leafy V2 Tesla T4 GPU Run & Phase 3–5 Artifacts (on `main`)
 
-- **Expanded AppleLeaf9 + PlantVillage dataset ([details](experiments/v2/expanded/README.md)):** Screened 10,608 candidate images against frozen V1 (598) and all 1,821 Cornell Plant Pathology 2020 images using exact pixel SHA-256 + 4-variant dHash (Hamming ≤ 4). Excluded **1,363 Cornell overlaps**, **207 duplicates**, and **44 V1 overlaps** (0 cross-class conflicts).
-  - **`manifest_6class.csv`:** **7,035 clean images** (`train`: **5,411**, frozen V1 `validation`: **90**, frozen V1 `test`: **90**, stratified `val_v2`: **812**, `test_v2`: **812**). PlantVillage studio images blended into `black_rot` (23.3%), `scab` (22.1%), and `rust` (8.5%) alongside `healthy` to reduce studio-background shortcut bias.
-  - **`manifest_9class.csv`:** **8,117 clean images** (adds `brown_spot`: 381, `mosaic`: 367, `grey_spot`: 334; `train`: **6,169**, `val_v2`: **974**, `test_v2`: **974**).
-- **Fixed disease-aware leaf segmentation (`leafy/v2/segment.py`):** Diagnosed the Phase 2 mask bug (legacy HSV mask hit **91.3% of PlantVillage** vs **8.3% of AppleLeaf9** and **0.0% of `powdery_mildew`**). Upgraded to CIELAB studio segmentation + symptom-aware GrabCut (dilation `0.045`, hole fill). On 247 audited train/val photos, **domain gap dropped 80.00 pp → 0.00 pp** and **class gap dropped 96.67 pp → 0.00 pp** (see `experiments/v2/expanded/segmentation_comparison.png`).
-- **Upgraded V2 training, inference & novelty modules:** `leafy/v2/train.py` (`resnet18`, `efficientnet_b0`, `efficientnet_b3`, `convnext_tiny`, cosine LR, AMP, strict `--require-gpu`, logit export, 4-view TTA), `leafy/v2/quality.py` (quality checks, TTA, temperature scaling, ECE/NLL, OOD calibration), `leafy/v2/research_v2.py` (expanded CLIP/FAISS index, upgraded consensus failure detector, Grad-CAM, training curves), `leafy/v2/app_helpers.py`.
-- **Unit tests:** **34/34 passing** (1 skipped for missing local V1 assets).
-- **GPU training status — Stage A + `efficientnet_b3` measured on Tesla T4 ([RESULTS_T4.md](experiments/v2/expanded/RESULTS_T4.md)):**
-  - Core 4 controlled ablation (`5,411` train, `812` `val_v2`, `812` `test_v2`, `90` frozen V1 test, `Tesla T4`, commit `58c1ab1`):
-    - `resnet18 (original)`: V1 test **88.89%** (**90.00%** + TTA, `scab=0.733`), V2 test **96.80%** (**97.29%** + TTA), `179.0s`
-    - **`resnet18 (masked, adaptive!)`**: V1 test **94.44%** (**95.56%** + TTA, `scab=0.897`, `pm=1.000`, `alt=1.000`), V2 test **97.91%** (+ TTA **97.91%**, `scab=0.973`), `1458.1s`
-    - `efficientnet_b0 (original)`: V1 test **91.11%** (**91.11%** + TTA, `scab=0.769`), V2 test **96.67%** (**97.91%** + TTA), `218.2s`
-    - **`efficientnet_b0 (masked, adaptive!)`**: V1 test **91.11%** (**94.44%** + TTA, `scab=0.867`, `pm=1.000`, `alt=1.000`), V2 test **96.80%** (**97.66%** + TTA), `1459.2s`
-  - Stronger backbones:
-    - **`efficientnet_b3 (original, 300px)`**: V1 test **94.44%** (**95.56%** + TTA), V2 test **97.66%** (**98.52%** + TTA, macro-F1 **98.59%**, ECE 0.0478), `1196.6s`
-    - `convnext_tiny (original, 224px)`: reached **99.11% val macro-F1** (`99.02%` val acc, `0.0331` ECE) at epoch 11 before Colab hit max duration at epoch 13 (before ZIP download).
-  - **Latest blocker (`2026-12-24`):** Google Colab's free-tier daily GPU allowance ran out (*"Your daily free of charge resource allowance has run out"*); the strict CUDA check refused CPU fallback. Use either Colab after quota resets OR free Kaggle GPU (**30 hrs/wk T4×2/P100** — see [KAGGLE_FREE_GPU_GUIDE.md](experiments/v2/expanded/KAGGLE_FREE_GPU_GUIDE.md)) to finish the remaining runs and download `leafy-v2-core-results.zip` + `leafy-v2-full-results.zip`.
-  - **Completed locally (on `leafy-v2` only; `main` V1 remains live):**
-    - Upgraded Streamlit `app.py` with non-blocking image quality checks, adaptive disease-aware leaf mask preview, CLIP visual similarity OOD warning (`< 0.62`), and auto-discovery of local V2 checkpoints (`artifacts/v2/expanded_runs/`) with temperature-scaled 4-view TTA.
-    - Generated 4 publication charts under `experiments/v2/expanded/charts/` strictly from verified measured results and added the research-target progress tracker to `results/REPORT.md`.
+- **All branches merged into `main`** (`7a0a801`; `leafy-v2` has 0 unmerged commits). Public Streamlit app (`hosted/streamlit_app.py`) still serves V1 pending user approval to switch to the V2 pair + index.
+- **Complete Kaggle free Tesla T4 run ([RESULTS_T4.md](experiments/v2/expanded/RESULTS_T4.md), `5316.8s`, commit `c14f28f`, zero errors):**
+  - Archives: `leafy-v2-core-results.zip` (`213.19 MB`) and `leafy-v2-full-results.zip` (`390.07 MB`, extracted locally under `artifacts/v2/expanded_runs/`).
+  - **6-class best:** `convnext_tiny` (**96.67%** V1 test+TTA, **98.77%** V2 test+TTA, **81.01%** Cornell full-cov, `false_healthy=34`), `resnet18_masked` (**96.67%** V1 test+TTA, **98.15%** V2 test+TTA, **79.73%** Cornell, **`scab` recall `59.69%`**), `efficientnet_b3` (**94.44%** V1+TTA, **98.52%** V2+TTA, **79.22%** Cornell).
+  - **Adaptive masking external gain on Cornell (`n=1,559`):** `resnet18` `scab` recall **`44.98% → 59.69%` (+14.71 pp)**; `efficientnet_b0` `scab` recall **`25.61% → 46.71%` (+21.10 pp)**.
+  - **Selective pairs:** V2 `orig` pair (`convnext_tiny` + `effnet_b3`): **98.68%** V1 frozen (`84.4%` cov, `66.7%` shared-err recall), **99.59%** V2 test (`89.3%` cov, AURC **`0.0011`**), **96.19%** Cornell (`60.55%` cov, **`85.47%` shared-err recall**, `65.66%` scab accepted acc, `20` fixed / `9` lost). V2 `masked` pair (`b0_m` + `r18_m`): **87.82% → 95.24%** on Cornell (**`72` fixed / `5` lost**, `82.26%` shared-err recall).
+  - **9-class expansion (`n=974` test):** `9class_convnext_tiny_original` (**98.25%**, F1 **98.32%**, `-0.62 pp` on shared 6 classes), `9class_efficientnet_b0_original` (**97.23%** +TTA, F1 **97.40%**).
+- **Phase 3–5 artifacts generated (`experiments/v2/expanded/final_artifacts/` via `leafy.v2.report_artifacts`):**
+  - Temperature scaling (`T=0.62–0.76`) cut `test_v2_tta` ECE **5×–17×** (`0.038–0.053 → 0.003–0.009`), reliability diagrams saved.
+  - Validation-calibrated OOD thresholds (`clip_sim_threshold=0.9233`), 18 Grad-CAM overlays (`convnext_tiny`, `efficientnet_b3`, `resnet18_masked` incl. revised case), confusion matrices (6-class, 9-class, Cornell), risk–coverage curves + AURC, training curves, latency table, and 6-vs-9-class comparison.
+- **Pending user input / approval:**
+  1. Independent mobile camera photographs & non-leaf OOD sample images (if available).
+  2. Approval before switching `hosted/streamlit_app.py` on `main` from V1 to the V2 pair + V2 CLIP/FAISS index.
 
 ### Get the files
 

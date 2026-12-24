@@ -36,11 +36,12 @@ def main():
         "V2 EffNet-B0\norig + TTA\n(5,411 T4)",
         "V2 EffNet-B0\nmask + TTA\n(5,411 T4)",
         "V2 EffNet-B3\norig + TTA\n(5,411 T4)",
+        "V2 ConvNeXt-T\norig + TTA\n(5,411 T4)",
     ]
-    accs = [83.33, 82.22, 81.11, 78.89, 90.00, 95.56, 91.11, 94.44, 95.56]
-    colors = ["#8e9eab", "#8e9eab", "#c97b63", "#c97b63", "#4b8b71", "#176345", "#4b8b71", "#176345", "#0e4d64"]
+    accs = [83.33, 82.22, 81.11, 78.89, 91.11, 96.67, 91.11, 92.22, 94.44, 96.67]
+    colors = ["#8e9eab", "#8e9eab", "#c97b63", "#c97b63", "#4b8b71", "#176345", "#4b8b71", "#176345", "#0e4d64", "#083358"]
 
-    fig, ax = plt.subplots(figsize=(11.5, 4.8))
+    fig, ax = plt.subplots(figsize=(12.6, 4.9))
     bars = ax.bar(range(len(models)), accs, color=colors, width=0.68, edgecolor="white")
     ax.axhline(91.14, color="#b85d19", ls="--", lw=1.4, label="V1 selective app (91.14% @ 87.8% cov)")
     ax.axhline(95.00, color="#2e7d32", ls=":", lw=1.4, label="Project target (95.0%)")
@@ -59,8 +60,8 @@ def main():
 
     # 2. Controlled Stage A ablation: adaptive masking vs original (frozen V1 test + Scab F1).
     labels_ab = ["ResNet-18\nV1 Test Acc", "ResNet-18\nV1 Scab F1", "EffNet-B0\nV1 Test Acc", "EffNet-B0\nV1 Scab F1"]
-    orig_vals = [90.00, 73.3, 91.11, 76.9]
-    mask_vals = [95.56, 89.7, 94.44, 86.7]
+    orig_vals = [91.11, 80.0, 91.11, 76.9]
+    mask_vals = [96.67, 89.7, 92.22, 86.7]
     x = np.arange(len(labels_ab))
     w = 0.35
     fig, ax = plt.subplots(figsize=(8.6, 4.6))
@@ -135,7 +136,40 @@ def main():
     fig.savefig(OUT / "dataset_expansion.png", dpi=160)
     plt.close(fig)
 
-    print(f"Generated 4 charts in {OUT}")
+    # 5. External Cornell Plant Pathology 2020 (n=1,559): Accuracy & Scab Recall (Kaggle Tesla T4 exact results).
+    c_models = [
+        "V1\nResNet-18",
+        "V1\nEffNet-B0",
+        "V2 EffNet-B0\norig",
+        "V2 EffNet-B0\nmasked",
+        "V2 ResNet-18\norig",
+        "V2 ResNet-18\nmasked",
+        "V2 EffNet-B3\norig",
+        "V2 ConvNeXt-T\norig",
+    ]
+    c_acc = [65.11, 72.42, 66.71, 72.03, 77.04, 79.73, 79.22, 81.01]
+    c_scab = [38.06, 45.67, 25.61, 46.71, 44.98, 59.69, 52.94, 54.84]
+    cx = np.arange(len(c_models))
+    fig, ax = plt.subplots(figsize=(11.5, 4.9))
+    b_a = ax.bar(cx - w / 2, c_acc, w, color="#0e4d64", label="Overall Accuracy (n=1,559, 100% cov)")
+    b_s = ax.bar(cx + w / 2, c_scab, w, color="#d97706", label="Scab Recall (n=578)")
+    for grp in (b_a, b_s):
+        for bar in grp:
+            h = bar.get_height()
+            ax.text(bar.get_x() + bar.get_width() / 2, h + 0.8, f"{h:.1f}%", ha="center", va="bottom", fontsize=7.6, fontweight="bold")
+    ax.axhline(76.64, color="#888", ls="--", lw=1.2, label="V1 selective acc (76.64% @ 85.1% cov)")
+    ax.set_xticks(cx)
+    ax.set_xticklabels(c_models, fontsize=8.3)
+    ax.set_ylim(0, 96)
+    ax.set_ylabel("Score (%)")
+    ax.set_title("Untouched External Cornell 2020 (n=1,559) — V1 vs. V2 & Masking Gain on Scab", fontweight="bold")
+    ax.legend(frameon=False, loc="upper left", ncol=3, fontsize=8.4)
+    ax.grid(axis="y", alpha=0.2)
+    fig.tight_layout()
+    fig.savefig(OUT / "cornell_external_comparison.png", dpi=160)
+    plt.close(fig)
+
+    print(f"Generated 5 charts in {OUT}")
 
 
 if __name__ == "__main__":

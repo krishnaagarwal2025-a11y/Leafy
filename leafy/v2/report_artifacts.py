@@ -99,12 +99,12 @@ def _load_cornell_true_labels(audit_csv: Path = Path("results/cornell/audit.csv"
     return [r["label"] for r in records(audit_csv) if r["status"] == "eligible"]
 
 
-def _save_calibration_artifacts(run_dirs: list[Path], out_dir: Path) -> dict:
+def _save_calibration_artifacts(runs_root: Path, run_dirs: list[Path], out_dir: Path) -> dict:
     cal_dir = out_dir / "calibration"
     cal_dir.mkdir(parents=True, exist_ok=True)
     results = {}
     cornell_y_names = _load_cornell_true_labels() if Path("results/cornell/audit.csv").exists() else []
-    cornell_dir = out_dir / "cornell_v2"
+    cornell_dirs = [runs_root / "cornell_v2", runs_root / "cornell_v2_masked"]
 
     for rd in run_dirs:
         val_npz = rd / "val_logits.npz"
@@ -135,13 +135,14 @@ def _save_calibration_artifacts(run_dirs: list[Path], out_dir: Path) -> dict:
                 "calibrated_nll": round(cal_nll, 5),
             }
             if plot_name:
+                short_name = rd.name.replace("6class_", "6c ").replace("9class_", "9c ").replace("_original", " (orig)").replace("_masked", " (mask)")
                 save_reliability_diagram(
-                    raw_bins, raw_ece, f"{rd.name} · {plot_name} (Raw, T=1.00)", cal_dir / f"{rd.name}_{key}_raw.png"
+                    raw_bins, raw_ece, f"{short_name} · {plot_name} (Raw, T=1.00)", cal_dir / f"{rd.name}_{key}_raw.png"
                 )
                 save_reliability_diagram(
                     cal_bins,
                     cal_ece,
-                    f"{rd.name} · {plot_name} (Calibrated, T={temp:.2f})",
+                    f"{short_name} · {plot_name} (Cal, T={temp:.2f})",
                     cal_dir / f"{rd.name}_{key}_calibrated.png",
                 )
 
@@ -157,8 +158,8 @@ def _save_calibration_artifacts(run_dirs: list[Path], out_dir: Path) -> dict:
                 dd = np.load(fp, allow_pickle=False)
                 _eval_split(key, dd["logits"], dd["targets"], plot_name=pretty if key in ("test_v2_tta", "test_v2", "test_v1") else None)
 
-        c_npz = cornell_dir / f"cornell_{rd.name}.npz"
-        if c_npz.exists() and cornell_y_names:
+        c_npz = next((cd_p / f"cornell_{rd.name}.npz" for cd_p in cornell_dirs if (cd_p / f"cornell_{rd.name}.npz").exists()), None)
+        if c_npz is not None and cornell_y_names:
             cd = np.load(c_npz, allow_pickle=False)
             c_tg = np.array([lbl_idx[y] for y in cornell_y_names], dtype=np.int64)
             _eval_split("cornell_1559", cd["logits"], c_tg, plot_name="Cornell 1,559")
@@ -191,7 +192,7 @@ def _save_ood_calibration(runs_root: Path, out_dir: Path) -> dict:
     return out
 
 
-def _save_confusion_matrices(run_dirs: list[Path], out_dir: Path) -> None:
+def _save_confusion_matrices(runs_root: Path, run_dirs: list[Path], out_dir: Path) -> None:
     cm_dir = out_dir / "confusion_matrices"
     cm_dir.mkdir(parents=True, exist_ok=True)
     for rd in run_dirs:
@@ -212,8 +213,9 @@ def _save_confusion_matrices(run_dirs: list[Path], out_dir: Path) -> None:
                 )
                 break
 
-    c_json = out_dir / "cornell_v2/cornell_v2_metrics.json"
-    if c_json.exists():
+    for c_json in (runs_root / "cornell_v2/cornell_v2_metrics.json", runs_root / "cornell_v2_masked/cornell_v2_metrics.json"):
+        if not c_json.exists():
+            continue
         cm_all = json.loads(c_json.read_text(encoding="utf-8"))
         for name, info in cm_all.items():
             if "confusion_matrix" not in info:
@@ -408,9 +410,9 @@ def build_all_artifacts(runs_root: Path, out_dir: Path, raw_root: Path = Path("d
     if runs_9:
         generate_training_curves(runs_9, out_dir / "training_curves_9class.png")
 
-    cal = _save_calibration_artifacts(run_dirs, out_dir)
+    cal = _save_calibration_artifacts(runs_root, run_dirs, out_dir)
     ood = _save_ood_calibration(runs_root, out_dir)
-    _save_confusion_matrices(run_dirs, out_dir)
+    _save_confusion_matrices(runs_root, run_dirs, out_dir)
     rc = _save_risk_coverage(runs_root, out_dir)
     latency, six_v_nine = _save_latency_and_6v9(run_dirs, out_dir)
     gc = _save_gradcam_gallery(runs_root, out_dir, raw_root=raw_root)

@@ -1,0 +1,114 @@
+{
+  "6class_convnext_tiny_original": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.98768,
+    "outside_shared6_errors": 0,
+    "per_class_recall": {
+      "healthy": 1.0,
+      "black_rot": 0.9867,
+      "rust": 0.9867,
+      "scab": 0.9867,
+      "powdery_mildew": 0.98,
+      "alternaria_leaf_spot": 0.9839
+    }
+  },
+  "6class_efficientnet_b0_masked": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.97167,
+    "outside_shared6_errors": 0,
+    "per_class_recall": {
+      "healthy": 0.9867,
+      "black_rot": 0.9667,
+      "rust": 0.96,
+      "scab": 0.9667,
+      "powdery_mildew": 0.98,
+      "alternaria_leaf_spot": 0.9677
+    }
+  },
+  "6class_efficientnet_b0_original": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.97906,
+    "outside_shared6_errors": 0,
+    "per_class_recall": {
+      "healthy": 0.9933,
+      "black_rot": 0.9933,
+      "rust": 0.9733,
+      "scab": 0.9533,
+      "powdery_mildew": 0.9867,
+      "alternaria_leaf_spot": 0.9677
+    }
+  },
+  "6class_efficientnet_b3_original": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.98522,
+    "outside_shared6_errors": 0,
+    "per_class_recall": {
+      "healthy": 0.9933,
+      "black_rot": 0.9933,
+      "rust": 0.98,
+      "scab": 0.9733,
+      "powdery_mildew": 0.9867,
+      "alternaria_leaf_spot": 0.9839
+    }
+  },
+  "6class_resnet18_masked": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.98153,
+    "outside_shared6_errors": 0,
+    "per_class_recall": {
+      "healthy": 0.9933,
+      "black_rot": 0.9867,
+      "rust": 0.96,
+      "scab": 0.9667,
+      "powdery_mildew": 0.9933,
+      "alternaria_leaf_spot": 1.0
+    }
+  },
+  "6class_resnet18_original": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.97537,
+    "outside_shared6_errors": 0,
+    "per_class_recall": {
+      "healthy": 0.9933,
+      "black_rot": 0.9867,
+      "rust": 0.9533,
+      "scab": 0.9533,
+      "powdery_mildew": 0.9867,
+      "alternaria_leaf_spot": 0.9839
+    }
+  },
+  "9class_convnext_tiny_original": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.98153,
+    "outside_shared6_errors": 3,
+    "per_class_recall": {
+      "healthy": 0.9867,
+      "black_rot": 0.9867,
+      "rust": 0.9867,
+      "scab": 0.9733,
+      "powdery_mildew": 0.98,
+      "alternaria_leaf_spot": 0.9677
+    }
+  },
+  "9class_efficientnet_b0_original": {
+    "source_csv": "test_v2_tta.csv",
+    "shared6_n": 812,
+    "shared6_accuracy": 0.96798,
+    "outside_shared6_errors": 3,
+    "per_class_recall": {
+      "healthy": 0.9867,
+      "black_rot": 0.98,
+      "rust": 0.9533,
+      "scab": 0.96,
+      "powdery_mildew": 0.98,
+      "alternaria_leaf_spot": 0.9194
+    }
+  }
+}

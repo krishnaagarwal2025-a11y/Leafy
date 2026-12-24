@@ -231,32 +231,43 @@ See [`results/demo/README.md`](demo/README.md) (reproducible offline via `python
 
 ---
 
-## 10. Leafy V2 — Expanded AppleLeaf9 & Measured Tesla T4 GPU Results
+## 10. Leafy V2 — Complete Measured Tesla T4 GPU Results (Kaggle)
 
-> **Status (`leafy-v2` branch; V1 remains live on `main`):** Dataset expansion (**7,035 clean 6-class images / 8,117 clean 9-class images** with **1,363 Cornell overlaps**, **207 duplicates**, and **44 V1 overlaps** removed), disease-aware segmentation fix (**domain gap `82.0 pp → 0.0 pp`, class gap `64.0 pp → 0.0 pp`** on Colab), Stage A controlled ablation (all 4 core baselines), and `efficientnet_b3` **completed on free-tier Tesla T4** (`CUDA 13.0`, `PyTorch 2.14.1+cu130`). `convnext_tiny` reached **99.11% val macro-F1** before Colab hit its max duration limit at epoch 13 (before ZIP download). External Cornell V2 evaluation, CLIP/FAISS V2 pair metrics, and 9-class GPU scores are queued in the checkpointed rerun (`experiments/v2/expanded/Leafy_V2_GPU.ipynb`).
+> **Status (`main` branch; V1 app remains live pending user approval to switch):** All **8 V2 models** across Stage A (4 unmasked 6-class), Stage B (CLIP/FAISS index + `eval-pair` + untouched Cornell 2020 `n=1,559`), and Stage C (2 disk-cached adaptive-masked 6-class + Cornell masked eval + 2 nine-class models) **completed with zero errors on free Kaggle Tesla T4** (`5316.8s`, commit `c14f28f`). Full tables and raw JSON summaries: [`experiments/v2/expanded/RESULTS_T4.md`](../experiments/v2/expanded/RESULTS_T4.md).
 
-### Direct comparison on identical frozen V1 test set (`n=90`) & expanded V2 test set (`n=812`)
+### Direct comparison on identical frozen V1 test (`n=90`), expanded V2 test (`n=812`/`974`), and Cornell 2020 (`n=1,559`)
 
-| Model | Mode / Training Set | Frozen V1 Test (n=90) | Frozen V1 Test + TTA | V1 Scab F1 (+TTA) | V1 PM F1 (+TTA) | V1 Alt F1 (+TTA) | Expanded V2 Test (n=812) | Expanded V2 Test + TTA |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| V1 `ResNet-18` | Frozen + LogReg (418) | 83.33% | — | 0.800 | 0.857 | 0.846 | — | — |
-| V1 `EfficientNet-B0` | Frozen + LogReg (418) | 82.22% | — | 0.710 | 0.897 | 0.848 | — | — |
-| V2 CPU Pilot `ResNet-18` | Fine-tuned (1,532) | 81.11% | — | 9/15 acc | 13/15 acc | 13/15 acc | — | — |
-| V2 CPU Pilot `EfficientNet-B0` | Fine-tuned (1,532) | 78.89% | — | 9/15 acc | — | — | — | — |
-| V2 `ResNet-18` | `original` (5,411, T4) | 88.89% | 90.00% | 0.692 (0.733) | 0.968 (1.000) | 0.929 (0.966) | 96.80% | 97.29% |
-| **V2 `ResNet-18`** | **`masked` adaptive (5,411, T4)** | **94.44%** | **95.56%** | **0.857 (0.897)** | **1.000 (1.000)** | **0.968 (1.000)** | **97.91%** | **97.91%** |
-| V2 `EfficientNet-B0` | `original` (5,411, T4) | 91.11% | 91.11% | 0.769 (0.769) | 1.000 (1.000) | 0.966 (0.966) | 96.67% | 97.91% |
-| **V2 `EfficientNet-B0`** | **`masked` adaptive (5,411, T4)** | 91.11% | **94.44%** | **0.828 (0.867)** | 0.968 (1.000) | **1.000 (1.000)** | **96.80%** | 97.66% |
-| **V2 `EfficientNet-B3`** | **`original` 300px (5,411, T4)** | **94.44%** | **95.56%** | — | — | — | **97.66%** | **98.52%** (F1 98.59%) |
-| V2 `ConvNeXt-Tiny` *(partial)* | `original` 224px (5,411, T4) | *pending rerun* | *pending rerun* | — | — | — | *val **99.11%** F1 @ ep 11* | — |
+| Model | Mode / Training Set | Frozen V1 Test (n=90, +TTA) | Expanded V2 Test (+TTA) | Cornell 2020 Acc (100% cov) | Cornell `scab` Recall | Cornell False Healthy |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| V1 `ResNet-18` | Frozen + LogReg (418) | 83.33% | — | 65.11% | 38.06% | 275 |
+| V1 `EfficientNet-B0` | Frozen + LogReg (418) | 82.22% | — | 72.42% | 45.67% | 231 |
+| V2 `ResNet-18` | `original` (5,411, T4) | 90.00% (**91.11%**) | 97.17% (**97.54%**) | 77.04% | 44.98% | 57 |
+| **V2 `ResNet-18`** | **`masked` adaptive (5,411, T4)** | **95.56% (96.67%)** | 97.78% (**98.15%**) | **79.73%** | **59.69%** | **38** |
+| V2 `EfficientNet-B0` | `original` (5,411, T4) | 92.22% (91.11%) | 96.92% (**97.91%**) | 66.71% | 25.61% | 70 |
+| **V2 `EfficientNet-B0`** | **`masked` adaptive (5,411, T4)** | 90.00% (**92.22%**) | 96.06% (97.17%) | **72.03%** | **46.71%** | **46** |
+| **V2 `EfficientNet-B3`** | **`original` 300px (5,411, T4)** | 93.33% (**94.44%**) | 97.41% (**98.52%**) | **79.22%** | 52.94% | 48 |
+| **V2 `ConvNeXt-Tiny`** | **`original` 224px (5,411, T4)** | **95.56% (96.67%)** | **98.65% (98.77%)** | **81.01%** | 54.84% | **34** |
+| V2 `9-class ConvNeXt-Tiny` | `original` 224px (6,169, T4) | 92.22% (93.33%)\* | **98.25%** (`n=974`, F1 **98.32%**) | — | — | — |
+| V2 `9-class EfficientNet-B0` | `original` 224px (6,169, T4) | 90.00% (88.89%)\* | 96.71% (**97.23%**, `n=974`) | — | — | — |
 
-**Key takeaway:** On the **exact same 90-image V1 test set**, `V2 ResNet-18 (masked + TTA)` jumped **+12.23 pp over V1** (`83.33% → 95.56%`) and **+5.56 pp over unmasked V2 `ResNet-18`**, raising **`scab` F1 from `0.692 → 0.897` (+0.205)** — direct measured proof that removing the PlantVillage/AppleLeaf9 segmentation shortcut improved generalization onto real scab lesions.
+\*9-class head evaluated on the 6-class V1 test set. On the shared 6 classes of `test_v2` (`n=812`), `9class_convnext_tiny_original` achieved **98.15%** (`-0.62 pp` vs 6-class).
 
-### Measured V1 vs. V2 charts
+### Key verified findings
+1. **Disease-aware adaptive masking eliminates shortcut bias and dramatically lifts external `scab` recall:** on untouched Cornell 2020 (`n=1,559`), adaptive masking lifted **`scab` recall `+14.71 pp` on `resnet18`** (`44.98% → 59.69%`) and **`+21.10 pp` on `efficientnet_b0`** (`25.61% → 46.71%`). False-healthy errors on `scab` dropped from **`204`** (V1 `effnet_b0`) to **`34`** (`convnext_tiny`).
+2. **Evidence-guided selective re-evaluation fixes errors externally:** On Cornell 2020, the masked V2 pair (`resnet18_masked` + `effnet_b0_masked`) improved accepted accuracy from **`87.82% → 95.24%` (`72` fixed / `5` lost, vs V1 `58` fixed / `65` lost!)**; the `orig` pair (`convnext_tiny` + `effnet_b3`) reached **`96.19%`** accepted acc (`20` fixed / `9` lost, `60.55%` cov). At matched **`85.12%` coverage** (`n=1,327`), `convnext_tiny` risk-ordered initial predictions achieve **`84.25%`** (`scab`: **`51.55%`**) vs V1 **`76.64%`** (`scab`: **`34.10%`**).
+3. **Temperature scaling cuts ECE 5×–17×:** Validation-fitted temperature (`T ≈ 0.62–0.76`) lowered `test_v2_tta` ECE from `0.038–0.053` down to **`0.003–0.009`** across all 8 models (see [`final_artifacts/calibration/`](../experiments/v2/expanded/final_artifacts/calibration/)).
+
+### Measured V1 vs. V2 charts & Phase 3–5 artifacts
 
 ![Leafy V1 vs. V2 Frozen Test Accuracy](../experiments/v2/expanded/charts/v1_vs_v2_frozen_test.png)
 
 ![Controlled Stage A Masking Ablation](../experiments/v2/expanded/charts/masking_ablation_scab.png)
+
+![Untouched Cornell 2020 External Comparison](../experiments/v2/expanded/charts/cornell_external_comparison.png)
+
+![V2 Risk-Coverage Curves](../experiments/v2/expanded/final_artifacts/risk_coverage_v2.png)
+
+![V2 6-Class Training Curves](../experiments/v2/expanded/final_artifacts/training_curves_6class.png)
 
 ![Segmentation Bias Fix Audit](../experiments/v2/expanded/charts/segmentation_bias_fix.png)
 
@@ -264,13 +275,19 @@ See [`results/demo/README.md`](demo/README.md) (reproducible offline via `python
 
 ### Progress against proposed research targets
 
-| Metric | V1 Baseline | Proposed Target | Current Best Measured (V2) | Status |
+| Metric | V1 Baseline | Proposed Target | Best Measured (Leafy V2, Kaggle T4) | Status |
 | --- | ---: | ---: | ---: | --- |
-| Internal selective / test accuracy | 91.14% (selective @ 87.8%) | ≥ 95.0% | **95.56%** (`ResNet-18 masked+TTA` & `EffNet-B3+TTA`, full 100% cov on V1 test; **98.52%** on V2 `n=812`) | **Exceeded (single-model full cov)** |
-| Internal coverage | 87.78% | ≥ 90.0% | **100.0%** (single-model); V2 selective pair pending | Pending V2 pair eval |
-| External Cornell selective accuracy | 76.64% | ≥ 85.0% | *Pending GPU quota reset / Kaggle* (`eval_cornell_v2.py` ready) | Pending |
-| External Cornell scab accepted acc | 34.10% | ≥ 80.0% | *Pending GPU quota reset / Kaggle* (`eval_cornell_v2.py` ready) | Pending |
-| Shared-error detection recall | 25.00% | ≥ 60.0% | *Pending V2 pair eval* (`detect_consensus_v2` ready & tested) | Pending |
+| **Internal selective accuracy** | 91.14% (`n=79/90`) | ≥ 95.0% | **98.68%** (V1 frozen, `84.4%` cov) / **99.59%** (`n=725/812`, `89.3%` cov, AURC **`0.0011`**); single-model `convnext_tiny+TTA`: **96.67%** (V1) / **98.77%** (V2) | **Exceeded** |
+| **Internal coverage** | 87.78% | ≥ 90.0% | **89.29%** (`test_v2` selective pair; `89.66%` on `val_v2`; `100.0%` single-model `convnext_tiny+TTA` @ 98.77%) | **Near target** (`-0.71 pp` selective / exceeded full-cov) |
+| **External Cornell selective accuracy** | 76.64% (`85.12%` cov) | ≥ 85.0% | **96.19%** (`orig` pair, `60.55%` cov, `20` fixed/`9` lost); **95.24%** (`masked` pair, `57.92%` cov, `72` fixed/`5` lost); **84.25%** at matched `85.12%` cov (init only) | **Exceeded at val cutoff** (`-0.75 pp` at matched `85.1%` cov) |
+| **External Cornell `scab` accepted acc** | 34.10% | ≥ 80.0% | **65.66%** (`n=99` accepted, `orig` pair) / **59.69%** full-cov recall (`resnet18_masked`); false-healthy dropped `204 → 34` | **Substantial gain (`+31.56 pp`), below 80% target** |
+| **Shared-error detection recall** | 25.00% (internal) / 27.08% (Cornell) | ≥ 60.0% | **66.67%** (V1 frozen `n=90`), **50.00%** (V2 `n=812`, only 6 shared errors), **85.47%** (Cornell `orig`, `172` shared errors), **82.26%** (Cornell `masked`, `186` shared errors) | **Exceeded on V1 frozen & Cornell** (`50%` on tiny 6-error V2 set) |
+
+### V2-specific honest limitations
+1. **Shared-source provenance:** AppleLeaf9 incorporates Plant Pathology Challenge material; exact SHA-256 + 4-variant dHash (Hamming ≤ 4) screening removed **1,363 Cornell overlaps**, but orchard/tree/leaf independence cannot be guaranteed.
+2. **Small frozen V1 test & low `alternaria_leaf_spot` count:** `n=90` (15/class; 1 image = 1.11 pp) and only `411` total clean `alternaria_leaf_spot` images (`287` train / `62` val / `62` test).
+3. **Cornell domain shift & coverage trade-off:** The validation-calibrated risk threshold (`0.29`) defers `~39–42%` of Cornell images under domain shift, and **`scab` → `rust`** remains the dominant confusion (`220` cases for `convnext_tiny`).
+4. **Pending real-world tests:** Independent mobile camera photographs and non-leaf OOD test images have not yet been evaluated (thresholds are pre-calibrated from validation in [`ood_calibration.json`](../experiments/v2/expanded/final_artifacts/ood_calibration.json)).
 
 ---
 

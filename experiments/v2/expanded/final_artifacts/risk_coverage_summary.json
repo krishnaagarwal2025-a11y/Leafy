@@ -1,0 +1,23 @@
+{
+  "V2 Expanded Test": {
+    "n": 812,
+    "aurc_risk_ordering": 0.00105,
+    "operating_coverage": 0.89286,
+    "operating_accuracy": 0.99586,
+    "operating_error_rate": 0.00414
+  },
+  "V1 Frozen Test (n=90)": {
+    "n": 90,
+    "aurc_risk_ordering": 0.00868,
+    "operating_coverage": 0.84444,
+    "operating_accuracy": 0.98684,
+    "operating_error_rate": 0.01316
+  },
+  "Cornell 2020 (n=1,559)": {
+    "n": 1559,
+    "aurc_risk_ordering": 0.05441,
+    "operating_coverage": 0.60552,
+    "operating_accuracy": 0.96186,
+    "operating_error_rate": 0.03814
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "case": "revised",
+    "path": "healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg",
+    "model": "convnext_tiny",
+    "prediction": "rust",
+    "confidence": 0.5068269968032837,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\revised_convnext_tiny.png"
+  },
+  {
+    "case": "revised",
+    "path": "healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg",
+    "model": "efficientnet_b3",
+    "prediction": "healthy",
+    "confidence": 0.5535138845443726,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\revised_efficientnet_b3.png"
+  },
+  {
+    "case": "revised",
+    "path": "healthy/56b52de779041eeb4fc4e5251efeb5c2968eb0a9.jpg",
+    "model": "resnet18",
+    "prediction": "healthy",
+    "confidence": 0.6606464385986328,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\revised_resnet18.png"
+  },
+  {
+    "case": "deferred",
+    "path": "alternaria_leaf_spot/01be04aaa10fc497b80d6bda18be01009f985242.jpg",
+    "model": "convnext_tiny",
+    "prediction": "scab",
+    "confidence": 0.5363805294036865,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\deferred_convnext_tiny.png"
+  },
+  {
+    "case": "deferred",
+    "path": "alternaria_leaf_spot/01be04aaa10fc497b80d6bda18be01009f985242.jpg",
+    "model": "efficientnet_b3",
+    "prediction": "alternaria_leaf_spot",
+    "confidence": 0.4311738610267639,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\deferred_efficientnet_b3.png"
+  },
+  {
+    "case": "deferred",
+    "path": "alternaria_leaf_spot/01be04aaa10fc497b80d6bda18be01009f985242.jpg",
+    "model": "resnet18",
+    "prediction": "scab",
+    "confidence": 0.33917099237442017,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\deferred_resnet18.png"
+  },
+  {
+    "case": "scab_correct",
+    "path": "scab/22a7d994869c52a0a2eae0b372d18c58d74e54c7.jpg",
+    "model": "convnext_tiny",
+    "prediction": "scab",
+    "confidence": 0.9635074734687805,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\scab_correct_convnext_tiny.png"
+  },
+  {
+    "case": "scab_correct",
+    "path": "scab/22a7d994869c52a0a2eae0b372d18c58d74e54c7.jpg",
+    "model": "efficientnet_b3",
+    "prediction": "scab",
+    "confidence": 0.8664906024932861,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\scab_correct_efficientnet_b3.png"
+  },
+  {
+    "case": "scab_correct",
+    "path": "scab/22a7d994869c52a0a2eae0b372d18c58d74e54c7.jpg",
+    "model": "resnet18",
+    "prediction": "scab",
+    "confidence": 0.8150413632392883,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\scab_correct_resnet18.png"
+  },
+  {
+    "case": "powdery_correct",
+    "path": "powdery_mildew/9efd8666e637203e52fd9678c7b567d2ffbdcd2a.jpg",
+    "model": "convnext_tiny",
+    "prediction": "powdery_mildew",
+    "confidence": 0.964599072933197,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\powdery_correct_convnext_tiny.png"
+  },
+  {
+    "case": "powdery_correct",
+    "path": "powdery_mildew/9efd8666e637203e52fd9678c7b567d2ffbdcd2a.jpg",
+    "model": "efficientnet_b3",
+    "prediction": "powdery_mildew",
+    "confidence": 0.9667584896087646,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\powdery_correct_efficientnet_b3.png"
+  },
+  {
+    "case": "powdery_correct",
+    "path": "powdery_mildew/9efd8666e637203e52fd9678c7b567d2ffbdcd2a.jpg",
+    "model": "resnet18",
+    "prediction": "powdery_mildew",
+    "confidence": 0.8984687328338623,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\powdery_correct_resnet18.png"
+  },
+  {
+    "case": "alternaria_correct",
+    "path": "alternaria_leaf_spot/f70266b2338798e690066821d77bec68af328e24.jpg",
+    "model": "convnext_tiny",
+    "prediction": "alternaria_leaf_spot",
+    "confidence": 0.9572181701660156,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\alternaria_correct_convnext_tiny.png"
+  },
+  {
+    "case": "alternaria_correct",
+    "path": "alternaria_leaf_spot/f70266b2338798e690066821d77bec68af328e24.jpg",
+    "model": "efficientnet_b3",
+    "prediction": "alternaria_leaf_spot",
+    "confidence": 0.9846253395080566,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\alternaria_correct_efficientnet_b3.png"
+  },
+  {
+    "case": "alternaria_correct",
+    "path": "alternaria_leaf_spot/f70266b2338798e690066821d77bec68af328e24.jpg",
+    "model": "resnet18",
+    "prediction": "alternaria_leaf_spot",
+    "confidence": 0.8935739994049072,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\alternaria_correct_resnet18.png"
+  },
+  {
+    "case": "correct_healthy",
+    "path": "healthy/fe0c9ae27e341494f939f4808c6728d7fe2dfe6b.jpg",
+    "model": "convnext_tiny",
+    "prediction": "healthy",
+    "confidence": 0.9587600827217102,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\correct_healthy_convnext_tiny.png"
+  },
+  {
+    "case": "correct_healthy",
+    "path": "healthy/fe0c9ae27e341494f939f4808c6728d7fe2dfe6b.jpg",
+    "model": "efficientnet_b3",
+    "prediction": "healthy",
+    "confidence": 0.9382872581481934,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\correct_healthy_efficientnet_b3.png"
+  },
+  {
+    "case": "correct_healthy",
+    "path": "healthy/fe0c9ae27e341494f939f4808c6728d7fe2dfe6b.jpg",
+    "model": "resnet18",
+    "prediction": "healthy",
+    "confidence": 0.9626109004020691,
+    "out": "experiments\\v2\\expanded\\final_artifacts\\gradcam\\correct_healthy_resnet18.png"
+  }
+]

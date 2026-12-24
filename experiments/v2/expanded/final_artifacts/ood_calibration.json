@@ -1,0 +1,58 @@
+{
+  "clip_only": {
+    "clip_sim_threshold": 0.9232649672031402,
+    "clip_sim_p05": 0.933667317032814,
+    "clip_sim_median": 0.9649388194084167,
+    "quantile": 0.02
+  },
+  "by_model": {
+    "6class_convnext_tiny_original": {
+      "clip_sim_threshold": 0.9232649672031402,
+      "clip_sim_p05": 0.933667317032814,
+      "clip_sim_median": 0.9649388194084167,
+      "quantile": 0.02,
+      "msp_threshold": 0.9052196718805344,
+      "energy_threshold": -3.566797582857927
+    },
+    "6class_efficientnet_b0_masked": {
+      "clip_sim_threshold": 0.9232649672031402,
+      "clip_sim_p05": 0.933667317032814,
+      "clip_sim_median": 0.9649388194084167,
+      "quantile": 0.02,
+      "msp_threshold": 0.4883008557582282,
+      "energy_threshold": -2.1305073375730514
+    },
+    "6class_efficientnet_b0_original": {
+      "clip_sim_threshold": 0.9232649672031402,
+      "clip_sim_p05": 0.933667317032814,
+      "clip_sim_median": 0.9649388194084167,
+      "quantile": 0.02,
+      "msp_threshold": 0.5734770476430284,
+      "energy_threshold": -2.25132940619854
+    },
+    "6class_efficientnet_b3_original": {
+      "clip_sim_threshold": 0.9232649672031402,
+      "clip_sim_p05": 0.933667317032814,
+      "clip_sim_median": 0.9649388194084167,
+      "quantile": 0.02,
+      "msp_threshold": 0.5866413057678561,
+      "energy_threshold": -2.4075661777356294
+    },
+    "6class_resnet18_masked": {
+      "clip_sim_threshold": 0.9232649672031402,
+      "clip_sim_p05": 0.933667317032814,
+      "clip_sim_median": 0.9649388194084167,
+      "quantile": 0.02,
+      "msp_threshold": 0.49721504719944304,
+      "energy_threshold": -2.669812614845709
+    },
+    "6class_resnet18_original": {
+      "clip_sim_threshold": 0.9232649672031402,
+      "clip_sim_p05": 0.933667317032814,
+      "clip_sim_median": 0.9649388194084167,
+      "quantile": 0.02,
+      "msp_threshold": 0.5181668044586064,
+      "energy_threshold": -2.7172051539564532
+    }
+  }
+}

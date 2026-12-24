@@ -227,7 +227,7 @@ def save_reliability_diagram(bins: list[dict], ece: float, title: str, out_path:
     ax.set_ylim(0, 1)
     ax.set_xlabel("Predicted confidence")
     ax.set_ylabel("Empirical accuracy")
-    ax.set_title(f"{title}\nECE = {ece:.4f}")
+    ax.set_title(f"{title}\nECE = {ece:.4f}", fontsize=9.5)
     ax.legend(loc="upper left", frameon=False)
     ax.grid(alpha=0.2)
     out_path.parent.mkdir(parents=True, exist_ok=True)
