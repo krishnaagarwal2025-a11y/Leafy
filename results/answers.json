@@ -186,6 +186,17 @@
     },
     "rationale": "The leaf shows several small, circular, reddish-brown spots with slightly darker margins characteristic of frogeye leaf spot caused by black rot."
   },
+  "162790efb9c866f882f57d8ef8d054cd4bbd6ffb393cfa335ef7e4c3bb9e842b": {
+    "scores": {
+      "healthy": 0.9,
+      "black_rot": 0.04,
+      "rust": 0.01,
+      "scab": 0.02,
+      "powdery_mildew": 0.01,
+      "alternaria_leaf_spot": 0.02
+    },
+    "rationale": "The leaf is overwhelmingly green and vibrant with only a single tiny, minor brown spot near the tip."
+  },
   "16a6f0d0548c82daa14b7f414bc160280098c135bf0aa43f8c65633cefc233d8": {
     "rationale": "The leaves exhibit a distinct white, powdery coating on the upper surfaces, which is the primary symptom of powdery mildew infection.",
     "scores": {

@@ -29,6 +29,12 @@
     "phase": "initial",
     "seconds": 21.631713
   },
+  "162790efb9c866f882f57d8ef8d054cd4bbd6ffb393cfa335ef7e4c3bb9e842b": {
+    "model": "gemini-helium",
+    "path": "black_rot/23a40c9e340623b53ffce987e6b30c4cf3b2f806.jpg",
+    "phase": "initial",
+    "seconds": 77.447603
+  },
   "1c608332f028dfff1f36393d45f26f07334d8c86dd5d91cad308aa39af225bf2": {
     "model": "qwen/qwen3.8-27b",
     "path": "scab/5ccf89bc47f7def0795df319fde0995427bbd8f0.jpg",
