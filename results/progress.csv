@@ -49,7 +49,7 @@ black_rot/7e711a9de7e816a1055d5f1c95305a1f1c9b5eda.jpg,validation,black_rot,blac
 black_rot/3a936fa9c81a3eb2503a0bdf0f9c4748366a1bc5.jpg,validation,black_rot,black_rot,rust
 black_rot/4cac73f3dc649366965dad0093fde103a7afaaf4.jpg,validation,black_rot,black_rot,black_rot
 black_rot/3b73185659c88197c004d85b27b981963f61dca9.jpg,validation,black_rot,black_rot,black_rot
-black_rot/311a1ed193b3b4ab9eea383f2e7c8876566f381b.jpg,validation,black_rot,,black_rot
+black_rot/311a1ed193b3b4ab9eea383f2e7c8876566f381b.jpg,validation,black_rot,black_rot,black_rot
 black_rot/ae84775289f90eaaa5240533a45baf0650182ba1.jpg,validation,black_rot,,scab
 black_rot/d75e680318604b0dca278c6836d288335219f37e.jpg,validation,black_rot,,scab
 black_rot/5dc2fa4a7f4136850b224fa7f2177ae03d5ead73.jpg,validation,black_rot,,rust
@@ -64,7 +64,7 @@ rust/59e552fb01bfdbd87a30e05ac18f23bcbaba30a0.jpg,test,rust,rust,rust
 rust/479d6913049d26ef85ab24887931c85595faba44.jpg,test,rust,rust,rust
 rust/a74d8e8397e7e52fbfd012769bc2b1b8ce341def.jpg,test,rust,rust,rust
 rust/d15a5763b1b8d204cfe2c524293ef7e53d7396ff.jpg,test,rust,rust,healthy
-rust/dbe25c0a208127fb4b7f7a529e4d658c9baefbd0.jpg,test,rust,,rust
+rust/dbe25c0a208127fb4b7f7a529e4d658c9baefbd0.jpg,test,rust,rust,rust
 rust/3487cff77f8272c13ac101bf0381e4c6e1fcee5a.jpg,test,rust,,black_rot
 rust/041d6591327c9c7205b5864a652eadecadac11e5.jpg,test,rust,,rust
 rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg,test,rust,,rust
@@ -79,7 +79,7 @@ rust/9611af4c8a1acf68ab21c2114e2f935e54e4c9dc.jpg,validation,rust,rust,rust
 rust/4ff1962423cdd3f2f7b74d955f0a647b8c0a9c0e.jpg,validation,rust,rust,rust
 rust/ddf039baaee60e3ca951c77716a391dd15dec63e.jpg,validation,rust,rust,rust
 rust/90f189ea06b96f645dc9227df4fdbd5c90cc89cd.jpg,validation,rust,rust,black_rot
-rust/d2a480a1d8d5cffd171430d48121400f14479a1f.jpg,validation,rust,,black_rot
+rust/d2a480a1d8d5cffd171430d48121400f14479a1f.jpg,validation,rust,rust,black_rot
 rust/141f7309ab681294e3c4faaf1b34b673edad5f94.jpg,validation,rust,,rust
 rust/40195d16c128e6a044d79efa496ccf3f0cb579e6.jpg,validation,rust,,rust
 rust/26b9e6b533b626bf1f1a5b4bf272af3006934d55.jpg,validation,rust,,rust
@@ -94,7 +94,7 @@ scab/faf69bfe6de4e76f1b9532c20c497756a523b138.jpg,test,scab,healthy,powdery_mild
 scab/e21b9815781b29e42ef519e4dac0035928484f15.jpg,test,scab,scab,scab
 scab/3a2b60eb7527fae891cd4fbd6c70a9b77eff2876.jpg,test,scab,healthy,rust
 scab/a1f2dddcc066edd8372d87c389d31017553029b9.jpg,test,scab,black_rot,rust
-scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg,test,scab,,scab
+scab/a9735652d8b0d5621cdbe4d0c3273bbec519ad90.jpg,test,scab,scab,scab
 scab/0b784e09126712cdc450fa7d53226b09a2605adf.jpg,test,scab,,healthy
 scab/4569c92c21596e397f2c5afac5517c143358492a.jpg,test,scab,,scab
 scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg,test,scab,,healthy
@@ -109,7 +109,7 @@ scab/a039534e9ba7286131abc6b1a67daf128a67aae7.jpg,validation,scab,scab,scab
 scab/265fc5c56197527d49ea15939f8b9c170d0165dc.jpg,validation,scab,black_rot,black_rot
 scab/eb101e2f7b400ca7f02855e7de7591ccdf229a6b.jpg,validation,scab,healthy,healthy
 scab/79bf15b0f2af796bdbf5ab6b07425e28a55b8f20.jpg,validation,scab,healthy,powdery_mildew
-scab/673f736c08652db79477612923778cc7075de095.jpg,validation,scab,,black_rot
+scab/673f736c08652db79477612923778cc7075de095.jpg,validation,scab,scab,black_rot
 scab/a17daed0d54dfdf59c471549370731931339cde2.jpg,validation,scab,,scab
 scab/b8e97f89f27f5fc7cb69bc252eeee9915cd03090.jpg,validation,scab,,black_rot
 scab/aec8ea54b7fff747726cfab2f0dd76b0e4e44fd7.jpg,validation,scab,,black_rot
@@ -124,7 +124,7 @@ powdery_mildew/11668e93208455f893a2b54e83348a0e1a8c37c7.jpg,test,powdery_mildew,
 powdery_mildew/e2aaac8d85ea8a118c2928eb84033eb7078b3081.jpg,test,powdery_mildew,powdery_mildew,powdery_mildew
 powdery_mildew/56787863851bbce1504741794f9d0a06e0e83402.jpg,test,powdery_mildew,powdery_mildew,powdery_mildew
 powdery_mildew/eee90d4e6a721b0eee04ebd9ac56e9d7756d06a5.jpg,test,powdery_mildew,powdery_mildew,powdery_mildew
-powdery_mildew/2a5b61aa87cb662bffe2a9f3a3831bcdc59cc77d.jpg,test,powdery_mildew,,powdery_mildew
+powdery_mildew/2a5b61aa87cb662bffe2a9f3a3831bcdc59cc77d.jpg,test,powdery_mildew,powdery_mildew,powdery_mildew
 powdery_mildew/59594ad399b0862248272fb2a5b966ab022f7934.jpg,test,powdery_mildew,,healthy
 powdery_mildew/70372cc8b4c9e115a5380fee7f6d9bd55cbdf8dd.jpg,test,powdery_mildew,,powdery_mildew
 powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg,test,powdery_mildew,,healthy
@@ -139,7 +139,7 @@ powdery_mildew/b3a8d72ffd19143f744f531180c09070df3c18bd.jpg,validation,powdery_m
 powdery_mildew/5389e9ba74277cd243fc7e4f896b43acff93cf20.jpg,validation,powdery_mildew,powdery_mildew,powdery_mildew
 powdery_mildew/8f805a4591c4430800241da73d8c73a3df428e59.jpg,validation,powdery_mildew,powdery_mildew,rust
 powdery_mildew/8e05784d19a50503532bceaa5af0c2eb4e779503.jpg,validation,powdery_mildew,powdery_mildew,powdery_mildew
-powdery_mildew/6eba2f6b8018b466c6057d0ad9495e8e2f8074d2.jpg,validation,powdery_mildew,,powdery_mildew
+powdery_mildew/6eba2f6b8018b466c6057d0ad9495e8e2f8074d2.jpg,validation,powdery_mildew,powdery_mildew,powdery_mildew
 powdery_mildew/f2fdfb8ea4ebfa4bc26bd47a63438d25e6b56044.jpg,validation,powdery_mildew,,powdery_mildew
 powdery_mildew/03bbf6e65db5a89dcbce6baca4f88fb0c89f8b6f.jpg,validation,powdery_mildew,,powdery_mildew
 powdery_mildew/71d7e0965df15a062766967ee715f93540e3c921.jpg,validation,powdery_mildew,,healthy
@@ -154,7 +154,7 @@ alternaria_leaf_spot/f29512ea31fa37976786f3cfbaca0171f7e1704b.jpg,test,alternari
 alternaria_leaf_spot/b0193acc52b5f2fe411892d31e9477cc993b3329.jpg,test,alternaria_leaf_spot,rust,black_rot
 alternaria_leaf_spot/6e00b58f897f0708f8b04d81f35f509897130fc3.jpg,test,alternaria_leaf_spot,black_rot,black_rot
 alternaria_leaf_spot/c11a08c052474c602b735528f8ea9391e61395c0.jpg,test,alternaria_leaf_spot,alternaria_leaf_spot,scab
-alternaria_leaf_spot/01d32027562f3f4d40d36a2edc9e4e652ee68fb1.jpg,test,alternaria_leaf_spot,,rust
+alternaria_leaf_spot/01d32027562f3f4d40d36a2edc9e4e652ee68fb1.jpg,test,alternaria_leaf_spot,black_rot,rust
 alternaria_leaf_spot/79170431848c85709c4be6a886e6f68d0f0da473.jpg,test,alternaria_leaf_spot,,black_rot
 alternaria_leaf_spot/05d5d1ecc5331a2499af97376df32382a9cae7f9.jpg,test,alternaria_leaf_spot,,black_rot
 alternaria_leaf_spot/85949c8d9feb774aa3544ed518224f6bbc20319c.jpg,test,alternaria_leaf_spot,,black_rot
