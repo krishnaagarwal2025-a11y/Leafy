@@ -11,6 +11,12 @@
     "phase": "initial",
     "seconds": 17.230716
   },
+  "07f2b4edc11a06c1f324bc121d8e78cc8a67f9c952efcd0fe3b8b0b274675d27": {
+    "model": "gemini-helium",
+    "path": "alternaria_leaf_spot/c11a08c052474c602b735528f8ea9391e61395c0.jpg",
+    "phase": "initial",
+    "seconds": 4.326228
+  },
   "101822d810c0829b4b97777ad068f68633eb2f839da09e32b140d05ec575e7ce": {
     "model": "qwen/qwen3.8-27b",
     "path": "rust/a3039e5734a7b16dd778573486459ee52bbc79a7.jpg",
@@ -58,6 +64,12 @@
     "path": "rust/26b9e6b533b626bf1f1a5b4bf272af3006934d55.jpg",
     "phase": "initial",
     "seconds": 1.569872
+  },
+  "2ff8fcc1e7227f8e29e9827ac730558126ad37037dcfd2d6054deb1f21970e4e": {
+    "model": "gemini-helium",
+    "path": "alternaria_leaf_spot/9b3c3d2fbb97afa501be69172e46b20a60dbdeb5.jpg",
+    "phase": "initial",
+    "seconds": 8.587437
   },
   "355ef9d0f021dcd59bdc7424f38740757abd08330dfc08af533a4c03e0397227": {
     "model": "qwen/qwen3.8-27b",
@@ -179,6 +191,12 @@
     "phase": "initial",
     "seconds": 21.213644
   },
+  "ca9ceec9725284878d469ec6b7a4f91af8442565af5fa3772bd18bde9f44326f": {
+    "model": "gemini-helium",
+    "path": "healthy/979168ec217da0acd3dfddd23bcb7619d1940fcf.jpg",
+    "phase": "initial",
+    "seconds": 18.111179
+  },
   "d3d53a0a8a324ec680c0e74cd5d030c0a8d0c0e65a7a616289fc04e1e16f2017": {
     "model": "gemini-helium",
     "path": "alternaria_leaf_spot/380f8ba8501a362e959fe43c1937d67334444e11.jpg",
@@ -196,6 +214,12 @@
     "path": "powdery_mildew/8f805a4591c4430800241da73d8c73a3df428e59.jpg",
     "phase": "initial",
     "seconds": 2.352381
+  },
+  "ed5029ad61659796629211cce21a2603f3afff1848a2879b002d28f7a0f89230": {
+    "model": "gemini-helium",
+    "path": "powdery_mildew/8e05784d19a50503532bceaa5af0c2eb4e779503.jpg",
+    "phase": "initial",
+    "seconds": 13.884388
   },
   "f7284b4e5a2fb82ebd9d38503ad9c787e8103af1af76b88a3f834569d240f368": {
     "model": "qwen/qwen3.8-27b",
