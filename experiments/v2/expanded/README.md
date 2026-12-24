@@ -1,7 +1,7 @@
 # Leafy V2 — Expanded AppleLeaf9 Dataset & Fixed Segmentation
 
-**Branch:** `leafy-v2` (V1 remains live on `main`).  
-**GPU training status:** Ready to run on free Google Colab T4 GPU (`Leafy_V2_GPU.ipynb`). No GPU training scores exist yet — do not fabricate or substitute CPU training.
+**Branch:** `main` (Leafy V2 merged, Kaggle T4 training complete, live app switched).  
+**GPU training status:** **COMPLETE** on free-tier Kaggle Tesla T4 (`5316.8s`, 8/8 models, zero errors) — see [`RESULTS_T4.md`](RESULTS_T4.md) and [`../../../FINAL_SUBMISSION.md`](../../../FINAL_SUBMISSION.md).
 
 ## 1. Label Mapping & Expansion
 
@@ -78,7 +78,7 @@ Measured across **247 audited train/val photos** ([`segmentation_audit.json`](se
 
 ## 5. Run Free T4 GPU Training in Colab
 
-Open **[Leafy_V2_GPU.ipynb](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/expanded/Leafy_V2_GPU.ipynb)** in Google Colab, select **T4 GPU (free tier)**, and run all cells sequentially:
+Open **[Leafy_V2_GPU.ipynb](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/main/experiments/v2/expanded/Leafy_V2_GPU.ipynb)** in Google Colab, select **T4 GPU (free tier)**, and run all cells sequentially:
 - **Stage A:** Core 4 baselines (`resnet18`, `efficientnet_b0` × `original`, `masked`)
 - **Stage B:** Stronger backbones (`efficientnet_b3` @ 300px, `convnext_tiny` @ 224px)
 - **Stage C:** 9-class taxonomy expansion (`convnext_tiny`, `efficientnet_b0`)

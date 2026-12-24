@@ -4,25 +4,26 @@
 
 ## V2 continuation
 
-**[Open expanded V2 GPU notebook in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/expanded/Leafy_V2_GPU.ipynb)** · [Expanded dataset & segmentation audit](experiments/v2/expanded/README.md) · [Phase 2 notebook](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb) · [CPU pilot report](experiments/v2/README.md)
+**[Open expanded V2 GPU notebook in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/main/experiments/v2/expanded/Leafy_V2_GPU.ipynb)** · [Final Submission Summary](FINAL_SUBMISSION.md) · [Expanded dataset & segmentation audit](experiments/v2/expanded/README.md) · [Release `v2.0-kaggle-t4`](https://github.com/krishnaagarwal2025-a11y/Leafy/releases/tag/v2.0-kaggle-t4) · [CPU pilot report](experiments/v2/README.md)
 
-Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 checkpoint below is a snapshot from branch creation. Check [main](https://github.com/krishnaagarwal2025-a11y/Leafy/blob/main/HANDOFF.md#cloud-checkpoint) for later automated updates.
+All Leafy V2 work is consolidated on **`main`**. The public Streamlit app (`hosted/streamlit_app.py`), GitHub Release (`v2.0-kaggle-t4`), and scheduled V1 workflows all run on `main`. Check [cloud checkpoint](#cloud-checkpoint) below for automated V1 status (preserved untouched).
 
-### Completed Leafy V2 Tesla T4 GPU Run & Phase 3–5 Artifacts (on `main`)
+### Completed Leafy V2 Production Release, Analyses & App Switch (on `main`)
 
-- **All branches merged into `main`** (`7a0a801`; `leafy-v2` has 0 unmerged commits). Public Streamlit app (`hosted/streamlit_app.py`) still serves V1 pending user approval to switch to the V2 pair + index.
+- **All branches merged into `main`** (`leafy-v2` verified 0 unmerged commits). Public Streamlit app (`hosted/streamlit_app.py` → `app.py`) now serves **Leafy V2** (`convnext_tiny` + `efficientnet_b3`, validation `T`-scaling, 4-view TTA, V2 CLIP/FAISS over 5,411 train embeddings, upgraded `detect_consensus_v2`, non-blocking quality checks, OOD warning, Grad-CAM overlays, and optional `resnet18_masked` / mask preview when `cv2` is installed).
+- **GitHub Release [`v2.0-kaggle-t4`](https://github.com/krishnaagarwal2025-a11y/Leafy/releases/tag/v2.0-kaggle-t4):** 10 verified V2 production assets + `release_manifest.json` (`203.75 MB`, SHA-256 checked on download; zero binaries committed to Git).
 - **Complete Kaggle free Tesla T4 run ([RESULTS_T4.md](experiments/v2/expanded/RESULTS_T4.md), `5316.8s`, commit `c14f28f`, zero errors):**
   - Archives: `leafy-v2-core-results.zip` (`213.19 MB`) and `leafy-v2-full-results.zip` (`390.07 MB`, extracted locally under `artifacts/v2/expanded_runs/`).
   - **6-class best:** `convnext_tiny` (**96.67%** V1 test+TTA, **98.77%** V2 test+TTA, **81.01%** Cornell full-cov, `false_healthy=34`), `resnet18_masked` (**96.67%** V1 test+TTA, **98.15%** V2 test+TTA, **79.73%** Cornell, **`scab` recall `59.69%`**), `efficientnet_b3` (**94.44%** V1+TTA, **98.52%** V2+TTA, **79.22%** Cornell).
   - **Adaptive masking external gain on Cornell (`n=1,559`):** `resnet18` `scab` recall **`44.98% → 59.69%` (+14.71 pp)**; `efficientnet_b0` `scab` recall **`25.61% → 46.71%` (+21.10 pp)**.
   - **Selective pairs:** V2 `orig` pair (`convnext_tiny` + `effnet_b3`): **98.68%** V1 frozen (`84.4%` cov, `66.7%` shared-err recall), **99.59%** V2 test (`89.3%` cov, AURC **`0.0011`**), **96.19%** Cornell (`60.55%` cov, **`85.47%` shared-err recall**, `65.66%` scab accepted acc, `20` fixed / `9` lost). V2 `masked` pair (`b0_m` + `r18_m`): **87.82% → 95.24%** on Cornell (**`72` fixed / `5` lost**, `82.26%` shared-err recall).
+  - **Matched V1 Cornell coverage (`85.12%`, `n=1,327`):** V2 `orig` **`84.18%`** (`scab`: **`51.31%`**, `scab → healthy`: `33` vs V1 `201`); V2 `masked` **`79.13%`** (`12` fixed / `2` lost, `scab`: **`46.69%`**); V1 **`76.64%`** (`scab`: `34.10%`, `58` fixed / `65` lost).
   - **9-class expansion (`n=974` test):** `9class_convnext_tiny_original` (**98.25%**, F1 **98.32%**, `-0.62 pp` on shared 6 classes), `9class_efficientnet_b0_original` (**97.23%** +TTA, F1 **97.40%**).
-- **Phase 3–5 artifacts generated (`experiments/v2/expanded/final_artifacts/` via `leafy.v2.report_artifacts`):**
-  - Temperature scaling (`T=0.62–0.76`) cut `test_v2_tta` ECE **5×–17×** (`0.038–0.053 → 0.003–0.009`), reliability diagrams saved.
-  - Validation-calibrated OOD thresholds (`clip_sim_threshold=0.9233`), 18 Grad-CAM overlays (`convnext_tiny`, `efficientnet_b3`, `resnet18_masked` incl. revised case), confusion matrices (6-class, 9-class, Cornell), risk–coverage curves + AURC, training curves, latency table, and 6-vs-9-class comparison.
-- **Pending user input / approval:**
-  1. Independent mobile camera photographs & non-leaf OOD sample images (if available).
-  2. Approval before switching `hosted/streamlit_app.py` on `main` from V1 to the V2 pair + V2 CLIP/FAISS index.
+- **Phase 3–5 + OOD + calibrated consensus artifacts ([`FINAL_SUBMISSION.md`](FINAL_SUBMISSION.md), [`experiments/v2/expanded/final_artifacts/`](experiments/v2/expanded/final_artifacts/)):**
+  - Temperature scaling (`T=0.62–0.76`) cut `test_v2_tta` ECE **5×–17×** (`0.038–0.053 → 0.003–0.009`), dropped mean normalized entropy (`0.1604 → 0.0467` `orig`, `0.1735 → 0.0494` `masked`), and raised `masked`-pair `test_v2` shared-error recall **`36.36% → 45.45%`**.
+  - Non-leaf OOD eval (`n=812` ID vs `60` non-leaf): **AUROC `1.0000` (CLIP sim)**, **`0.9994` (free energy)**, **`0.9971` (MSP)**; **100.0% (60/60)** caught at val `p02` (`1.97%–2.59%` ID false-reject).
+  - 18 Grad-CAM overlays, 14 confusion matrices, risk–coverage curves + AURC, training curves, latency table, and 6-vs-9-class comparison.
+- **Out-of-scope / future work:** Independent mobile camera photographs (no locally provided non-overlapping phone-photo holdout set).
 
 ### Get the files
 

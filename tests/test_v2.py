@@ -181,3 +181,96 @@ class V2Tests(unittest.TestCase):
         self.assertGreater(det["risk_score"], 0.65)
         self.assertIn("low_retrieval_support", det["flag_reasons"])
         self.assertIn("high_entropy", det["flag_reasons"])
+
+    def test_release_manifest_and_checksum_helpers(self):
+        import tempfile
+        from leafy.v2.release import (
+            MANIFEST_PATH,
+            load_release_manifest,
+            resolve_asset,
+            sha256_file,
+            verify_checksum,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            fp = Path(tmp) / "pair_metrics_v2.json"
+            fp.write_bytes(b"leafy-v2-test-payload")
+            digest = sha256_file(fp)
+            self.assertTrue(verify_checksum(fp, digest))
+            self.assertFalse(verify_checksum(fp, "0" * 64))
+            fake_manifest = {
+                "assets": {
+                    "pair_metrics": {
+                        "filename": "pair_metrics_v2.json",
+                        "sha256": digest,
+                        "url": "https://example.invalid/pair_metrics_v2.json",
+                    }
+                }
+            }
+            resolved = resolve_asset(
+                "pair_metrics", manifest=fake_manifest, cache_dir=Path(tmp), allow_download=False
+            )
+            self.assertEqual(resolved, fp)
+
+        if MANIFEST_PATH.is_file():
+            m = load_release_manifest(MANIFEST_PATH)
+            self.assertEqual(m["tag"], "v2.0-kaggle-t4")
+            self.assertGreaterEqual(len(m["assets"]), 7)
+            for info in m["assets"].values():
+                self.assertEqual(len(info["sha256"]), 64)
+
+    def test_ood_and_matched_coverage_helpers(self):
+        import numpy as np
+        from leafy.v2.final_analyses import (
+            compute_matched_coverage_metrics,
+            compute_ood_metrics,
+            free_energy,
+            generate_synthetic_ood_images,
+        )
+
+        synth = generate_synthetic_ood_images(size=224, seed=1)
+        self.assertEqual(len(synth), 48)
+        self.assertTrue(all(im.size == (224, 224) for _, _, im in synth))
+
+        id_logits = np.array([[6.0, 0.0, 0.0], [5.5, 0.1, 0.0]])
+        ood_logits = np.array([[0.2, 0.1, 0.0], [0.0, 0.2, 0.1]])
+        self.assertLess(free_energy(id_logits).mean(), free_energy(ood_logits).mean())
+
+        ood_res = compute_ood_metrics(np.array([0.1, 0.2, 0.15, 0.25]), np.array([0.8, 0.9, 0.85, 0.95]))
+        self.assertEqual(ood_res["auroc"], 1.0)
+        self.assertEqual(ood_res["fpr_at_95_tpr"], 0.0)
+
+        rows = [
+            {"image_id": "a", "true_label": "scab", "pred_a": "rust", "action": "revise", "final": "scab", "risk_score": 0.4},
+            {"image_id": "b", "true_label": "scab", "pred_a": "scab", "action": "retain", "final": "scab", "risk_score": 0.1},
+            {"image_id": "c", "true_label": "healthy", "pred_a": "healthy", "action": "retain", "final": "healthy", "risk_score": 0.05},
+            {"image_id": "d", "true_label": "rust", "pred_a": "scab", "action": "defer", "final": "", "risk_score": 0.9},
+        ]
+        m = compute_matched_coverage_metrics(rows, target_n=3)
+        self.assertEqual(m["accepted"], 3)
+        self.assertEqual(m["final_acc_on_accepted"], 1.0)
+        self.assertEqual(m["errors_fixed"], 1)
+        self.assertEqual(m["correct_lost"], 0)
+        self.assertEqual(m["scab_final_acc"], 1.0)
+
+    def test_app_helpers_and_quality_without_cv2(self):
+        from PIL import Image
+        from leafy.v2.app_helpers import inspect_upload, reference_v2
+        from leafy.v2.quality import assess_image_quality
+
+        img = Image.new("RGB", (64, 64), (10, 10, 10))
+        q = assess_image_quality(img)
+        self.assertFalse(q["ok"])
+        info = inspect_upload(img, preview_mask=False)
+        self.assertIn("quality", info)
+        self.assertIn("has_cv2", info)
+
+        with self.assertRaisesRegex(ValueError, "Unpinned"):
+            reference_v2({"repo": "untrusted/repo", "source_revision": "deadbeef", "path": "x.jpg"})
+
+        # Verify pure-NumPy fallback when cv2 is forced unavailable.
+        with patch.dict("sys.modules", {"cv2": None}):
+            q_nocv = assess_image_quality(img)
+            self.assertFalse(q_nocv["ok"])
+            self.assertGreaterEqual(len(q_nocv["warnings"]), 2)
+

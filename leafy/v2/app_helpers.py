@@ -1,26 +1,61 @@
-"""Helpers for integrating Leafy V2 quality checks, OOD warnings, and TTA into Streamlit."""
+"""Helpers for integrating Leafy V2 quality checks, OOD warnings, and TTA into Streamlit.
+
+All helpers work safely both with and without `cv2` (CPU-only Streamlit Cloud wheels).
+"""
 
 from __future__ import annotations
 
 import json
 from pathlib import Path
+from urllib.parse import quote
 
 from PIL import Image
 
 from leafy.v2.quality import assess_image_quality, check_ood, softmax_np, tta_views
-from leafy.v2.segment import isolate_with_meta
+from leafy.v2.segment import HAS_CV2, isolate_with_meta
+
+PINNED_REPOS = {
+    "JasonYangCode/AppleLeaf9": "0af37f2fe1a1ce068d03e607ff5c7fd3b334f1c2",
+    "spMohanty/PlantVillage-Dataset": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+}
 
 
 def inspect_upload(image: Image.Image, *, preview_mask: bool = False) -> dict:
-    """Run non-blocking image quality & leaf-framing diagnostics on an uploaded photo."""
-    masked_img, alpha, mask_meta = isolate_with_meta(image, mode="adaptive")
-    quality = assess_image_quality(image, mask_meta)
+    """Run non-blocking image quality & optional leaf-framing diagnostics on an uploaded photo."""
+    if HAS_CV2:
+        masked_img, alpha, mask_meta = isolate_with_meta(image, mode="adaptive")
+    else:
+        masked_img, alpha, mask_meta = None, None, {"strategy": "cv2_unavailable", "applied": False, "fg_frac": 0.0}
+    quality = assess_image_quality(image, mask_meta if HAS_CV2 else None)
     return {
         "quality": quality,
         "mask_meta": mask_meta,
-        "masked_preview": masked_img if preview_mask else None,
-        "alpha": alpha if preview_mask else None,
+        "masked_preview": masked_img if (preview_mask and HAS_CV2) else None,
+        "alpha": alpha if (preview_mask and HAS_CV2) else None,
+        "has_cv2": HAS_CV2,
     }
+
+
+def reference_v2(record: dict) -> bytes:
+    """Read or fetch a pinned public training/example image from AppleLeaf9 or PlantVillage."""
+    from leafy.download import blob_hash, fetch
+
+    repo = record.get("repo", "JasonYangCode/AppleLeaf9")
+    rev = record.get("source_revision", "")
+    if repo not in PINNED_REPOS or rev != PINNED_REPOS[repo]:
+        raise ValueError(f"Unpinned source repository/revision: {repo}@{rev}")
+    rel = record["path"]
+    for root in (Path("data/v2/raw"), Path("data/raw/appleleaf9")):
+        target = root / rel
+        if target.resolve().is_relative_to(root.resolve()) and target.is_file():
+            data = target.read_bytes()
+            if not record.get("blob_sha") or blob_hash(data) == record["blob_sha"]:
+                return data
+    url = f"https://raw.githubusercontent.com/{repo}/{rev}/" + quote(record["source_path"], safe="/")
+    data = fetch(url)
+    if record.get("blob_sha") and blob_hash(data) != record["blob_sha"]:
+        raise ValueError(f"Image checksum mismatch for {rel}")
+    return data
 
 
 def load_v2_registry(base_dir: Path = Path("artifacts/v2/expanded_runs")) -> list[dict]:

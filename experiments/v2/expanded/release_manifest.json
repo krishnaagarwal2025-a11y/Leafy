@@ -1,0 +1,77 @@
+{
+  "repository": "krishnaagarwal2025-a11y/Leafy",
+  "tag": "v2.0-kaggle-t4",
+  "total_bytes": 213648584,
+  "assets": {
+    "convnext_tiny": {
+      "filename": "convnext_tiny_6class_original.pt",
+      "size_bytes": 111354143,
+      "sha256": "217f77ac4ce2c56c48e308351953b9d6bfe9a7baa1af03b6924f81551c494951",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/convnext_tiny_6class_original.pt",
+      "local_fallback": "artifacts/v2/expanded_runs/6class_convnext_tiny_original/best.pt"
+    },
+    "efficientnet_b3": {
+      "filename": "efficientnet_b3_6class_original.pt",
+      "size_bytes": 43350455,
+      "sha256": "a6f3c888aa2374cb620350bbceacdb25310c60cebebe29aa0106a4724e39a77a",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/efficientnet_b3_6class_original.pt",
+      "local_fallback": "artifacts/v2/expanded_runs/6class_efficientnet_b3_original/best.pt"
+    },
+    "resnet18_masked": {
+      "filename": "resnet18_6class_masked.pt",
+      "size_bytes": 44791371,
+      "sha256": "15de4e5cac843ea435a7f015ce9d4faaa9c91c93659a2dd00f29513b527755d2",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/resnet18_6class_masked.pt",
+      "local_fallback": "artifacts/v2/expanded_runs/6class_resnet18_masked/best.pt"
+    },
+    "clip_train": {
+      "filename": "clip_train_v2.npy",
+      "size_bytes": 11081856,
+      "sha256": "5e24fe70b854436e49fc17a9f68fd2071de275acc757998ac5928a6ed841f60a",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/clip_train_v2.npy",
+      "local_fallback": "artifacts/v2/expanded_runs/retrieval_meta/clip_train.npy"
+    },
+    "training_meta": {
+      "filename": "training_v2.json",
+      "size_bytes": 3059497,
+      "sha256": "47e9d221e680a2d6db46cd74dd55a00373c5d3dc826693568a4b34405e8f9b57",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/training_v2.json",
+      "local_fallback": "artifacts/v2/expanded_runs/retrieval_meta/training.json"
+    },
+    "pair_metrics": {
+      "filename": "pair_metrics_v2.json",
+      "size_bytes": 3592,
+      "sha256": "9d4556504d2a65ac8d994a230c16b2d5def544606ec4cf9a499ac4da9d0d93aa",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/pair_metrics_v2.json",
+      "local_fallback": "artifacts/v2/expanded_runs/pair_eval/pair_metrics.json"
+    },
+    "ood_calibration": {
+      "filename": "ood_calibration_v2.json",
+      "size_bytes": 1997,
+      "sha256": "6abd318b30267b34329edebd82832e14110265d6e3b971deb8546180c2baf871",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/ood_calibration_v2.json",
+      "local_fallback": "experiments/v2/expanded/final_artifacts/ood_calibration.json"
+    },
+    "val_convnext_tiny": {
+      "filename": "validation_convnext_tiny.json",
+      "size_bytes": 1874,
+      "sha256": "de18ae9c09989b543a2ebf11d1782e88cc47f00d57f502abaeb5e0692a08552c",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/validation_convnext_tiny.json",
+      "local_fallback": "artifacts/v2/expanded_runs/6class_convnext_tiny_original/validation.json"
+    },
+    "val_efficientnet_b3": {
+      "filename": "validation_efficientnet_b3.json",
+      "size_bytes": 1891,
+      "sha256": "c45a4a406a13494edc47eba08380813ecb96c9e29731d45255b946ff10136fa2",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/validation_efficientnet_b3.json",
+      "local_fallback": "artifacts/v2/expanded_runs/6class_efficientnet_b3_original/validation.json"
+    },
+    "val_resnet18_masked": {
+      "filename": "validation_resnet18_masked.json",
+      "size_bytes": 1908,
+      "sha256": "381da0bf1bbbd361bb4b4918ed9b30aad310776587062f562523aa0d769475be",
+      "url": "https://github.com/krishnaagarwal2025-a11y/Leafy/releases/download/v2.0-kaggle-t4/validation_resnet18_masked.json",
+      "local_fallback": "artifacts/v2/expanded_runs/6class_resnet18_masked/validation.json"
+    }
+  }
+}

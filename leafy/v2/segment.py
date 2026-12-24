@@ -15,7 +15,13 @@ The upgraded `isolate` function handles both studio and natural field images:
 
 from __future__ import annotations
 
-import cv2
+try:
+    import cv2
+
+    HAS_CV2 = True
+except ImportError:
+    cv2 = None  # type: ignore[assignment]
+    HAS_CV2 = False
 import numpy as np
 from PIL import Image, ImageOps
 
@@ -24,7 +30,10 @@ FILL = (124, 116, 104)
 
 def isolate_legacy(image: Image.Image) -> tuple[Image.Image, Image.Image | None]:
     """Original HSV-green contour mask kept strictly for controlled diagnostics."""
-    rgb = np.asarray(image.convert("RGB"))
+    image = image.convert("RGB")
+    if not HAS_CV2:
+        return image, None
+    rgb = np.asarray(image)
     h, w = rgb.shape[:2]
     scale = min(1.0, 320 / max(h, w))
     small = cv2.resize(rgb, (max(1, round(w * scale)), max(1, round(h * scale))))
@@ -205,6 +214,8 @@ def isolate_with_meta(
 ) -> tuple[Image.Image, Image.Image | None, dict]:
     """Isolate foreground apple leaf and return diagnostic metadata."""
     image = image.convert("RGB")
+    if not HAS_CV2:
+        return image, None, {"strategy": "cv2_unavailable", "applied": False, "fg_frac": 0.0}
     if mode == "legacy":
         res, alpha = isolate_legacy(image)
         frac = float(np.asarray(alpha).mean() / 255.0) if alpha is not None else 0.0

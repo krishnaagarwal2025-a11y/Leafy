@@ -12,13 +12,36 @@ FILL = (124, 116, 104)
 
 
 def assess_image_quality(image: Image.Image, mask_meta: dict | None = None) -> dict:
-    """Inspect blur, exposure, resolution, aspect ratio, and optional leaf framing."""
-    import cv2
+    """Inspect blur, exposure, resolution, aspect ratio, and optional leaf framing.
 
+    Uses OpenCV when installed and falls back cleanly to pure-NumPy luminance &
+    discrete Laplacian variance on CPU-only environments without `cv2`.
+    """
     rgb = np.asarray(image.convert("RGB"))
     h, w = rgb.shape[:2]
-    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    blur_var = float(cv2.Laplacian(gray, cv2.CV_64F).var())
+    try:
+        import cv2
+
+        gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+        blur_var = float(cv2.Laplacian(gray, cv2.CV_64F).var())
+    except ImportError:
+        gray_f = (
+            0.299 * rgb[:, :, 0].astype(np.float64)
+            + 0.587 * rgb[:, :, 1].astype(np.float64)
+            + 0.114 * rgb[:, :, 2].astype(np.float64)
+        )
+        gray = gray_f
+        if min(h, w) >= 3:
+            lap = (
+                gray_f[:-2, 1:-1]
+                + gray_f[2:, 1:-1]
+                + gray_f[1:-1, :-2]
+                + gray_f[1:-1, 2:]
+                - 4.0 * gray_f[1:-1, 1:-1]
+            )
+            blur_var = float(lap.var())
+        else:
+            blur_var = 0.0
     brightness = float(gray.mean())
     dark_clip = float((gray <= 8).mean())
     bright_clip = float((gray >= 247).mean())
