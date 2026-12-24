@@ -40,40 +40,42 @@ def build_expanded_notebook(
     cells = []
     cells.append(
         _cell(
-            """# Leafy V2 · Expanded AppleLeaf9 GPU Training (Free T4 Colab)
+            """# Leafy V2 · Expanded AppleLeaf9 GPU Training (Free Colab T4 / Kaggle T4×2 or P100)
 
-**Runtime:** Select **Runtime → Change runtime type → T4 GPU** (free tier). No API keys, no paid compute, and no Google Drive mount are required.
+**Runtime:** Free GPU only — **Colab** (`Runtime → Change runtime type → T4 GPU`) or **Kaggle** (`Settings → Accelerator: GPU T4 x2 / P100`, `Internet: On`). No API keys, no paid compute, and no Google Drive mount are required.
 
 This notebook runs:
-1. Hard CUDA check (refuses to silently fall back to CPU).
-2. Reconstructs the updated `leafy/v2` modules (including the **fixed disease-aware leaf segmentation** that resolves the 91% vs 8% PlantVillage/AppleLeaf9 shortcut and 0% powdery mildew bug).
-3. Verifies the pinned, deduplicated **6-class and 9-class AppleLeaf9 + PlantVillage manifests** (zero overlap with frozen V1 90-val/90-test or the 1,821 screened Cornell Plant Pathology 2020 images).
+1. Hard CUDA check (refuses to silently fall back to CPU) + auto-detects Colab (`/content`) vs Kaggle (`/kaggle/working`).
+2. Clones/pulls the `leafy-v2` branch (including the **fixed disease-aware leaf segmentation** that resolves the 91% vs 8% PlantVillage/AppleLeaf9 shortcut and 0% powdery mildew bug).
+3. Verifies the pinned, deduplicated **6-class and 9-class AppleLeaf9 + PlantVillage manifests** by SHA-256 (zero overlap with frozen V1 90-val/90-test or the 1,821 screened Cornell Plant Pathology 2020 images).
 4. Downloads AppleLeaf9 in **one single archive** (~15s) plus only the needed PlantVillage apple photos.
-5. Trains:
-   - **Core 4 baselines:** `resnet18` & `efficientnet_b0` × (`original`, `masked`)
-   - **Stronger backbones:** `efficientnet_b3` (300px) & `convnext_tiny` (224px)
-   - **9-class taxonomy expansion** (adds `brown_spot`, `grey_spot`, `mosaic`)
-6. Evaluates on **both** the frozen 90-image V1 test set and the larger stratified V2 test set (single-view + 4-view TTA), fits temperature scaling on validation logits, saves curves/metrics/checkpoints into **`leafy-v2-expanded-results.zip`**.
+5. **Stage A (fast ~18–22 min):** unmasked `resnet18`, `efficientnet_b0`, `efficientnet_b3` (300px), `convnext_tiny` (224px), single-view + 4-view TTA evaluation on both frozen V1 (`n=90`) and expanded V2 (`n=812`) test sets.
+6. **Stage B:** training-only CLIP ViT-B/32 + FAISS index (`5,411` train), upgraded consensus failure detector, selective re-evaluation metrics, training curves, and **untouched Cornell Plant Pathology 2020 external evaluation (1,559 images)** → saves `leafy-v2-core-results.zip` immediately.
+7. **Stage C:** disk-cached adaptive-masked ablations (`resnet18`, `efficientnet_b0` + Cornell masked eval) and **9-class taxonomy expansion** (`convnext_tiny`, `efficientnet_b0`) → saves `leafy-v2-full-results.zip`.
 
-**Tip:** Download `leafy-v2-expanded-results.zip` after each stage before the Colab session times out!""",
+**Tip:** Download `leafy-v2-core-results.zip` right after Stage B before starting Stage C!""",
             kind="markdown",
         )
     )
 
     cells.append(
         _cell(
-            """import torch, sys, os, json, shutil, base64, zlib, zipfile, subprocess
+            """import torch, sys, os, json, shutil, zipfile, subprocess
 from pathlib import Path
 
 if not torch.cuda.is_available():
-    raise RuntimeError("CUDA GPU required! Switch Colab runtime to T4 GPU (free tier) and rerun.")
+    raise RuntimeError("CUDA GPU required! Enable free T4 GPU (Colab) or GPU T4 x2 / P100 (Kaggle) and rerun.")
 
+IN_KAGGLE = Path("/kaggle/working").exists()
+BASE = Path("/kaggle/working") if IN_KAGGLE else Path("/content")
+PLATFORM = "Kaggle" if IN_KAGGLE else "Colab"
+print(f"Platform: {PLATFORM} | Base dir: {BASE}")
 print("GPU:", torch.cuda.get_device_name(0))
 print("CUDA:", torch.version.cuda, "| PyTorch:", torch.__version__)
 print("VRAM (GB):", round(torch.cuda.get_device_properties(0).total_memory / 1e9, 2))
 
 # Clone ONLY the leafy-v2 branch at latest pushed commit (keeps repo tiny & exact).
-work = Path("/content/Leafy-V2")
+work = BASE / "Leafy-V2"
 if not work.exists():
     subprocess.run(
         ["git", "clone", "--branch", "leafy-v2", "--single-branch",
@@ -99,19 +101,16 @@ print("Dependencies ready.")"""
         )
     )
 
-    # Embed exact SHA-256 verification for manifests (and fallback download if user hasn't pushed yet).
+    # Verify SHA-256 directly from cloned repo (no 1.8MB embedded base64 bloat -> loads fast in browser!).
     import hashlib
 
     m6_sha = hashlib.sha256(manifest_6.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
-    m6_b64 = base64.b64encode(zlib.compress(manifest_6.read_bytes(), 9)).decode()
     cells.append(
         _cell(
-            f"""# Verify pinned 6-class expanded manifest (SHA-256 checked).
-m6 = Path("experiments/v2/expanded/manifest_6class.csv")
-m6.parent.mkdir(parents=True, exist_ok=True)
-if not m6.exists():
-    m6.write_bytes(zlib.decompress(base64.b64decode({m6_b64!r})))
+            f"""# Verify pinned 6-class expanded manifest from cloned repo (SHA-256 checked).
 import hashlib
+m6 = Path("experiments/v2/expanded/manifest_6class.csv")
+assert m6.exists(), "manifest_6class.csv missing — check git clone!"
 got_m6 = hashlib.sha256(m6.read_bytes().replace(b"\\r\\n", b"\\n")).hexdigest()
 assert got_m6 == "{m6_sha}", f"Manifest SHA mismatch: {{got_m6}}"
 print("Verified manifest_6class.csv:", got_m6[:12])"""
@@ -120,13 +119,11 @@ print("Verified manifest_6class.csv:", got_m6[:12])"""
 
     if manifest_9 and manifest_9.exists():
         m9_sha = hashlib.sha256(manifest_9.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
-        m9_b64 = base64.b64encode(zlib.compress(manifest_9.read_bytes(), 9)).decode()
         cells.append(
             _cell(
-                f"""# Verify pinned 9-class expanded manifest (SHA-256 checked).
+                f"""# Verify pinned 9-class expanded manifest from cloned repo (SHA-256 checked).
 m9 = Path("experiments/v2/expanded/manifest_9class.csv")
-if not m9.exists():
-    m9.write_bytes(zlib.decompress(base64.b64decode({m9_b64!r})))
+assert m9.exists(), "manifest_9class.csv missing — check git clone!"
 got_m9 = hashlib.sha256(m9.read_bytes().replace(b"\\r\\n", b"\\n")).hexdigest()
 assert got_m9 == "{m9_sha}", f"Manifest SHA mismatch: {{got_m9}}"
 print("Verified manifest_9class.csv:", got_m9[:12])"""
@@ -245,7 +242,7 @@ for model, mode, size, epochs, batch, unfreeze, lr, hlr in fast_runs:
             alt = m.get("alternaria_leaf_spot", {}).get("f1-score", 0.0)
             print(f"  [{dest.name}] {jf}: acc={m['accuracy']:.4f} f1={m['macro avg']['f1-score']:.4f} ece={m.get('ece',0):.4f} | scab={scab:.3f} pm={pm:.3f} alt={alt:.3f}", flush=True)
     (dest / "complete.json").write_text(json.dumps({"gpu": torch.cuda.get_device_name(0), "model": model, "mode": mode}))
-    shutil.make_archive("/content/leafy-v2-core-results", "zip", str(OUT_ROOT))
+    shutil.make_archive(str(BASE / "leafy-v2-core-results"), "zip", str(OUT_ROOT))
     torch.cuda.empty_cache()
 print("Fast 6-class core + strong backbones complete!")"""
         )
@@ -272,10 +269,11 @@ evaluate_pair_v2(pair_a, pair_b, RET_DIR, OUT_ROOT / "pair_eval")
 eval_runs = [OUT_ROOT / n for n in ("6class_resnet18_original", "6class_efficientnet_b0_original", "6class_efficientnet_b3_original", "6class_convnext_tiny_original") if (OUT_ROOT / n / "best.pt").exists()]
 eval_models_on_cornell(eval_runs, OUT_ROOT / "cornell_v2", retrieval_dir=RET_DIR, use_tta=True, batch_size=32)
 
-# Save compact metadata + ZIP (exclude raw datasets) and download immediately!
+# Save compact metadata + ZIP (exclude raw datasets & large .faiss binary) and download immediately!
 shutil.copytree(RET_DIR, OUT_ROOT / "retrieval_meta", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.faiss"))
-shutil.make_archive("/content/leafy-v2-core-results", "zip", str(OUT_ROOT))
-print("\\n=== CORE + CORNELL COMPLETE! READY TO DOWNLOAD ===")
+core_zip = BASE / "leafy-v2-core-results.zip"
+shutil.make_archive(str(core_zip.with_suffix("")), "zip", str(OUT_ROOT))
+print(f"\\n=== CORE + CORNELL COMPLETE! Saved {core_zip} ({core_zip.stat().st_size / 1e6:.1f} MB) ===")
 for d in sorted(OUT_ROOT.glob("6class_*")):
     for jf in ("test.json", "test_tta.json", "test_v2.json", "test_v2_tta.json"):
         fp = d / jf
@@ -288,8 +286,12 @@ for d in sorted(OUT_ROOT.glob("6class_*")):
     cells.append(
         _cell(
             """# DOWNLOAD CHECKPOINT 1 IMMEDIATELY (before running masked or 9-class models)!
-from google.colab import files
-files.download("/content/leafy-v2-core-results.zip")"""
+core_zip = BASE / "leafy-v2-core-results.zip"
+if "google.colab" in sys.modules:
+    from google.colab import files
+    files.download(str(core_zip))
+else:
+    print(f"Saved {core_zip} — download it from the Kaggle Output tab now!")"""
         )
     )
 
@@ -318,31 +320,43 @@ for mf, tag, model, mode, size, epochs, batch, unfreeze, lr, hlr in extra_runs:
         require_gpu=True, no_amp=False, overwrite=False, tta=False,
         out_dir=dest, evaluate=False, predict=None,
     ))
-    train_run(Namespace(
-        model=model, manifest=mf, phase2=mode, size=size, batch=batch,
-        epochs=epochs, patience=4, seed=42, lr=lr, head_lr=hlr,
-        weight_decay=0.02 if unfreeze else 0.01, label_smoothing=0.05, scheduler="cosine",
-        samples_per_class=None, rrc=False, unfreeze_all=unfreeze,
-        require_gpu=True, no_amp=False, overwrite=False, tta=True,
-        out_dir=dest, evaluate=True, predict=None,
-    ))
-    for jf in ("test_tta.json", "test_v2_tta.json"):
+    for use_tta in (False, True):
+        train_run(Namespace(
+            model=model, manifest=mf, phase2=mode, size=size, batch=batch,
+            epochs=epochs, patience=4, seed=42, lr=lr, head_lr=hlr,
+            weight_decay=0.02 if unfreeze else 0.01, label_smoothing=0.05, scheduler="cosine",
+            samples_per_class=None, rrc=False, unfreeze_all=unfreeze,
+            require_gpu=True, no_amp=False, overwrite=False, tta=use_tta,
+            out_dir=dest, evaluate=True, predict=None,
+        ))
+    for jf in ("test.json", "test_tta.json", "test_v2.json", "test_v2_tta.json"):
         fp = dest / jf
         if fp.exists():
             m = json.loads(fp.read_text())
             print(f"  [{dest.name}] {jf}: acc={m['accuracy']:.4f} f1={m['macro avg']['f1-score']:.4f} ece={m.get('ece',0):.4f}", flush=True)
     (dest / "complete.json").write_text(json.dumps({"gpu": torch.cuda.get_device_name(0), "model": model, "mode": mode}))
-    shutil.make_archive("/content/leafy-v2-full-results", "zip", str(OUT_ROOT))
+    shutil.make_archive(str(BASE / "leafy-v2-full-results"), "zip", str(OUT_ROOT))
     torch.cuda.empty_cache()
-print("All masked ablations & 9-class models complete! Download /content/leafy-v2-full-results.zip")"""
+
+# Evaluate masked 6-class models on untouched Cornell 2020 (1,559 images) too!
+masked_cornell = [OUT_ROOT / n for n in ("6class_resnet18_masked", "6class_efficientnet_b0_masked") if (OUT_ROOT / n / "best.pt").exists()]
+if masked_cornell:
+    from leafy.v2.eval_cornell_v2 import eval_models_on_cornell
+    eval_models_on_cornell(masked_cornell, OUT_ROOT / "cornell_v2_masked", retrieval_dir=RET_DIR, use_tta=True, batch_size=32)
+    shutil.make_archive(str(BASE / "leafy-v2-full-results"), "zip", str(OUT_ROOT))
+print(f"All masked ablations, Cornell masked eval & 9-class models complete! Archive: {BASE / 'leafy-v2-full-results.zip'}")"""
         )
     )
 
     cells.append(
         _cell(
             """# Download complete results & best checkpoints!
-from google.colab import files
-files.download("/content/leafy-v2-full-results.zip")"""
+full_zip = BASE / "leafy-v2-full-results.zip"
+if "google.colab" in sys.modules:
+    from google.colab import files
+    files.download(str(full_zip))
+else:
+    print(f"Saved {full_zip} — download it from the Kaggle Output tab!")"""
         )
     )
 
