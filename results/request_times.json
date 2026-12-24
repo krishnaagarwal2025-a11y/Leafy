@@ -41,6 +41,12 @@
     "phase": "initial",
     "seconds": 22.040406
   },
+  "211775f5c1acdfad14344adfb9b5c96c8443cda87f04b4566af1300c72c21108": {
+    "model": "gemini-helium",
+    "path": "powdery_mildew/eee90d4e6a721b0eee04ebd9ac56e9d7756d06a5.jpg",
+    "phase": "initial",
+    "seconds": 90.69935
+  },
   "23be548d15e57cdd7d1803f46711c831b67a1e4e004f744c7f217eb5c41e686e": {
     "model": "qwen/qwen3.8-27b",
     "path": "rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg",

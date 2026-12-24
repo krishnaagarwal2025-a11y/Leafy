@@ -373,6 +373,17 @@
     },
     "rationale": "The apple leaf shows multiple diffuse, yellowish-green chlorotic spots scattered across the upper surface, characteristic of early apple scab lesions."
   },
+  "211775f5c1acdfad14344adfb9b5c96c8443cda87f04b4566af1300c72c21108": {
+    "scores": {
+      "healthy": 0.01,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.02,
+      "powdery_mildew": 0.94,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The leaf and adjacent stem are heavily coated with a white, powdery fungal growth typical of powdery mildew, accompanied by slight curling."
+  },
   "238bf915eaddd46d7877f97bec89359f1998c40d15238d1fdbe0b71730818f7d": {
     "rationale": "The leaf appears vibrant green with a healthy texture and no visible signs of disease such as spots, lesions, or discoloration.",
     "scores": {
