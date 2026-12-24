@@ -252,6 +252,26 @@ See [`results/demo/README.md`](demo/README.md) (reproducible offline via `python
 
 **Key takeaway:** On the **exact same 90-image V1 test set**, `V2 ResNet-18 (masked + TTA)` jumped **+12.23 pp over V1** (`83.33% → 95.56%`) and **+5.56 pp over unmasked V2 `ResNet-18`**, raising **`scab` F1 from `0.692 → 0.897` (+0.205)** — direct measured proof that removing the PlantVillage/AppleLeaf9 segmentation shortcut improved generalization onto real scab lesions.
 
+### Measured V1 vs. V2 charts
+
+![Leafy V1 vs. V2 Frozen Test Accuracy](../experiments/v2/expanded/charts/v1_vs_v2_frozen_test.png)
+
+![Controlled Stage A Masking Ablation](../experiments/v2/expanded/charts/masking_ablation_scab.png)
+
+![Segmentation Bias Fix Audit](../experiments/v2/expanded/charts/segmentation_bias_fix.png)
+
+![Dataset Expansion Progression](../experiments/v2/expanded/charts/dataset_expansion.png)
+
+### Progress against proposed research targets
+
+| Metric | V1 Baseline | Proposed Target | Current Best Measured (V2) | Status |
+| --- | ---: | ---: | ---: | --- |
+| Internal selective / test accuracy | 91.14% (selective @ 87.8%) | ≥ 95.0% | **95.56%** (`ResNet-18 masked+TTA` & `EffNet-B3+TTA`, full 100% cov on V1 test; **98.52%** on V2 `n=812`) | **Exceeded (single-model full cov)** |
+| Internal coverage | 87.78% | ≥ 90.0% | **100.0%** (single-model); V2 selective pair pending | Pending V2 pair eval |
+| External Cornell selective accuracy | 76.64% | ≥ 85.0% | *Pending GPU quota reset / Kaggle* (`eval_cornell_v2.py` ready) | Pending |
+| External Cornell scab accepted acc | 34.10% | ≥ 80.0% | *Pending GPU quota reset / Kaggle* (`eval_cornell_v2.py` ready) | Pending |
+| Shared-error detection recall | 25.00% | ≥ 60.0% | *Pending V2 pair eval* (`detect_consensus_v2` ready & tested) | Pending |
+
 ---
 
 ## 11. Exact Reproduction Commands

@@ -25,7 +25,10 @@ Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 ch
   - Stronger backbones:
     - **`efficientnet_b3 (original, 300px)`**: V1 test **94.44%** (**95.56%** + TTA), V2 test **97.66%** (**98.52%** + TTA, macro-F1 **98.59%**, ECE 0.0478), `1196.6s`
     - `convnext_tiny (original, 224px)`: reached **99.11% val macro-F1** (`99.02%` val acc, `0.0331` ECE) at epoch 11 before Colab hit max duration at epoch 13 (before ZIP download).
-  - **Fixes pushed for next short Colab run:** added disk caching for GrabCut masks (`data/v2/masked_cache/`), added GPU-fast **Cornell Plant Pathology 2020 external evaluation** (`leafy/v2/eval_cornell_v2.py`), and reordered `Leafy_V2_GPU.ipynb` to download `leafy-v2-core-results.zip` immediately after fast unmasked models + CLIP/FAISS + Cornell (before slower masked/9-class runs).
+  - **Latest blocker (`2026-12-24`):** Google Colab's free-tier daily GPU allowance ran out (*"Your daily free of charge resource allowance has run out"*); the strict CUDA check refused CPU fallback. Use either Colab after quota resets OR free Kaggle GPU (**30 hrs/wk T4×2/P100** — see [KAGGLE_FREE_GPU_GUIDE.md](experiments/v2/expanded/KAGGLE_FREE_GPU_GUIDE.md)) to finish the remaining runs and download `leafy-v2-core-results.zip` + `leafy-v2-full-results.zip`.
+  - **Completed locally (on `leafy-v2` only; `main` V1 remains live):**
+    - Upgraded Streamlit `app.py` with non-blocking image quality checks, adaptive disease-aware leaf mask preview, CLIP visual similarity OOD warning (`< 0.62`), and auto-discovery of local V2 checkpoints (`artifacts/v2/expanded_runs/`) with temperature-scaled 4-view TTA.
+    - Generated 4 publication charts under `experiments/v2/expanded/charts/` strictly from verified measured results and added the research-target progress tracker to `results/REPORT.md`.
 
 ### Get the files
 
