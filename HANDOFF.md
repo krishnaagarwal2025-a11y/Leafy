@@ -4,13 +4,42 @@
 
 ## V2 continuation
 
-**Start here for the next training experiment.** The public app and scheduled workflows still use V1. GitHub main was at ecb8e39 before this documentation update. The latest teammate contribution found on main was [f5b425a](https://github.com/krishnaagarwal2025-a11y/Leafy/commit/f5b425a), which completed Qwen, advanced Gemini and added the report and demo.
+**[Open expanded V2 GPU notebook in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/expanded/Leafy_V2_GPU.ipynb)** · [Expanded dataset & segmentation audit](experiments/v2/expanded/README.md) · [Phase 2 notebook](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb) · [CPU pilot report](experiments/v2/README.md)
+
+Work on `leafy-v2`. The public app and scheduled workflows use `main`. The V1 checkpoint below is a snapshot from branch creation. Check [main](https://github.com/krishnaagarwal2025-a11y/Leafy/blob/main/HANDOFF.md#cloud-checkpoint) for later automated updates.
+
+### Completed V2 Phase 1 & 3 upgrades (ready for free T4 GPU training)
+
+- **Expanded AppleLeaf9 + PlantVillage dataset ([details](experiments/v2/expanded/README.md)):** Screened 10,608 candidate images against frozen V1 (598) and all 1,821 Cornell Plant Pathology 2020 images using exact pixel SHA-256 + 4-variant dHash (Hamming ≤ 4). Excluded **1,363 Cornell overlaps**, **207 duplicates**, and **44 V1 overlaps** (0 cross-class conflicts).
+  - **`manifest_6class.csv`:** **7,035 clean images** (`train`: **5,411**, frozen V1 `validation`: **90**, frozen V1 `test`: **90**, stratified `val_v2`: **812**, `test_v2`: **812**). PlantVillage studio images blended into `black_rot` (23.3%), `scab` (22.1%), and `rust` (8.5%) alongside `healthy` to reduce studio-background shortcut bias.
+  - **`manifest_9class.csv`:** **8,117 clean images** (adds `brown_spot`: 381, `mosaic`: 367, `grey_spot`: 334; `train`: **6,169**, `val_v2`: **974**, `test_v2`: **974**).
+- **Fixed disease-aware leaf segmentation (`leafy/v2/segment.py`):** Diagnosed the Phase 2 mask bug (legacy HSV mask hit **91.3% of PlantVillage** vs **8.3% of AppleLeaf9** and **0.0% of `powdery_mildew`**). Upgraded to CIELAB studio segmentation + symptom-aware GrabCut (dilation `0.045`, hole fill). On 247 audited train/val photos, **domain gap dropped 80.00 pp → 0.00 pp** and **class gap dropped 96.67 pp → 0.00 pp** (see `experiments/v2/expanded/segmentation_comparison.png`).
+- **Upgraded V2 training, inference & novelty modules:** `leafy/v2/train.py` (`resnet18`, `efficientnet_b0`, `efficientnet_b3`, `convnext_tiny`, cosine LR, AMP, strict `--require-gpu`, logit export, 4-view TTA), `leafy/v2/quality.py` (quality checks, TTA, temperature scaling, ECE/NLL, OOD calibration), `leafy/v2/research_v2.py` (expanded CLIP/FAISS index, upgraded consensus failure detector, Grad-CAM, training curves), `leafy/v2/app_helpers.py`.
+- **Unit tests:** **34/34 passing** (1 skipped for missing local V1 assets).
+- **GPU training status — Stage A + `efficientnet_b3` measured on Tesla T4 ([RESULTS_T4.md](experiments/v2/expanded/RESULTS_T4.md)):**
+  - Core 4 controlled ablation (`5,411` train, `812` `val_v2`, `812` `test_v2`, `90` frozen V1 test, `Tesla T4`, commit `58c1ab1`):
+    - `resnet18 (original)`: V1 test **88.89%** (**90.00%** + TTA, `scab=0.733`), V2 test **96.80%** (**97.29%** + TTA), `179.0s`
+    - **`resnet18 (masked, adaptive!)`**: V1 test **94.44%** (**95.56%** + TTA, `scab=0.897`, `pm=1.000`, `alt=1.000`), V2 test **97.91%** (+ TTA **97.91%**, `scab=0.973`), `1458.1s`
+    - `efficientnet_b0 (original)`: V1 test **91.11%** (**91.11%** + TTA, `scab=0.769`), V2 test **96.67%** (**97.91%** + TTA), `218.2s`
+    - **`efficientnet_b0 (masked, adaptive!)`**: V1 test **91.11%** (**94.44%** + TTA, `scab=0.867`, `pm=1.000`, `alt=1.000`), V2 test **96.80%** (**97.66%** + TTA), `1459.2s`
+  - Stronger backbones:
+    - **`efficientnet_b3 (original, 300px)`**: V1 test **94.44%** (**95.56%** + TTA), V2 test **97.66%** (**98.52%** + TTA, macro-F1 **98.59%**, ECE 0.0478), `1196.6s`
+    - `convnext_tiny (original, 224px)`: reached **99.11% val macro-F1** (`99.02%` val acc, `0.0331` ECE) at epoch 11 before Colab hit max duration at epoch 13 (before ZIP download).
+  - **Latest blocker (`2026-12-24`):** Google Colab's free-tier daily GPU allowance ran out (*"Your daily free of charge resource allowance has run out"*); the strict CUDA check refused CPU fallback. Use either Colab after quota resets OR free Kaggle GPU (**30 hrs/wk T4×2/P100** — see [KAGGLE_FREE_GPU_GUIDE.md](experiments/v2/expanded/KAGGLE_FREE_GPU_GUIDE.md)) to finish the remaining runs and download `leafy-v2-core-results.zip` + `leafy-v2-full-results.zip`.
+  - **Completed locally (on `leafy-v2` only; `main` V1 remains live):**
+    - Upgraded Streamlit `app.py` with non-blocking image quality checks, adaptive disease-aware leaf mask preview, CLIP visual similarity OOD warning (`< 0.62`), and auto-discovery of local V2 checkpoints (`artifacts/v2/expanded_runs/`) with temperature-scaled 4-view TTA.
+    - Generated 4 publication charts under `experiments/v2/expanded/charts/` strictly from verified measured results and added the research-target progress tracker to `results/REPORT.md`.
 
 ### Get the files
 
-This GitHub update contains documentation only. Ask the project owner for the separately prepared `Leafy-V2-handoff.zip`. Its SHA-256 is `be3c79c713776555f897289d8aa87b54a5b92f0299340da459f0090935258958`. The archive contains the V2 modules, tests, CPU results, manifests, mask audit and self-contained Colab notebook. Raw images, credentials and trained weights are excluded. The owner retains the CPU checkpoints locally under `artifacts/v2/d2f5f52c54bb/`.
+```bash
+git clone --branch leafy-v2 --single-branch https://github.com/krishnaagarwal2025-a11y/Leafy.git Leafy-V2
+cd Leafy-V2
+```
 
-For local work, clone the repo, create a V2 branch and extract the archive into the repository root so `leafy/v2/train.py` is beside the existing package modules. See `experiments/v2/README.md` for the CPU pilot. Install OpenCV in the separate V2 environment for phase 2. For Colab alone, the notebook in the archive is sufficient.
+For an existing clean checkout, run `git fetch origin leafy-v2:refs/remotes/origin/leafy-v2`, then `git switch leafy-v2` and `git pull --ff-only origin leafy-v2`. Preserve local work if a switch would conflict. Use a fresh clone in that case.
+
+The branch includes the source, tests, CPU results, manifests, mask audit and self-contained GPU notebook. No handoff archive is needed. The original CPU weights remain local. The Colab experiment starts from ImageNet weights. Use Python 3.13 locally with `python -m pip install -r experiments/v2/requirements.txt`. To run the entire repository test suite, install the root requirements as well.
 
 ### What has been measured
 
@@ -22,9 +51,9 @@ The color and contour mask replaced the background on 798 of 2,348 training and 
 
 ### Resume the free GPU experiment
 
-1. Upload `experiments/v2/phase2/Leafy_GPU.ipynb` to [Google Colab](https://colab.research.google.com/). Select a free T4 GPU if available. Leave paid compute disabled. The first cell stops without CUDA. No API keys or Drive mount are needed.
+1. Open [Leafy GPU in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/leafy-v2/experiments/v2/phase2/Leafy_GPU.ipynb). Select a free T4 GPU if available. Leave paid compute disabled. The first cell stops without CUDA. No API keys or Drive mount are needed.
 2. Review and run the cells. They reconstruct the code, verify the manifest and download only training and validation photos. Compare ResNet-18 and EfficientNet-B0 with original versus masked inputs at 224 pixels, up to eight epochs per run. Each completed run refreshes `leafy-v2-results.zip`. Download it before the runtime expires. A fresh runtime loses unsaved files.
-3. Choose the model and preprocessing using validation macro-F1 only. Archive the histories and checkpoints privately. For local evaluation, extract the results under `artifacts/v2/`, run `python -m leafy.v2.expand` to restore the photos and check that the manifest matches the archive. Then run `python -m leafy.v2.train --model resnet18 --phase2 masked --size 224 --evaluate` with the selected model and mode. Use `original` for the unmasked arm. Keep phase 2 outputs separate from the CPU pilot.
+3. Choose the model and preprocessing using validation macro-F1 only. Archive the histories and checkpoints privately. For local evaluation, extract the results under `artifacts/v2/`, restore the held-out photos from the pinned manifest using `python -c "from leafy.v2.train import phase2_rows; from leafy.v2.data import collect; collect([r for r in phase2_rows()[0] if r['split']=='test'])"`. Then run `python -m leafy.v2.train --model resnet18 --phase2 masked --size 224 --evaluate` with the selected model and mode. Use `original` for the unmasked arm. Keep phase 2 outputs separate from the CPU pilot.
 4. Compare scab recall, false healthy calls and per-class F1 with V1. Validate on screened Cornell images and independently labeled phone photos. Rebuild training-only retrieval and recalibrate trust and deferral on validation before considering a public release. Keep the existing V1 automation running independently.
 
 ## Current status

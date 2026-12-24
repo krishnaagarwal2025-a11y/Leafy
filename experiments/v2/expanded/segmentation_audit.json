@@ -1,0 +1,175 @@
+{
+  "legacy": {
+    "total_checked": 247,
+    "overall_applied_rate": 0.5304,
+    "by_domain_applied_rate": {
+      "appleleaf9": 0.1417,
+      "plantvillage": 0.9417
+    },
+    "by_label_applied_rate": {
+      "alternaria_leaf_spot": 0.4211,
+      "black_rot": 0.4821,
+      "healthy": 0.9667,
+      "powdery_mildew": 0.0,
+      "rust": 0.6667,
+      "scab": 0.5
+    },
+    "domain_gap_pp": 80.0,
+    "class_gap_pp": 96.67,
+    "strategies": {
+      "legacy": 247
+    },
+    "groups": {
+      "alternaria_leaf_spot|appleleaf9": {
+        "n": 19,
+        "applied_rate": 0.4211,
+        "mean_fg_frac": 0.4886,
+        "powdery_ret": 0.864,
+        "warm_ret": 0.9734
+      },
+      "black_rot|appleleaf9": {
+        "n": 26,
+        "applied_rate": 0.0,
+        "mean_fg_frac": 0.0,
+        "powdery_ret": 1.0,
+        "warm_ret": 1.0
+      },
+      "black_rot|plantvillage": {
+        "n": 30,
+        "applied_rate": 0.9,
+        "mean_fg_frac": 0.504,
+        "powdery_ret": 0.4268,
+        "warm_ret": 0.8841
+      },
+      "healthy|plantvillage": {
+        "n": 30,
+        "applied_rate": 0.9667,
+        "mean_fg_frac": 0.4186,
+        "powdery_ret": 0.4701,
+        "warm_ret": 0.6896
+      },
+      "powdery_mildew|appleleaf9": {
+        "n": 27,
+        "applied_rate": 0.0,
+        "mean_fg_frac": 0.0,
+        "powdery_ret": 1.0,
+        "warm_ret": 1.0
+      },
+      "rust|appleleaf9": {
+        "n": 27,
+        "applied_rate": 0.3704,
+        "mean_fg_frac": 0.4596,
+        "powdery_ret": 0.7378,
+        "warm_ret": 0.9793
+      },
+      "rust|plantvillage": {
+        "n": 30,
+        "applied_rate": 0.9333,
+        "mean_fg_frac": 0.4651,
+        "powdery_ret": 0.3606,
+        "warm_ret": 0.9433
+      },
+      "scab|appleleaf9": {
+        "n": 28,
+        "applied_rate": 0.0,
+        "mean_fg_frac": 0.0,
+        "powdery_ret": 1.0,
+        "warm_ret": 1.0
+      },
+      "scab|plantvillage": {
+        "n": 30,
+        "applied_rate": 0.9667,
+        "mean_fg_frac": 0.5447,
+        "powdery_ret": 0.51,
+        "warm_ret": 0.9639
+      }
+    }
+  },
+  "adaptive": {
+    "total_checked": 247,
+    "overall_applied_rate": 1.0,
+    "by_domain_applied_rate": {
+      "appleleaf9": 1.0,
+      "plantvillage": 1.0
+    },
+    "by_label_applied_rate": {
+      "alternaria_leaf_spot": 1.0,
+      "black_rot": 1.0,
+      "healthy": 1.0,
+      "powdery_mildew": 1.0,
+      "rust": 1.0,
+      "scab": 1.0
+    },
+    "domain_gap_pp": 0.0,
+    "class_gap_pp": 0.0,
+    "strategies": {
+      "field_grabcut": 173,
+      "studio_lab": 74
+    },
+    "groups": {
+      "alternaria_leaf_spot|appleleaf9": {
+        "n": 19,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.4767,
+        "powdery_ret": 0.691,
+        "warm_ret": 0.7731
+      },
+      "black_rot|appleleaf9": {
+        "n": 26,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.4797,
+        "powdery_ret": 0.5987,
+        "warm_ret": 0.626
+      },
+      "black_rot|plantvillage": {
+        "n": 30,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.5683,
+        "powdery_ret": 0.4737,
+        "warm_ret": 0.9782
+      },
+      "healthy|plantvillage": {
+        "n": 30,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.4988,
+        "powdery_ret": 0.564,
+        "warm_ret": 0.8947
+      },
+      "powdery_mildew|appleleaf9": {
+        "n": 27,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.4374,
+        "powdery_ret": 0.8678,
+        "warm_ret": 0.6949
+      },
+      "rust|appleleaf9": {
+        "n": 27,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.4909,
+        "powdery_ret": 0.5631,
+        "warm_ret": 0.7784
+      },
+      "rust|plantvillage": {
+        "n": 30,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.5266,
+        "powdery_ret": 0.4438,
+        "warm_ret": 0.9268
+      },
+      "scab|appleleaf9": {
+        "n": 28,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.5188,
+        "powdery_ret": 0.6388,
+        "warm_ret": 0.7374
+      },
+      "scab|plantvillage": {
+        "n": 30,
+        "applied_rate": 1.0,
+        "mean_fg_frac": 0.6046,
+        "powdery_ret": 0.5351,
+        "warm_ret": 0.9878
+      }
+    }
+  }
+}
