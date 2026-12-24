@@ -1,5 +1,6 @@
 """Regression checks for the separate V2 dataset and training split."""
 
+import importlib.util
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -7,6 +8,8 @@ from unittest.mock import patch
 from leafy.cornell import records
 from leafy.v2.data import close_match, screen
 from leafy.v2.train import checked_rows
+
+HAS_CV2 = importlib.util.find_spec("cv2") is not None
 
 
 def sample(n, label="rust", variants=None):
@@ -90,6 +93,7 @@ class V2Tests(unittest.TestCase):
         self.assertEqual([r["path"] for r in kept_fast], [r["path"] for r in kept_slow])
         self.assertEqual([x["reason"] for x in excl_fast], [x["reason"] for x in excl_slow])
 
+    @unittest.skipUnless(HAS_CV2, "Requires opencv-python-headless")
     def test_adaptive_segment_preserves_powdery_and_studio(self):
         import numpy as np
         from PIL import Image, ImageDraw
@@ -110,6 +114,7 @@ class V2Tests(unittest.TestCase):
         self.assertLess(alpha_np[5, 5], 50)
         self.assertEqual(res.size, img.size)
 
+    @unittest.skipUnless(HAS_CV2, "Requires opencv-python-headless")
     def test_quality_tta_calibration_and_ood(self):
         import numpy as np
         from PIL import Image

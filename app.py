@@ -13,7 +13,11 @@ from leafy import LABELS
 from leafy.consensus import MODELS
 from leafy.demo import DEFAULT_CASES
 from leafy.inference import Pipeline, RESULTS, cloud_opinions, overlay, read_image, reference
-from leafy.v2.app_helpers import inspect_upload, load_v2_registry, predict_v2_single
+try:
+    from leafy.v2.app_helpers import inspect_upload, load_v2_registry, predict_v2_single
+    HAS_V2_HELPERS = True
+except ImportError:
+    HAS_V2_HELPERS = False
 
 public_demo = globals().get("PUBLIC_DEMO", False)
 st.set_page_config(page_title="Leafy · Apple leaf analysis", page_icon="🌿", layout="wide")
@@ -88,7 +92,7 @@ def show_result(result, maps, image):
     top_sim = max((h["similarity"] for h in result.get("neighbors", [])), default=1.0)
     if top_sim < 0.62:
         st.warning(f"Low visual similarity to apple leaf dataset (top CLIP cosine {top_sim:.3f} < 0.620). Verify this photo shows a single apple leaf.")
-    v2_models = load_v2_registry()
+    v2_models = load_v2_registry() if HAS_V2_HELPERS else []
     if v2_models:
         with st.expander("V2 Fine-Tuned Checkpoints (Calibrated + 4-View TTA)"):
             chosen_idx = st.selectbox("Select V2 checkpoint", range(len(v2_models)),
@@ -200,21 +204,22 @@ with left:
         preview = ImageOps.contain(image, (840, 720))
         st.image(preview, width="stretch")
         st.caption(f"{image.width} × {image.height} px  ·  " + ("AppleLeaf9 test image" if mode == "Example" else "Your upload"))
-        with st.expander("Image quality & leaf isolation (V2)"):
-            qres = inspect_upload(image, preview_mask=True)
-            qinfo = qres["quality"]
-            if qinfo["ok"]:
-                st.success(f"Quality OK · sharpness {qinfo['blur_score']:.0f} · brightness {qinfo['mean_brightness']:.0f}/255")
-            else:
-                for w in qinfo["warnings"]:
-                    st.warning(w)
-            if st.checkbox("Preview disease-aware leaf mask", value=False, key="mask_prev_" + str(st.session_state.photo_id)):
-                mc1, mc2 = st.columns(2)
-                mc1.image(ImageOps.contain(image, (360, 360)), caption="Original", width="stretch")
-                if qres["masked_preview"] is not None:
-                    mm = qres["mask_meta"]
-                    mc2.image(ImageOps.contain(qres["masked_preview"], (360, 360)),
-                              caption=f"Adaptive ({mm['strategy']}, {mm['fg_frac']:.0%} leaf)", width="stretch")
+        if HAS_V2_HELPERS:
+            with st.expander("Image quality & leaf isolation (V2)"):
+                qres = inspect_upload(image, preview_mask=True)
+                qinfo = qres["quality"]
+                if qinfo["ok"]:
+                    st.success(f"Quality OK · sharpness {qinfo['blur_score']:.0f} · brightness {qinfo['mean_brightness']:.0f}/255")
+                else:
+                    for w in qinfo["warnings"]:
+                        st.warning(w)
+                if st.checkbox("Preview disease-aware leaf mask", value=False, key="mask_prev_" + str(st.session_state.photo_id)):
+                    mc1, mc2 = st.columns(2)
+                    mc1.image(ImageOps.contain(image, (360, 360)), caption="Original", width="stretch")
+                    if qres["masked_preview"] is not None:
+                        mm = qres["mask_meta"]
+                        mc2.image(ImageOps.contain(qres["masked_preview"], (360, 360)),
+                                  caption=f"Adaptive ({mm['strategy']}, {mm['fg_frac']:.0%} leaf)", width="stretch")
     start = st.button("Analyze leaf", type="primary", width="stretch", disabled=image is None)
     st.caption("The first analysis may take a few minutes while the server downloads model weights.")
 with right:
