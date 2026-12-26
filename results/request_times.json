@@ -101,6 +101,18 @@
     "phase": "initial",
     "seconds": 23.862637
   },
+  "3152185316f348ff52638f5599215c3bd57202d01853d34b204836c3c87950ed": {
+    "model": "gemini-helium",
+    "path": "powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg",
+    "phase": "initial",
+    "seconds": 5.176522
+  },
+  "350d7601362975d8c2bf430763927e93507ee182dba0ac467bc637af04afc302": {
+    "model": "gemini-helium",
+    "path": "black_rot/7191cd4add048f2b40ed3030df65d9cdbdba888d.jpg",
+    "phase": "initial",
+    "seconds": 124.532278
+  },
   "355ef9d0f021dcd59bdc7424f38740757abd08330dfc08af533a4c03e0397227": {
     "model": "qwen/qwen3.8-27b",
     "path": "powdery_mildew/71d7e0965df15a062766967ee715f93540e3c921.jpg",
@@ -155,11 +167,23 @@
     "phase": "initial",
     "seconds": 2.567771
   },
+  "5af6fb88705ecc1455ea03589ee48e4bec324905159ecbd42b032eea058583a7": {
+    "model": "gemini-helium",
+    "path": "scab/aec8ea54b7fff747726cfab2f0dd76b0e4e44fd7.jpg",
+    "phase": "initial",
+    "seconds": 4.744844
+  },
   "616c19e9b732b6f4e859e3efc3a49fc1eb7bb7493d509c8b3309a435ca0a8bbb": {
     "model": "qwen/qwen3.8-27b",
     "path": "scab/26b2a7a76fcd13d6be2c4270a2401ebe54e4cc18.jpg",
     "phase": "initial",
     "seconds": 21.127366
+  },
+  "63d6348c2c4e1040b91eaee3065ca4b1f80c8b4a90398a18dfa9dbc093ce046b": {
+    "model": "gemini-helium",
+    "path": "alternaria_leaf_spot/5a348b3909b7e292d822f853f504cfbd87006f3d.jpg",
+    "phase": "initial",
+    "seconds": 107.610767
   },
   "64c6db492d65321e175b2238ef6b5207039403365febaf181dd954a4756492c3": {
     "model": "gemini-helium",
@@ -233,6 +257,12 @@
     "phase": "initial",
     "seconds": 15.27107
   },
+  "88145b17e85f67920eda4b288d39acdc51527af472ccc682adaca93c70b16264": {
+    "model": "gemini-helium",
+    "path": "rust/26b9e6b533b626bf1f1a5b4bf272af3006934d55.jpg",
+    "phase": "initial",
+    "seconds": 4.942315
+  },
   "89e8d68f91caaae0536c8814e69bc7e3813b86bdebfbc463753348573d8a1404": {
     "model": "gemini-helium",
     "path": "rust/d2a480a1d8d5cffd171430d48121400f14479a1f.jpg",
@@ -268,6 +298,12 @@
     "path": "powdery_mildew/0eb070187ade95bf6b04d4ffd3a7a17b62f0b8ac.jpg",
     "phase": "initial",
     "seconds": 22.369758
+  },
+  "a384a688fe2769737ee11635344177f62084aed86f4102e8bb15ae00b86d0330": {
+    "model": "gemini-helium",
+    "path": "rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg",
+    "phase": "initial",
+    "seconds": 57.484274
   },
   "a8319b3d2c179d2b8c2ff1bee6b28e6f6074dc600dc86858f00030e9ab4cedee": {
     "model": "gemini-helium",
@@ -317,11 +353,23 @@
     "phase": "initial",
     "seconds": 3.531123
   },
+  "bcfef31fe95288e1b427c74854072391f83c1ec764a64f5ae8991b33a61fd29a": {
+    "model": "gemini-helium",
+    "path": "powdery_mildew/71d7e0965df15a062766967ee715f93540e3c921.jpg",
+    "phase": "initial",
+    "seconds": 4.476592
+  },
   "c28877ef54cf12fa6e24682da36ec6069cbdd04dbab50c3d01594069be88fc04": {
     "model": "gemini-helium",
     "path": "rust/141f7309ab681294e3c4faaf1b34b673edad5f94.jpg",
     "phase": "initial",
     "seconds": 13.619406
+  },
+  "c389f4ac010528faf1edf5b6a632aaeaaedee2de03cb8c86d053c6ea8dd55547": {
+    "model": "gemini-helium",
+    "path": "powdery_mildew/03bbf6e65db5a89dcbce6baca4f88fb0c89f8b6f.jpg",
+    "phase": "initial",
+    "seconds": 71.666273
   },
   "c4dfecd59a0fdcde130205ff6b7b8b3021adb42c4592d1029db8f6c4d004ddba": {
     "model": "qwen/qwen3.8-27b",
@@ -371,6 +419,12 @@
     "phase": "initial",
     "seconds": 2.352381
   },
+  "e6c2dd6ab307e6befc063c64d38a7f253bd7b274e0a435be3ffa8d0d6845e5cb": {
+    "model": "gemini-helium",
+    "path": "scab/5cb4ea42d98f5f8b0be5490e63c6e320fb2675e5.jpg",
+    "phase": "initial",
+    "seconds": 5.261992
+  },
   "ed5029ad61659796629211cce21a2603f3afff1848a2879b002d28f7a0f89230": {
     "model": "gemini-helium",
     "path": "powdery_mildew/8e05784d19a50503532bceaa5af0c2eb4e779503.jpg",
@@ -407,11 +461,23 @@
     "phase": "initial",
     "seconds": 2.64754
   },
+  "f973b98bc9e819f1cd0a34e17c91cc377a18d2739b84a0b8e0486039eea591ba": {
+    "model": "gemini-helium",
+    "path": "black_rot/5dc2fa4a7f4136850b224fa7f2177ae03d5ead73.jpg",
+    "phase": "initial",
+    "seconds": 103.831105
+  },
   "fa24a539cd538f106763a1a420a8ecd4f676f81e9471e92f70bd7ed008cc2624": {
     "model": "qwen/qwen3.8-27b",
     "path": "powdery_mildew/fa54c16495df8e0ea1158d97e53b649c95917df9.jpg",
     "phase": "initial",
     "seconds": 1.136751
+  },
+  "fb2c170f260591bb1b2da55ba5ab4a6965a44267b4d6f8d59484e12fd0acbeb2": {
+    "model": "gemini-helium",
+    "path": "healthy/ee4768641a08b2420523fafa0c0c927fcf586c25.jpg",
+    "phase": "initial",
+    "seconds": 55.075191
   },
   "fb882cb8e25dc54259299523e00e34063d2fc9e9d871e053c8f662ea2f68228f": {
     "model": "gemini-helium",
@@ -430,5 +496,11 @@
     "path": "rust/6d431d958953bc75e9fef8bc8a72e52512d23996.jpg",
     "phase": "initial",
     "seconds": 20.413091
+  },
+  "ffb7e9dfa70ae83eb4bed98e2fed73ecb2b3c8948e1b8b801c6ccb19282bb705": {
+    "model": "gemini-helium",
+    "path": "alternaria_leaf_spot/05d5d1ecc5331a2499af97376df32382a9cae7f9.jpg",
+    "phase": "initial",
+    "seconds": 17.993356
   }
 }
