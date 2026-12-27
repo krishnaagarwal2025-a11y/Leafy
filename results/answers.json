@@ -175,6 +175,17 @@
     },
     "rationale": "The leaf shows a distinct, oval brown lesion with a darker border characteristic of frogeye leaf spot caused by black rot."
   },
+  "117ad1329e6d4bd75900c1f271f7755afb61930a5f1ecd0e1d22b8f63931dceb": {
+    "scores": {
+      "healthy": 0.0,
+      "black_rot": 0.12,
+      "rust": 0.8,
+      "scab": 0.03,
+      "powdery_mildew": 0.01,
+      "alternaria_leaf_spot": 0.04
+    },
+    "rationale": "The apple leaves show multiple small, circular orange-red to yellow-orange spots scattered across the upper surface, which is characteristic of apple rust."
+  },
   "11b2ecaec70fff9df7623509a59db2b665a5965e84ab6a5d1347680ad1244ef3": {
     "rationale": "The leaf is predominantly green and healthy, but features a distinct, small, reddish-brown circular spot on the left side which is characteristic of early black rot or frogeye leaf spot lesions.",
     "scores": {
@@ -416,6 +427,17 @@
       "rust": 0.02,
       "scab": 0.01
     }
+  },
+  "1ffde802710c84e69c7456bb42f3bdd466a59125abf699c44a56c0c20bcfcd6c": {
+    "scores": {
+      "healthy": 0.02,
+      "black_rot": 0.03,
+      "rust": 0.01,
+      "scab": 0.05,
+      "powdery_mildew": 0.87,
+      "alternaria_leaf_spot": 0.02
+    },
+    "rationale": "The leaf is covered in a white, powdery fungal coating and shows upward curling with slight browning at the margins, which are characteristic signs of powdery mildew."
   },
   "20eb4589f3d0cfd569c358ec05b160d15545ab0b41d1f96ddc9224ec3338c46e": {
     "scores": {
@@ -2627,6 +2649,17 @@
       "rust": 0.0,
       "scab": 0.0
     }
+  },
+  "d1c0f607f56e6b85bb021dd11a1cbcdeecb772c5ec665be1621b99155953b01d": {
+    "scores": {
+      "healthy": 0.01,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.02,
+      "powdery_mildew": 0.94,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The leaf is covered in a distinctive white, powdery fungal coating typical of powdery mildew."
   },
   "d29378f71ac8ba17b7a8a3c1a449a7991b9608576bfd26c9987ffe8ba7156e5b": {
     "rationale": "The leaf appears generally healthy with vibrant green coloration and no distinct lesions, spots, or powdery growths typical of the diseases listed.",
