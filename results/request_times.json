@@ -185,6 +185,12 @@
     "phase": "initial",
     "seconds": 21.368679
   },
+  "417eb65f0c22e109a7ac881c072bfdfb6c367a359b5d681c78f2a430c0e2712b": {
+    "model": "gemini-helium",
+    "path": "healthy/948464c779910a17f4beb02aaa09a5f046d5fa2a.jpg",
+    "phase": "initial",
+    "seconds": 58.185701
+  },
   "435cdefe86503e2d359a8e050042bbd5b2e1c8bfbff08a202acb5498ec7df686": {
     "model": "gemini-helium",
     "path": "black_rot/ae84775289f90eaaa5240533a45baf0650182ba1.jpg",
@@ -202,6 +208,18 @@
     "path": "rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg",
     "phase": "initial",
     "seconds": 2.658731
+  },
+  "4b7526f31dd018640ccda76e606929cd1ebb0c649e0eea861a03ffb545ed3500": {
+    "model": "gemini-helium",
+    "path": "black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg",
+    "phase": "initial",
+    "seconds": 30.941701
+  },
+  "4c86ccc65a1717ebddf5cec2a73e69335bda1804ce81e1470570f7fc909b20f2": {
+    "model": "gemini-helium",
+    "path": "black_rot/8370cf9f2f78e269ad38fda16a9fc4ba5c094e2d.jpg",
+    "phase": "initial",
+    "seconds": 31.265005
   },
   "4e62fb2d493a52463268a38cb3568c0e39e89556809169624dad5b10c80ed302": {
     "model": "gemini-helium",
@@ -467,6 +485,12 @@
     "phase": "initial",
     "seconds": 4.476592
   },
+  "be2d6629ea6ae4134a1119ec10cb9a13fd926b8f38767c56d59384fc4d1ec172": {
+    "model": "gemini-helium",
+    "path": "rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg",
+    "phase": "initial",
+    "seconds": 2.820111
+  },
   "c28877ef54cf12fa6e24682da36ec6069cbdd04dbab50c3d01594069be88fc04": {
     "model": "gemini-helium",
     "path": "rust/141f7309ab681294e3c4faaf1b34b673edad5f94.jpg",
@@ -478,6 +502,12 @@
     "path": "powdery_mildew/03bbf6e65db5a89dcbce6baca4f88fb0c89f8b6f.jpg",
     "phase": "initial",
     "seconds": 71.666273
+  },
+  "c3bfbaccc8bec6c03aad58e92e54bc24551a6ded1b2b62b6609e2cf991cc8fc7": {
+    "model": "gemini-helium",
+    "path": "rust/26d023a620be0427b513bae8f0f04f27791279a4.jpg",
+    "phase": "initial",
+    "seconds": 37.443797
   },
   "c4dfecd59a0fdcde130205ff6b7b8b3021adb42c4592d1029db8f6c4d004ddba": {
     "model": "qwen/qwen3.8-27b",

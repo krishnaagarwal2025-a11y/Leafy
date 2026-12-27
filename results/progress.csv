@@ -25,7 +25,7 @@ healthy/5f637f8487d764878df51da792ac99f0b3536ab5.jpg,validation,healthy,healthy,
 healthy/ee4768641a08b2420523fafa0c0c927fcf586c25.jpg,validation,healthy,healthy,healthy
 healthy/608aca4c6603a29c41c953f5b9287b8d63fe35e4.jpg,validation,healthy,healthy,healthy
 healthy/6c8678249d3db16e1b1d2be1e51a38985ebd1d70.jpg,validation,healthy,healthy,healthy
-healthy/948464c779910a17f4beb02aaa09a5f046d5fa2a.jpg,validation,healthy,,healthy
+healthy/948464c779910a17f4beb02aaa09a5f046d5fa2a.jpg,validation,healthy,healthy,healthy
 healthy/a92fc45056cd3d55203738836cbdd9fb7ad89309.jpg,validation,healthy,,healthy
 healthy/6ce860dbf500daa6df07f5ded4f297e104538b03.jpg,validation,healthy,,healthy
 healthy/15c8791aa82390e32ae97f97e2592d94da0840de.jpg,validation,healthy,,healthy
@@ -40,7 +40,7 @@ black_rot/ef5be581b552e38aef83d8456ba4623fea78e1a7.jpg,test,black_rot,black_rot,
 black_rot/7191cd4add048f2b40ed3030df65d9cdbdba888d.jpg,test,black_rot,black_rot,scab
 black_rot/8bf5a25cfd03ea1e4c391f14009729ee866288bc.jpg,test,black_rot,black_rot,rust
 black_rot/d091de447af4dfc1adaa7799f4a3cd84d74f0eb8.jpg,test,black_rot,scab,black_rot
-black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg,test,black_rot,,rust
+black_rot/3e48fb7532f7729cfdb26f20482b2748495d4f50.jpg,test,black_rot,black_rot,rust
 black_rot/9719f3b66b26cb474d74f70676535bc5011c5ed5.jpg,test,black_rot,,black_rot
 black_rot/c6ffe11b8cf1888b589253d4fe1bfe13cd6ca9aa.jpg,test,black_rot,,rust
 black_rot/5b5a079e0834b7fa702f07850d6b32e147c05580.jpg,test,black_rot,,black_rot
@@ -55,7 +55,7 @@ black_rot/d75e680318604b0dca278c6836d288335219f37e.jpg,validation,black_rot,heal
 black_rot/5dc2fa4a7f4136850b224fa7f2177ae03d5ead73.jpg,validation,black_rot,black_rot,rust
 black_rot/f9751e5062f91e108b8102e95115bb1d408e570c.jpg,validation,black_rot,black_rot,black_rot
 black_rot/655c9029a4a5e6dd597eadb92efc10b2291d46f4.jpg,validation,black_rot,black_rot,black_rot
-black_rot/8370cf9f2f78e269ad38fda16a9fc4ba5c094e2d.jpg,validation,black_rot,,rust
+black_rot/8370cf9f2f78e269ad38fda16a9fc4ba5c094e2d.jpg,validation,black_rot,black_rot,rust
 black_rot/2fcc1bdce0fa37d81dedf98f8a5916bb80394e41.jpg,validation,black_rot,,black_rot
 black_rot/bc5324dfad2137f4839d4e3da9b9108fc14a76b0.jpg,validation,black_rot,,black_rot
 black_rot/528f64940eb2a89115c63fd94d8bdb86819b8b69.jpg,validation,black_rot,,rust
@@ -70,7 +70,7 @@ rust/041d6591327c9c7205b5864a652eadecadac11e5.jpg,test,rust,rust,rust
 rust/d19c7c42717ca920f3fd16bed0add8de02595049.jpg,test,rust,rust,rust
 rust/54e3ac107346ecbf95071d25f9aa2f8e2e5c5fb1.jpg,test,rust,rust,rust
 rust/5c383e90e0477571730a7bb4fe64f06004a02762.jpg,test,rust,rust,rust
-rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg,test,rust,,black_rot
+rust/fe685785c23e305c60b7a324b1704a2f2ea15978.jpg,test,rust,rust,black_rot
 rust/d94294eda3f69373e8e5ffedc191ce9b7ab17136.jpg,test,rust,,rust
 rust/fbd301f3c103a79e702ee521fa17097dcff8f0f2.jpg,test,rust,,rust
 rust/d0134e8bf226a40f5e98eea03d14920dd6ecbd64.jpg,test,rust,,rust
@@ -85,7 +85,7 @@ rust/40195d16c128e6a044d79efa496ccf3f0cb579e6.jpg,validation,rust,rust,rust
 rust/26b9e6b533b626bf1f1a5b4bf272af3006934d55.jpg,validation,rust,rust,rust
 rust/6d431d958953bc75e9fef8bc8a72e52512d23996.jpg,validation,rust,rust,rust
 rust/a3039e5734a7b16dd778573486459ee52bbc79a7.jpg,validation,rust,rust,rust
-rust/26d023a620be0427b513bae8f0f04f27791279a4.jpg,validation,rust,,rust
+rust/26d023a620be0427b513bae8f0f04f27791279a4.jpg,validation,rust,rust,rust
 rust/ec99fe2621a32f817074494cd997ee51988b1dc4.jpg,validation,rust,,rust
 rust/a202f736a4e99530cbbb178852a3fa5b88985a72.jpg,validation,rust,,rust
 rust/7c5c2a2df70165a997ab583b6c61de9fb33139cb.jpg,validation,rust,,black_rot
