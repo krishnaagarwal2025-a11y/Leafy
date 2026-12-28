@@ -208,6 +208,17 @@
       "scab": 0.01
     }
   },
+  "11f42d267abe87d6712d14d4bd05f6c570e6d746abf3bb282fa6d14784ee0be1": {
+    "scores": {
+      "healthy": 0.05,
+      "black_rot": 0.65,
+      "rust": 0.05,
+      "scab": 0.1,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.13
+    },
+    "rationale": "The leaf shows several small, circular, purplish-brown lesions scattered across the surface, which are characteristic of frogeye leaf spot caused by black rot."
+  },
   "124d2450dbb10288352bec482d8d90c50a89b02143d25bed00083a7021113e23": {
     "rationale": "The leaf appears uniformly green with no visible spots, lesions, or discoloration typical of diseases like rust, scab, or black rot.",
     "scores": {
