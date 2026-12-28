@@ -13,7 +13,7 @@ CITH = ('https://data.mendeley.com/public-files/datasets/gm6mfz8fz6/files/'
         '76c37961-a3c9-4c4e-b446-631bea237746/file_downloaded')
 
 
-def restore_cith(rows):
+def restore_cith(rows, root=ROOT):
     if not rows:
         return
     def read(start, n):
@@ -35,7 +35,7 @@ def restore_cith(rows):
             b = zlib.decompress(b,-15)
         if hashlib.sha256(b).hexdigest()!=r['sha256']:
             raise ValueError('CITH image changed')
-        (ROOT/(r['image_id']+'.jpg')).write_bytes(b)
+        (root/(r['image_id']+'.jpg')).write_bytes(b)
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(fetch_one,rows))
 
@@ -45,10 +45,18 @@ def restore():
     frozen = records(OUT/'replay.csv')
     base = {r['blob_sha']:r for r in records(BASE)}
     need = [base[r['file'][:-4]] for r in frozen if r['source']=='v2']
+    with ThreadPoolExecutor(5) as pool:
+        list(pool.map(acquire,need))
+    restore_field(records(OUT/'field.csv'), ROOT)
+    pack(frozen)
+
+
+def restore_field(rows, root):
+    root.mkdir(parents=True,exist_ok=True)
     pages = {}
     cith = []
-    for r in records(OUT/'field.csv'):
-        if (ROOT/(r['image_id']+'.jpg')).exists():
+    for r in rows:
+        if (root/(r['image_id']+'.jpg')).exists():
             continue
         if r['revision']=='gm6mfz8fz6/1':
             cith.append(r)
@@ -70,17 +78,21 @@ def restore():
                 if (REV not in url or entry['image_id']!=r['image_id'] or
                         entry['label_names']!=[r['label']]):
                     raise ValueError('Dataset revision or metadata changed')
-                path = ROOT/(r['image_id']+'.jpg')
+                path = root/(r['image_id']+'.jpg')
                 if not path.exists():
                     response = s.get(url,timeout=60)
                     response.raise_for_status()
                     path.write_bytes(response.content)
 
     with ThreadPoolExecutor(5) as pool:
-        list(pool.map(acquire,need))
         list(pool.map(fetch,pages))
-    restore_cith(cith)
-    pack(frozen)
+    restore_cith(cith,root)
+
+    for r in rows:
+        file = root/(r['image_id']+'.jpg')
+        if hashlib.sha256(file.read_bytes()).hexdigest()!=r['sha256']:
+            raise ValueError(f'Field checksum mismatch: {file}')
+
 
 
 if __name__=='__main__':

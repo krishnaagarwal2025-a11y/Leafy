@@ -62,7 +62,10 @@ def bars(values):
 
 
 @st.cache_resource(show_spinner=False)
-def load_pipeline():
+def load_pipeline(v23=False):
+    if v23 and not public_demo:
+        from leafy.v2.inference23 import V23Pipeline
+        return V23Pipeline(), "v2.3"
     try:
         from leafy.v2.inference_v2 import V2Pipeline
         return V2Pipeline(allow_download=True), "v2"
@@ -92,6 +95,9 @@ def example(path):
 
 @st.cache_data(show_spinner=False, max_entries=24)
 def neighbor_thumb(hit_path, repo, source_path, source_revision, blob_sha):
+    if repo == "local-field" and not public_demo:
+        from leafy.v2.inference23 import field_preview
+        return field_preview(hit_path, blob_sha)
     if repo and source_path and source_revision:
         return reference_v2({
             "path": hit_path,
@@ -116,7 +122,10 @@ def show_result(result, maps, image, pipe, mode_tag):
     d, case = result["decision"], result["evidence"]
     action = {"defer": "Deferred", "retain": "Retained", "revise": "Revised"}[d["action"]]
     ver_label = "Leafy V2" if is_v2 else "Leafy V1 (fallback)"
-    if result.get("controller") == "v2.1":
+    if result.get("controller") == "v2.3":
+        ver_label = "Leafy V2.3 preview"
+        st.warning("Research preview only. This version misclassified 15 of 25 unsupported mosaic photos and made more errors on field uploads than V2.2.")
+    elif result.get("controller") == "v2.1":
         ver_label = "Leafy V2.1 preview"
     st.markdown(f"""<div class="call {d['action']}"><div class="eyebrow">{action} · {ver_label}</div>
         <div class="answer">{label(d['final'])}</div>{result['explanation']}</div>""", unsafe_allow_html=True)
@@ -191,6 +200,8 @@ def show_result(result, maps, image, pipe, mode_tag):
         st.caption("Set strength to zero to see the exact padded input view.")
     with neighbors:
         count_label = "5,411 deduplicated V2" if is_v2 else "418 V1"
+        if mode_tag == "v2.3":
+            count_label = f"{result['index_size']:,} V2.3"
         st.write(f"Five nearest training images ({count_label} train embeddings · CLIP ViT-B/32 cosine similarity)")
         for col, hit in zip(st.columns(5), result["neighbors"]):
             with col:
@@ -207,6 +218,8 @@ def show_result(result, maps, image, pipe, mode_tag):
                 except (OSError, ValueError, KeyError):
                     st.caption("Preview unavailable")
                 st.caption(f"{label(hit['label'])} · {hit['similarity']:.3f}")
+        if mode_tag == "v2.3":
+            st.caption("Field sources include Plant Pathology 2021 and ICAR-CITH. Local field previews use SHA-256.")
         tag("Similarity-weighted neighbor support")
         bars(case["support"])
         st.caption(
@@ -222,10 +235,11 @@ def show_result(result, maps, image, pipe, mode_tag):
             st.write(f"**Top CLIP similarity** · {case['max_sim']:.4f}  ·  **Retrieval support (initial)** · {case['support_initial']:.1%}")
             if d.get("flag_reasons"):
                 st.write("**Trigger reasons** · " + ", ".join(r.replace("_", " ") for r in d["flag_reasons"]))
-            if result.get("controller") == "v2.1":
+            if result.get("controller") in ("v2.1", "v2.3"):
                 st.write(f"**Retrieval reliability** · {case['retrieval_reliability']:.3f} "
                          f"· {case['independent_blobs']} unique images")
-                st.caption(f"Original V2 action · {result['baseline_decision']['action']}")
+                if mode_tag != "v2.3":
+                    st.caption(f"Original V2 action · {result['baseline_decision']['action']}")
             elif d["rechecked"]:
                 st.write(f"**Second-look candidate** · {label(d['candidate'])} (margin {d['margin']:+.4f})")
         elif d["rechecked"]:
@@ -326,7 +340,9 @@ with left:
                 st.caption("Basic CPU quality checks active (adaptive GrabCut mask preview available when OpenCV is installed locally).")
 
     use_tta = st.checkbox("Use 4-view TTA (recommended)", value=True, key="v2_use_tta")
-    preview = (not public_demo and use_tta and
+    v23 = (not public_demo and use_tta and
+           st.checkbox("Preview local V2.3 on next analysis", value=False))
+    preview = (not public_demo and use_tta and not v23 and
                st.checkbox("Preview V2.1 controller on next analysis", value=False))
     start = st.button("Analyze leaf", type="primary", width="stretch", disabled=image is None)
     st.caption("The first run downloads verified Leafy V2 weights from GitHub Release `v2.0-kaggle-t4` (~158 MB + CLIP).")
@@ -336,8 +352,8 @@ with right:
     if start:
         with st.spinner("Loading Leafy V2 models and examining this leaf…"):
             try:
-                pipe, mode_tag = load_pipeline()
-                if mode_tag == "v2":
+                pipe, mode_tag = load_pipeline(v23)
+                if mode_tag in ("v2", "v2.3"):
                     out = pipe.analyze(image, use_tta=use_tta)
                     if preview:
                         from leafy.v2.controller_v21 import apply
@@ -348,8 +364,8 @@ with right:
             except Exception as exc:
                 st.error(f"Analysis failed ({type(exc).__name__}). Check connectivity or release asset checksums.")
     if "analysis" in st.session_state:
-        pipe, _ = load_pipeline()
         res_obj, maps_obj, mode_tag = st.session_state.analysis
+        pipe, _ = load_pipeline(mode_tag == "v2.3")
         show_result(res_obj, maps_obj, image, pipe, mode_tag)
     else:
         st.title("What does the leaf show?")

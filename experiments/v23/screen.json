@@ -1,0 +1,12 @@
+{
+  "exclusions": {
+    "duplicate_rust": 181,
+    "missing_rust": 14,
+    "duplicate_scab": 52,
+    "missing_scab": 18,
+    "duplicate_alternaria_leaf_spot": 31
+  },
+  "external": 437,
+  "retained": 298,
+  "minimum_distance": 7
+}
