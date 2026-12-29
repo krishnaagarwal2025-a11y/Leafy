@@ -1,0 +1,23 @@
+{
+  "without_review": {
+    "total": 1165,
+    "correct": 995,
+    "wrong": 7,
+    "deferred": 163,
+    "coverage": 0.8600858369098713,
+    "accuracy_issued": 0.9930139720558883
+  },
+  "final": {
+    "total": 1165,
+    "correct": 1019,
+    "wrong": 8,
+    "deferred": 138,
+    "coverage": 0.8815450643776824,
+    "accuracy_issued": 0.9922103213242454
+  },
+  "ood": {
+    "normal": 1037,
+    "caution": 116,
+    "reject": 12
+  }
+}
