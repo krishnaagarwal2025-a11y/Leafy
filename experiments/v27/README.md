@@ -54,3 +54,15 @@ e8cf33583560a8b2d339ed095fd7782c59539e4b99cc033582d531f6439bb264  Leafy27-result
 ad1b1ffbb5e278af6ceaceed5f7ac50f899fdf8e4ed06d706c2f846295f0aad0  convnext_tiny.pt
 374e889a240ab44de3be144634d53091ecc9fb394403ece04dd23215fe15cb78  efficientnet_b3.pt
 ~~~
+
+## Verified field replay
+
+See the [437-image comparison](comparison.md) and [image-level decisions](predictions.csv). Both downloaded checkpoints verified. The comparison changes weights only and keeps the V2.6 controller fixed. Keep the candidate offline.
+
+With verified V2.7 weights, the earlier local upload collection, V2.5 logits, CLIP cache, reference banks and V2.6 profile available, run the following. The HTML renderer uses Python Markdown.
+
+~~~sh
+python -m leafy.v2.replay27
+python -m leafy.v2.report27
+python -m leafy.v2.render27
+~~~

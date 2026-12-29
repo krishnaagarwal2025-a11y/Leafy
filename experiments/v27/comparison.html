@@ -1,0 +1,429 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leafy V2.7 field comparison</title><style>body{max-width:1050px;margin:3em auto;padding:0 4vw;font:16px/1.55 Segoe UI,sans-serif;color:#193e34}
+    aside{background:#edf5f1;padding:1.3em;border-radius:12px}aside p{margin:0 0 1em}
+    .row{display:grid;grid-template-columns:55px 1fr 270px;gap:10px;align-items:center;margin:.4em 0;font-size:14px}
+    .track{display:flex;height:16px;background:#cfdbdb}i{background:#13805c}i+i{background:#d96528}
+    h2{margin-top:1.6em;border-top:2px solid #cfdbdb;padding-top:.6em}
+    table{border-collapse:collapse;font-size:14px;width:100%;white-space:nowrap}
+    th,td{padding:8px}th{background:#134738;color:white}tr:nth-child(even){background:#eef5f2}
+    .scroll{overflow:auto}a{color:#086747}p{max-width:90ch}
+    @media(max-width:650px){.row{grid-template-columns:45px 1fr}span{grid-column:2}}
+    @media print{*{print-color-adjust:exact}table,aside{break-inside:avoid}h2,h3{break-after:avoid}td,th{padding:3px}}</style><body><h1>Leafy V2.7 | 437-image regression report</h1>
+<p><strong>Keep V2 live.</strong> V2.7 correctly diagnosed 67 of 412 supported uploads, eight more than V2.6 but 23 fewer than V2. Among the 71 diagnoses issued, 67 were correct (94.4%). This excludes 341 deferrals. Live V2 figures come from the saved replay, not new web requests.</p>
+<h2>What changed</h2>
+<ul>
+<li>Both CNNs improved by about 4.6 percentage points in forced classification accuracy. ConvNeXt-Tiny recognized 14 more healthy leaves. EfficientNet-B3 recognized ten more healthy leaves and ten more rust cases.</li>
+<li>V2.7 answered 16 cases previously deferred by V2.6, getting 13 right. It deferred five prior correct calls and five prior errors. The remaining prior error persisted. None of the six prior errors became a correct diagnosis.</li>
+<li>Scab accounted for all four supported mistakes. Three were labeled rust and one Alternaria. Only five of 97 scab cases were correctly diagnosed. Both unsupported mosaic mistakes also received Alternaria labels.</li>
+<li>Removing disagreement review would leave 65 correct and three wrong. The review added two correct diagnoses and one error. Low confidence and the OOD gate together account for 270 of 341 supported deferrals.</li>
+<li>On the earlier 228 field validation images, macro-F1 fell from 0.880 to 0.870 for ConvNeXt-Tiny and from 0.913 to 0.911 for EfficientNet-B3. The replay gains vary by dataset. Prioritize field scab examples, validation-only recalibration and comparison at equal coverage before promotion.</li>
+</ul>
+<h2>Verification and method</h2>
+<p>Both epoch-five checkpoints passed archive and weight hash checks, strict loading, validation ID and label checks, validation score reproduction and three sampled CPU logit checks per model.</p>
+<p>Four views per image. The comparison swaps the CNN weights only. It freezes the V2.6 temperatures, class thresholds, trust, seven-neighbor evidence, OOD gate and disagreement review. V2.6 labels and reasons were reproduced on all 437 hashes before scoring. No upload labels were used for fitting.</p>
+<aside><strong>412 supported uploads per version</strong><p>Green = correct &nbsp; Orange = wrong &nbsp; Grey = deferred</p><div class="row"><b>V2.0</b>
+          <div class="track"><i style="width:21.844660%"></i><i style="width:4.126214%"></i></div>
+          <span>90 correct &middot; 17 wrong &middot; 305 deferred</span></div><div class="row"><b>V2.1</b>
+          <div class="track"><i style="width:16.019417%"></i><i style="width:3.155340%"></i></div>
+          <span>66 correct &middot; 13 wrong &middot; 333 deferred</span></div><div class="row"><b>V2.2</b>
+          <div class="track"><i style="width:11.650485%"></i><i style="width:1.941748%"></i></div>
+          <span>48 correct &middot; 8 wrong &middot; 356 deferred</span></div><div class="row"><b>V2.3</b>
+          <div class="track"><i style="width:25.000000%"></i><i style="width:11.165049%"></i></div>
+          <span>103 correct &middot; 46 wrong &middot; 263 deferred</span></div><div class="row"><b>V2.4</b>
+          <div class="track"><i style="width:6.310680%"></i><i style="width:0.485437%"></i></div>
+          <span>26 correct &middot; 2 wrong &middot; 384 deferred</span></div><div class="row"><b>V2.5</b>
+          <div class="track"><i style="width:16.262136%"></i><i style="width:1.941748%"></i></div>
+          <span>67 correct &middot; 8 wrong &middot; 337 deferred</span></div><div class="row"><b>V2.6</b>
+          <div class="track"><i style="width:14.320388%"></i><i style="width:1.456311%"></i></div>
+          <span>59 correct &middot; 6 wrong &middot; 347 deferred</span></div><div class="row"><b>V2.7</b>
+          <div class="track"><i style="width:16.262136%"></i><i style="width:0.970874%"></i></div>
+          <span>67 correct &middot; 4 wrong &middot; 341 deferred</span></div></aside><h2>Supported cases</h2>
+<p>Coverage counts issued diagnoses out of 412. Accuracy uses only issued diagnoses. Yield counts correct diagnoses out of 412. Mosaic deferrals are desirable and excluded from these denominators.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Version</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Deferred</th>
+<th style="text-align: right;">Coverage</th>
+<th style="text-align: right;">Accuracy</th>
+<th style="text-align: right;">Yield</th>
+<th style="text-align: right;">Mosaic deferred</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V2.0</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">305</td>
+<td style="text-align: right;">26.0%</td>
+<td style="text-align: right;">84.1%</td>
+<td style="text-align: right;">21.8%</td>
+<td style="text-align: right;">24/25</td>
+</tr>
+<tr>
+<td>V2.1</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">333</td>
+<td style="text-align: right;">19.2%</td>
+<td style="text-align: right;">83.5%</td>
+<td style="text-align: right;">16.0%</td>
+<td style="text-align: right;">25/25</td>
+</tr>
+<tr>
+<td>V2.2</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">356</td>
+<td style="text-align: right;">13.6%</td>
+<td style="text-align: right;">85.7%</td>
+<td style="text-align: right;">11.7%</td>
+<td style="text-align: right;">25/25</td>
+</tr>
+<tr>
+<td>V2.3</td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">263</td>
+<td style="text-align: right;">36.2%</td>
+<td style="text-align: right;">69.1%</td>
+<td style="text-align: right;">25.0%</td>
+<td style="text-align: right;">10/25</td>
+</tr>
+<tr>
+<td>V2.4</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">384</td>
+<td style="text-align: right;">6.8%</td>
+<td style="text-align: right;">92.9%</td>
+<td style="text-align: right;">6.3%</td>
+<td style="text-align: right;">25/25</td>
+</tr>
+<tr>
+<td>V2.5</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">337</td>
+<td style="text-align: right;">18.2%</td>
+<td style="text-align: right;">89.3%</td>
+<td style="text-align: right;">16.3%</td>
+<td style="text-align: right;">23/25</td>
+</tr>
+<tr>
+<td>V2.6</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">347</td>
+<td style="text-align: right;">15.8%</td>
+<td style="text-align: right;">90.8%</td>
+<td style="text-align: right;">14.3%</td>
+<td style="text-align: right;">24/25</td>
+</tr>
+<tr>
+<td>V2.7</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">341</td>
+<td style="text-align: right;">17.2%</td>
+<td style="text-align: right;">94.4%</td>
+<td style="text-align: right;">16.3%</td>
+<td style="text-align: right;">23/25</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Individual CNNs before deferral</h2>
+<p>Forced six-class predictions on all 412 supported images. Each class column gives correct predictions over its reference count.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Weights</th>
+<th style="text-align: right;">Accuracy</th>
+<th style="text-align: right;">Macro-F1</th>
+<th style="text-align: right;">Healthy</th>
+<th style="text-align: right;">Black rot</th>
+<th style="text-align: right;">Rust</th>
+<th style="text-align: right;">Scab</th>
+<th style="text-align: right;">Mildew</th>
+<th style="text-align: right;">Alternaria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v26_convnext_tiny</td>
+<td style="text-align: right;">53.4%</td>
+<td style="text-align: right;">0.624</td>
+<td style="text-align: right;">81/144</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">36/91</td>
+<td style="text-align: right;">25/97</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">59/60</td>
+</tr>
+<tr>
+<td>v26_efficientnet_b3</td>
+<td style="text-align: right;">57.0%</td>
+<td style="text-align: right;">0.548</td>
+<td style="text-align: right;">93/144</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">39/91</td>
+<td style="text-align: right;">25/97</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">59/60</td>
+</tr>
+<tr>
+<td>v27_convnext_tiny</td>
+<td style="text-align: right;">58.0%</td>
+<td style="text-align: right;">0.648</td>
+<td style="text-align: right;">95/144</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">38/91</td>
+<td style="text-align: right;">27/97</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">60/60</td>
+</tr>
+<tr>
+<td>v27_efficientnet_b3</td>
+<td style="text-align: right;">61.7%</td>
+<td style="text-align: right;">0.618</td>
+<td style="text-align: right;">103/144</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">49/91</td>
+<td style="text-align: right;">24/97</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">59/60</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Correct / wrong / deferred</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Reference</th>
+<th style="text-align: right;">Count</th>
+<th style="text-align: right;">V2</th>
+<th style="text-align: right;">V2.6</th>
+<th style="text-align: right;">V2.7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>supported</td>
+<td style="text-align: right;">412</td>
+<td style="text-align: right;">90 / 17 / 305</td>
+<td style="text-align: right;">59 / 6 / 347</td>
+<td style="text-align: right;">67 / 4 / 341</td>
+</tr>
+<tr>
+<td>mosaic</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">0 / 1 / 24</td>
+<td style="text-align: right;">0 / 1 / 24</td>
+<td style="text-align: right;">0 / 2 / 23</td>
+</tr>
+<tr>
+<td>prior170</td>
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">37 / 3 / 105</td>
+<td style="text-align: right;">44 / 0 / 101</td>
+<td style="text-align: right;">46 / 1 / 98</td>
+</tr>
+<tr>
+<td>PlantDoc</td>
+<td style="text-align: right;">267</td>
+<td style="text-align: right;">53 / 14 / 200</td>
+<td style="text-align: right;">15 / 6 / 246</td>
+<td style="text-align: right;">21 / 3 / 243</td>
+</tr>
+<tr>
+<td>healthy</td>
+<td style="text-align: right;">144</td>
+<td style="text-align: right;">24 / 4 / 116</td>
+<td style="text-align: right;">16 / 0 / 128</td>
+<td style="text-align: right;">19 / 0 / 125</td>
+</tr>
+<tr>
+<td>black_rot</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">5 / 0 / 5</td>
+<td style="text-align: right;">4 / 0 / 6</td>
+<td style="text-align: right;">4 / 0 / 6</td>
+</tr>
+<tr>
+<td>rust</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">23 / 4 / 64</td>
+<td style="text-align: right;">9 / 2 / 80</td>
+<td style="text-align: right;">12 / 0 / 79</td>
+</tr>
+<tr>
+<td>scab</td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">16 / 7 / 74</td>
+<td style="text-align: right;">5 / 4 / 88</td>
+<td style="text-align: right;">5 / 4 / 88</td>
+</tr>
+<tr>
+<td>powdery_mildew</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4 / 0 / 6</td>
+<td style="text-align: right;">4 / 0 / 6</td>
+<td style="text-align: right;">5 / 0 / 5</td>
+</tr>
+<tr>
+<td>alternaria_leaf_spot</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">18 / 2 / 40</td>
+<td style="text-align: right;">21 / 0 / 39</td>
+<td style="text-align: right;">22 / 0 / 38</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Paired changes on supported images</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>V2.6 to V2.7</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Deferred</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>correct</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>wrong</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>defer</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">331</td>
+</tr>
+</tbody>
+</table></div>
+<h2>V2.7 decisions</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Reason</th>
+<th style="text-align: right;">Supported</th>
+<th style="text-align: right;">Mosaic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>agreement</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>evidence_supported</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>low_confidence</td>
+<td style="text-align: right;">155</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr>
+<td>outside_reference_distribution</td>
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>strong_opposition</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>uncertain_domain</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>unconfirmed_alternaria</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>weak_evidence</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>weak_proposer</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Incorrect calls including unsupported images</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Reference</th>
+<th>V2.6</th>
+<th>V2.7</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p3.jpg</td>
+<td>scab</td>
+<td>defer</td>
+<td>rust</td>
+<td>agreement</td>
+</tr>
+<tr>
+<td>f204.jpg</td>
+<td>apple_mosaic</td>
+<td>alternaria_leaf_spot</td>
+<td>alternaria_leaf_spot</td>
+<td>agreement</td>
+</tr>
+<tr>
+<td>f208.jpg</td>
+<td>apple_mosaic</td>
+<td>defer</td>
+<td>alternaria_leaf_spot</td>
+<td>agreement</td>
+</tr>
+<tr>
+<td>g034.jpg</td>
+<td>scab</td>
+<td>defer</td>
+<td>rust</td>
+<td>agreement</td>
+</tr>
+<tr>
+<td>g084.jpg</td>
+<td>scab</td>
+<td>defer</td>
+<td>rust</td>
+<td>evidence_supported</td>
+</tr>
+<tr>
+<td>g107.jpg</td>
+<td>scab</td>
+<td>alternaria_leaf_spot</td>
+<td>alternaria_leaf_spot</td>
+<td>agreement</td>
+</tr>
+</tbody>
+</table></div>
+<p>These uploads have informed earlier design choices. PlantDoc generic leaf labels are healthy proxies. Black rot and powdery mildew have only ten images each. Use a fresh orchard holdout before deployment. The frozen V2.6 calibration may transfer poorly to new weights. Refit on validation only before testing a revised controller.</p>
+<p>See <a href="predictions.csv">predictions</a>, <a href="metrics.json">metrics</a>, <a href="gpu_results.json">checkpoint verification</a> and <a href="common_validation.json">common validation</a>.</p></body></html>

@@ -37,3 +37,34 @@ class Field27Tests(unittest.TestCase):
             compile("".join(cell["source"]), "Leafy27", "exec")
         self.assertIn("version='2.7'", "".join(notebook["cells"][-1]["source"]))
         self.assertIn("leafy27.zip", "".join(notebook["cells"][0]["source"]))
+
+    def test_replay_accounting(self):
+        baseline = {r["sha256"]:r for r in records(Path("experiments/v26/predictions.csv"))}
+        rows = records(OUT / "predictions.csv")
+        self.assertEqual(len(rows), 437)
+        self.assertEqual({r["sha256"] for r in rows}, set(baseline))
+        self.assertEqual(len(baseline), 437)
+        for row in rows:
+            old = baseline[row["sha256"]]
+            for k in ("v26", "truth", "cohort", "ood"):
+                self.assertEqual(row[k], old[k])
+            if row["ood"] == "reject":
+                self.assertFalse(row["v27"])
+            if row["v27"]:
+                self.assertIn(row["v27"], (row["v27_convnext_tiny"], row["v27_efficientnet_b3"]))
+        metrics = json.loads((OUT / "metrics.json").read_text())
+        for key, n in (("supported",412), ("mosaic",25)):
+            group = [r for r in rows if (r["truth"] == "apple_mosaic") == (key == "mosaic")]
+            self.assertEqual(len(group), n)
+            for version, m in metrics[key].items():
+                self.assertEqual(m["correct"], sum(r[version] == r["truth"] for r in group))
+                self.assertEqual(m["deferred"], sum(not r[version] for r in group))
+                self.assertEqual(m["correct"] + m["wrong"] + m["deferred"], n)
+
+    def test_checkpoint_selection(self):
+        verified = json.loads((OUT / "gpu_results.json").read_text())
+        colab = json.loads((OUT / "colab_history.json").read_text())
+        for k in ("convnext_tiny", "efficientnet_b3"):
+            self.assertEqual(verified[k]["history"], colab[k]["history"])
+            self.assertEqual(verified[k]["epoch"], colab[k]["epoch"])
+            self.assertIn(verified[k]["sha256"], (OUT / "README.md").read_text())
