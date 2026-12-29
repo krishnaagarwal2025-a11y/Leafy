@@ -1,6 +1,13 @@
 # Leafy V2.4 research checkpoint
 
-Local candidate only. Keep V2 deployed. GPU training and end-to-end evaluation remain pending. Both training loops passed a two-image CPU smoke check. No V2.4 weights were produced by that check.
+The [Colab T4 run](https://colab.research.google.com/drive/1tboXKS61PTxY5hQjzZElU3erUN5shDkN) completed five epochs per model. The notebook verified the training ZIP and both V2 parents. See colab_history.json for the observed validation macro-F1 at each epoch. Epoch zero uses the original checkpoint. Selection maximizes the mean of both validation scores.
+
+| Model | Selected epoch | Field before | Field after | Original before | Original after |
+|---|---:|---:|---:|---:|---:|
+| ConvNeXt-Tiny | 4 | 0.5184 | 0.8801 | 0.9780 | 0.9674 |
+| EfficientNet-B3 | 5 | 0.6122 | 0.9134 | 0.9822 | 0.9603 |
+
+The 228 field validation images cover five classes, excluding black rot. The original 812 validation images cover six. These scores are for checkpoint selection only. Independent evaluation with the OOD gate remains pending. V2 stays deployed. The ZIP generated in temporary Colab storage is 143,679,029 bytes. Verify the imported checkpoints before use.
 
 ## Expanded training data
 
