@@ -11,23 +11,24 @@ from leafy.v2.tune22 import tune
 from leafy.v2.verify22 import verify
 
 
-def main():
+def main(root=ROOT, out=OUT, version="2.4"):
+    tag = version.replace(".", "")
     parser=argparse.ArgumentParser()
     group=parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--smoke",action="store_true")
     group.add_argument("--results")
     args=parser.parse_args()
     torch.set_num_threads(2)
-    bundle=ROOT/"leafy24.zip"
-    inputs=ROOT/"inputs"
-    folder=ROOT/"gpu"
-    if sha(bundle) not in (OUT/"Leafy24.ipynb").read_text():
+    bundle=root/f"leafy{tag}.zip"
+    inputs=root/"inputs"
+    folder=root/"gpu"
+    if sha(bundle) not in (out/f"Leafy{tag}.ipynb").read_text():
         raise ValueError("Wrong training archive")
     with zipfile.ZipFile(bundle) as archive:
         archive.extractall(inputs)
     if args.smoke:
         for name in KEYS:
-            tune(name,resolve_asset(name),inputs,ROOT,sha(bundle),smoke=True,version="2.4")
+            tune(name,resolve_asset(name),inputs,root,sha(bundle),smoke=True,version=version)
         return
     with zipfile.ZipFile(args.results) as archive:
         required=[name+"."+suffix for name in KEYS for suffix in ("pt","json","npz")]
@@ -37,8 +38,8 @@ def main():
             raise ValueError("Missing results")
         folder.mkdir(exist_ok=False)
         archive.extractall(folder,members=required)
-    report=verify(folder,inputs,OUT,bundle,"2.4")
-    (OUT/"gpu_results.json").write_text(json.dumps(report,indent=2)+"\n")
+    report=verify(folder,inputs,out,bundle,version)
+    (out/"gpu_results.json").write_text(json.dumps(report,indent=2)+"\n")
 
 
 if __name__=="__main__":

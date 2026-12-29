@@ -61,7 +61,7 @@ def screen(root=ROOT, destination=OUT, targets=TARGETS, previous=()):
     cache.write_text(json.dumps(saved))
     for version in previous:
         for r in records(Path("experiments")/version/"field.csv"):
-            sha,px,variants = identify(Path("artifacts")/version/(r["image_id"]+".jpg"),r["sha256"])
+            sha,px,variants = identify(Path("artifacts")/Path(version).parts[0]/(r["image_id"]+".jpg"),r["sha256"])
             blocked.add(sha)
             hashes.update(variants)
             pixels.add(px)

@@ -1,5 +1,6 @@
 """Generate a self-contained Colab notebook using the same functions as the CPU smoke test."""
 import ast
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -53,9 +54,36 @@ print('Verified data and both parent checkpoints')
     print('Saved',name,flush=True)
 files.download('Leafy22-results.zip')
 """
-    if version=="24":
-        setup = setup.replace('leafy22','leafy24')
-        run = run.replace('Leafy22','Leafy24').replace('root,out,data_hash)',"root,out,data_hash,version='2.4')")
+    if version in ("24", "27"):
+        setup = setup.replace('leafy22',f'leafy{version}')
+        run = run.replace('Leafy22',f'Leafy{version}').replace('root,out,data_hash)',f"root,out,data_hash,version='2.{version[-1]}')")
+    if version == "27":
+        setup = setup.replace("if not bundle.exists():\n    files.upload()", f"""import time
+print('Upload leafy27.zip via Files', flush=True)
+for _ in range(300):
+    if bundle.exists() and bundle.stat().st_size == {path.stat().st_size}:
+        break
+    time.sleep(3)
+else:
+    raise TimeoutError('Upload leafy27.zip and rerun')""")
+        base = Path("experiments/v24/replay.csv")
+        with base.open(newline="") as stream:
+            common = sum(r["split"] == "validation" for r in csv.DictReader(stream))
+        run = run.replace("files.download('Leafy27-results.zip')", f"""result = Path('Leafy27-results.zip')
+print('Archive bytes', result.stat().st_size, 'SHA256', hashlib.sha256(result.read_bytes()).hexdigest())
+validation = [r for r in json.loads((root/'rows.json').read_text()) if r['split']=='validation']
+for name in assets:
+    checkpoint = torch.load(out/f'{{name}}.pt', map_location='cpu', weights_only=True)
+    labels = checkpoint['config']['labels']
+    print('Selected', name, checkpoint['epoch'], digest(out/f'{{name}}.pt'))
+    with np.load(out/f'{{name}}.npz') as data:
+        y, pred = data['targets'], data['logits'].argmax(1)
+    for group in ('v2','field','added'):
+        mask = np.array([(i >= {common} if group=='added' else i < {common} and r['source']==group)
+                         for i,r in enumerate(validation)])
+        classes = np.unique(y[mask])
+        print(name, group, f1_score(y[mask],pred[mask],labels=classes,average='macro'),
+              [(labels[i],int(((y==i)&(pred==i)&mask).sum()),int(((y==i)&mask).sum())) for i in classes])""")
     cells = []
     for code in [setup,source,run]:
         compile(code,'notebook','exec')

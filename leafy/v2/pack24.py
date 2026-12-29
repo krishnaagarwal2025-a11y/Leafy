@@ -11,15 +11,26 @@ from leafy.v2.field24 import OUT, ROOT
 from leafy.v2.notebook22 import build
 
 
-def pack():
-    ROOT.mkdir(exist_ok=True,parents=True)
-    with zipfile.ZipFile("artifacts/v22/leafy22.zip") as old, zipfile.ZipFile(ROOT/"leafy24.zip","w") as z:
+def pack(version="24"):
+    if version == "27":
+        from leafy.v2.download27 import ROOT as root, OUT as out
+        parent, additions = "24", ("v27",)
+    elif version == "24":
+        root, out = ROOT, OUT
+        parent, additions = "22", ("v23","v24")
+    else:
+        raise ValueError(version)
+    base = Path(f"artifacts/v{parent}/leafy{parent}.zip")
+    if sha(base) not in Path(f"experiments/v{parent}/Leafy{parent}.ipynb").read_text():
+        raise ValueError("Unexpected parent archive")
+    root.mkdir(exist_ok=True,parents=True)
+    with zipfile.ZipFile(base) as old, zipfile.ZipFile(root/f"leafy{version}.zip","w") as z:
         rows = json.loads(old.read("rows.json"))
-        if rows != records(Path("experiments/v22/replay.csv")):
+        if rows != records(Path(f"experiments/v{parent}/replay.csv")):
             raise ValueError("Unexpected original replay")
         for r in rows:
             z.writestr(zipfile.ZipInfo(r["file"]),old.read(r["file"]))
-        for v in ("v23","v24"):
+        for v in additions:
             for r in records(Path("experiments")/v/"field.csv"):
                 path = Path("artifacts")/v/(r["image_id"]+".jpg")
                 if sha(path)!=r["sha256"] or r["split"] not in ("train","validation"):
@@ -35,9 +46,9 @@ def pack():
         if len({r["file"] for r in rows})!=len(rows):
             raise ValueError("Duplicate replay")
         z.writestr(zipfile.ZipInfo("rows.json"),json.dumps(rows))
-    write(OUT/"replay.csv",rows)
+    write(out/"replay.csv",rows)
     print(Counter((r["label"],r["split"]) for r in rows))
-    build("24")
+    build(version)
 
 
 if __name__=="__main__":
