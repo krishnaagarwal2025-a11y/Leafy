@@ -1,0 +1,41 @@
+{
+  "temperatures": {
+    "convnext_tiny": 0.8660840216606719,
+    "efficientnet_b3": 0.8233998206380069
+  },
+  "trust": {
+    "convnext_tiny": {
+      "healthy": 0.9433962264150944,
+      "black_rot": 0.9867549668874173,
+      "rust": 0.9540229885057471,
+      "scab": 0.975609756097561,
+      "powdery_mildew": 0.9647058823529412,
+      "alternaria_leaf_spot": 0.896551724137931
+    },
+    "efficientnet_b3": {
+      "healthy": 0.9025270758122743,
+      "black_rot": 0.9802631578947368,
+      "rust": 0.9595375722543352,
+      "scab": 0.9747474747474747,
+      "powdery_mildew": 0.9878048780487805,
+      "alternaria_leaf_spot": 0.9318181818181818
+    }
+  },
+  "cutoffs": {
+    "healthy": 0.87,
+    "black_rot": 0.8372191044800301,
+    "rust": 0.9,
+    "scab": 0.7552192408485667,
+    "powdery_mildew": 0.7526319584570548,
+    "alternaria_leaf_spot": 0.97
+  },
+  "caution": 0.98,
+  "disagreement_floor": 0.85,
+  "gate_sha256": "0e28a7717229a05400f1d74d4121688e96a02617ce18006075d62302ddc62c6c",
+  "metadata_sha256": "df6a34b9f8a2a6a131bc0df27581f42ced342e8e35a625a0f50ad0e3423dc812",
+  "validation_size": 1040,
+  "weights": {
+    "convnext_tiny": "05bca50dcc548a22430e3ccc42417c8c9676f1b2bc1318fc74166d8d539c347a",
+    "efficientnet_b3": "9f16d46a2cf58b7daff9dd15bdd8a3278fec1557fbe5c9ddc0f9fe6a51b085b3"
+  }
+}
