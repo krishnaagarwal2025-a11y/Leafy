@@ -1,12 +1,20 @@
 # Leafy project handoff
 
+## Research paused after V2.8
+
+The [field evaluation summary](FIELD_RESULTS.md) records the decision to keep V2 live. The project owner will select the next research method. Leave the hosted app, model release and scheduled cloud experiments in place. Earlier task lists below are historical context for the individual tracks.
+
+- Main contains the research modules, reports, manifests, fitted profiles and tests through V2.8. The [research branch](https://github.com/krishnaagarwal2025-a11y/Leafy/tree/leafy-v2.8-retrieval) at 7f6beb9 also preserves experimental V2.1 and V2.3 local UI switches. Main retains the original V2 app entry point.
+- For the latest offline run, start with [V2.7 checkpoint verification](experiments/v27/README.md) and [V2.8 reproduction](experiments/v28/README.md). Both CNNs use epoch five. The original downloaded Leafy27-results.zip, photos, CLIP cache, FAISS binaries and local logits are outside Git. Preserve these local files. A clean clone supports reviewing results but needs those assets or a rebuild to repeat inference.
+- Run the test suite from the repo root with `python -m unittest discover -s tests -v`. The live app uses its existing GitHub Release. Keep credentials in ignored local configuration or repository secrets.
+
 **[Open the live Leafy app](https://leafy-apple-diagnosis.streamlit.app/)** · [Cloud checkpoint](#cloud-checkpoint) · [Remaining work](#continue-in-order) · [Analysis snapshot](results/REPORT.md)
 
 ## V2 continuation
 
 **[Open expanded V2 GPU notebook in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/main/experiments/v2/expanded/Leafy_V2_GPU.ipynb)** · [Final Submission Summary](FINAL_SUBMISSION.md) · [Expanded dataset & segmentation audit](experiments/v2/expanded/README.md) · [Release `v2.0-kaggle-t4`](https://github.com/krishnaagarwal2025-a11y/Leafy/releases/tag/v2.0-kaggle-t4) · [CPU pilot report](experiments/v2/README.md)
 
-All Leafy V2 work is consolidated on **`main`**. The public Streamlit app (`hosted/streamlit_app.py`), GitHub Release (`v2.0-kaggle-t4`), and scheduled V1 workflows all run on `main`. Check [cloud checkpoint](#cloud-checkpoint) below for automated V1 status (preserved untouched).
+The production V2 release is on **`main`**. The public Streamlit app (`hosted/streamlit_app.py`), GitHub Release (`v2.0-kaggle-t4`), and scheduled V1 workflows all run on `main`. Check [cloud checkpoint](#cloud-checkpoint) below for automated V1 status (preserved untouched).
 
 ### Completed Leafy V2 Production Release, Analyses & App Switch (on `main`)
 

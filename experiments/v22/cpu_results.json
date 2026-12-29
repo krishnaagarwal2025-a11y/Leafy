@@ -1,0 +1,148 @@
+{
+  "convnext_tiny": {
+    "sha256": "b273d1a8ae4bd8afe3998a2ec38f8b9e396b46edeb4b542e2e2d342f141d44fb",
+    "epoch": 5,
+    "temperature": 0.899845207862044,
+    "history": [
+      {
+        "epoch": 0,
+        "field": 0.25075757575757573,
+        "v2": 0.9779537772682548
+      },
+      {
+        "epoch": 1,
+        "field": 0.8481976960237829,
+        "v2": 0.9714534764595425
+      },
+      {
+        "epoch": 2,
+        "field": 0.8960943257184967,
+        "v2": 0.9715060922542701
+      },
+      {
+        "epoch": 3,
+        "field": 0.9004384362440628,
+        "v2": 0.9700689338704014
+      },
+      {
+        "epoch": 4,
+        "field": 0.8960943257184967,
+        "v2": 0.9744931270660399
+      },
+      {
+        "epoch": 5,
+        "field": 0.9047101449275362,
+        "v2": 0.9699699753256906
+      }
+    ],
+    "field": {
+      "healthy": {
+        "correct": 59,
+        "total": 61
+      },
+      "powdery_mildew": {
+        "correct": 19,
+        "total": 26
+      }
+    },
+    "v2": {
+      "healthy": {
+        "correct": 149,
+        "total": 150
+      },
+      "black_rot": {
+        "correct": 148,
+        "total": 150
+      },
+      "rust": {
+        "correct": 149,
+        "total": 150
+      },
+      "scab": {
+        "correct": 134,
+        "total": 150
+      },
+      "powdery_mildew": {
+        "correct": 143,
+        "total": 150
+      },
+      "alternaria_leaf_spot": {
+        "correct": 62,
+        "total": 62
+      }
+    }
+  },
+  "efficientnet_b3": {
+    "sha256": "07e374098bc40ca81509f6d43211caf3e65409a01703d825ed0bb1ed4fd35dcd",
+    "epoch": 5,
+    "temperature": 0.9086397902814102,
+    "history": [
+      {
+        "epoch": 0,
+        "field": 0.35939350864723996,
+        "v2": 0.9822028609647383
+      },
+      {
+        "epoch": 1,
+        "field": 0.9276120704692133,
+        "v2": 0.9725919510863158
+      },
+      {
+        "epoch": 2,
+        "field": 0.9231175228712174,
+        "v2": 0.9706703531378489
+      },
+      {
+        "epoch": 3,
+        "field": 0.936374549819928,
+        "v2": 0.9640356619060583
+      },
+      {
+        "epoch": 4,
+        "field": 0.9276120704692133,
+        "v2": 0.9684677221075834
+      },
+      {
+        "epoch": 5,
+        "field": 0.9583333333333333,
+        "v2": 0.9583157234375171
+      }
+    ],
+    "field": {
+      "healthy": {
+        "correct": 61,
+        "total": 61
+      },
+      "powdery_mildew": {
+        "correct": 22,
+        "total": 26
+      }
+    },
+    "v2": {
+      "healthy": {
+        "correct": 149,
+        "total": 150
+      },
+      "black_rot": {
+        "correct": 147,
+        "total": 150
+      },
+      "rust": {
+        "correct": 145,
+        "total": 150
+      },
+      "scab": {
+        "correct": 128,
+        "total": 150
+      },
+      "powdery_mildew": {
+        "correct": 145,
+        "total": 150
+      },
+      "alternaria_leaf_spot": {
+        "correct": 61,
+        "total": 62
+      }
+    }
+  }
+}

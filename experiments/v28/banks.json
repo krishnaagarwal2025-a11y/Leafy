@@ -1,0 +1,11 @@
+{
+  "known": {
+    "size": 6869,
+    "sha256": "29adb3ac1c6e5da3f94a530d899873b18a9b3587fa70a257da3f0b422fcabb7c"
+  },
+  "negative": {
+    "size": 72,
+    "sha256": "767a70fec81b39426254d044085f836d049f7b216b1ac52d97a76c60201e304b"
+  },
+  "references": "d8825f7738b0be2d6e3f6d532741ccfbf8987a0dad518caf691c0d7ebd7f5a06"
+}

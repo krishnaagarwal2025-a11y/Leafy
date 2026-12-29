@@ -1,5 +1,9 @@
 # Leafy
 
+**Current release · [Live V2 demo](https://leafy-apple-diagnosis.streamlit.app/) | [Field results through V2.8](FIELD_RESULTS.md) | [Handoff](HANDOFF.md)**
+
+V2 remains deployed. On 412 supported field photos, V2 gave 90 correct diagnoses and 17 wrong ones. The V2.8 research candidate made fewer errors but answered only 70 photos, with 67 correct. Its 95.7% accuracy applies only to those 70 answers. The other 342 photos were deferred.
+
 **Final Submission** · **[FINAL_SUBMISSION.md](FINAL_SUBMISSION.md)** · [Release `v2.0-kaggle-t4`](https://github.com/krishnaagarwal2025-a11y/Leafy/releases/tag/v2.0-kaggle-t4) · [RESULTS_T4.md](experiments/v2/expanded/RESULTS_T4.md) · [Open V2 Notebook in Colab](https://colab.research.google.com/github/krishnaagarwal2025-a11y/Leafy/blob/main/experiments/v2/expanded/Leafy_V2_GPU.ipynb)
 
 **[Try Leafy V2 in your browser](https://leafy-apple-diagnosis.streamlit.app/)** · [Teammate handoff](HANDOFF.md) · [Analysis snapshot](results/REPORT.md) · [Offline demo](results/demo/README.md)

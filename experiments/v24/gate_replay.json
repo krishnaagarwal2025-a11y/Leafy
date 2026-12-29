@@ -1,0 +1,20 @@
+{
+  "PlantDoc": {
+    "total": 267,
+    "rejected": 244,
+    "v23_wrong_blocked": 42,
+    "v23_correct_blocked": 23
+  },
+  "prior170": {
+    "total": 145,
+    "rejected": 107,
+    "v23_wrong_blocked": 2,
+    "v23_correct_blocked": 60
+  },
+  "unsupported": {
+    "total": 25,
+    "rejected": 25,
+    "v23_wrong_blocked": 15,
+    "v23_correct_blocked": 0
+  }
+}

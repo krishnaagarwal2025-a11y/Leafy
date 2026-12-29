@@ -1,5 +1,7 @@
 # Leafy V2 — Final Semester Project Submission
 
+**Field evaluation update through V2.8.** The submission and public demo use the released V2 models. See the [matched field comparison](FIELD_RESULTS.md) for subsequent experiments, coverage limits and the distinction between validation scores and upload performance.
+
 **Repository:** [krishnaagarwal2025-a11y/Leafy](https://github.com/krishnaagarwal2025-a11y/Leafy) (`main` branch)  
 **Live Public Demo (Leafy V2):** [https://leafy-apple-diagnosis.streamlit.app/](https://leafy-apple-diagnosis.streamlit.app/)  
 **Production Model Release:** [`v2.0-kaggle-t4`](https://github.com/krishnaagarwal2025-a11y/Leafy/releases/tag/v2.0-kaggle-t4) (`203.75 MB`, SHA-256 verified)  

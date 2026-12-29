@@ -1,0 +1,19 @@
+{
+  "floor": 0.9129432439804077,
+  "margin": 0.014145469292998314,
+  "severe_floor": 0.8398637771606445,
+  "confidence": 0.9,
+  "caution_confidence": 0.98,
+  "weights": {
+    "convnext_tiny": "05bca50dcc548a22430e3ccc42417c8c9676f1b2bc1318fc74166d8d539c347a",
+    "efficientnet_b3": "9f16d46a2cf58b7daff9dd15bdd8a3278fec1557fbe5c9ddc0f9fe6a51b085b3"
+  },
+  "known": {
+    "size": 6376,
+    "sha256": "a5757a076df7c2f3b7ec180d268395ae6d113841a903cae752ec6bbadeff9525"
+  },
+  "negative": {
+    "size": 72,
+    "sha256": "767a70fec81b39426254d044085f836d049f7b216b1ac52d97a76c60201e304b"
+  }
+}

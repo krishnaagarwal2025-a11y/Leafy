@@ -1,0 +1,202 @@
+{
+  "trust": {
+    "convnext_tiny": {
+      "healthy": {
+        "correct": 210,
+        "predicted": 227,
+        "trust": 0.9213973799126638
+      },
+      "black_rot": {
+        "correct": 149,
+        "predicted": 151,
+        "trust": 0.9803921568627451
+      },
+      "rust": {
+        "correct": 154,
+        "predicted": 162,
+        "trust": 0.9451219512195121
+      },
+      "scab": {
+        "correct": 164,
+        "predicted": 169,
+        "trust": 0.9649122807017544
+      },
+      "powdery_mildew": {
+        "correct": 165,
+        "predicted": 176,
+        "trust": 0.9325842696629213
+      },
+      "alternaria_leaf_spot": {
+        "correct": 67,
+        "predicted": 70,
+        "trust": 0.9444444444444444
+      }
+    },
+    "efficientnet_b3": {
+      "healthy": {
+        "correct": 210,
+        "predicted": 245,
+        "trust": 0.854251012145749
+      },
+      "black_rot": {
+        "correct": 149,
+        "predicted": 153,
+        "trust": 0.967741935483871
+      },
+      "rust": {
+        "correct": 151,
+        "predicted": 154,
+        "trust": 0.9743589743589743
+      },
+      "scab": {
+        "correct": 150,
+        "predicted": 152,
+        "trust": 0.9805194805194806
+      },
+      "powdery_mildew": {
+        "correct": 166,
+        "predicted": 169,
+        "trust": 0.9766081871345029
+      },
+      "alternaria_leaf_spot": {
+        "correct": 79,
+        "predicted": 82,
+        "trust": 0.9523809523809523
+      }
+    }
+  },
+  "ood": {
+    "convnext_tiny": {
+      "healthy": {
+        "clip_sim_threshold": 0.9514012384414673,
+        "clip_sim_p05": 0.9588407576084137,
+        "clip_sim_median": 0.9745913147926331,
+        "quantile": 0.02,
+        "msp_threshold": 0.5285890771654387,
+        "energy_threshold": -2.9642894834815294,
+        "n": 227
+      },
+      "black_rot": {
+        "clip_sim_threshold": 0.9365520477294922,
+        "clip_sim_p05": 0.9465889036655426,
+        "clip_sim_median": 0.9643822908401489,
+        "quantile": 0.02,
+        "msp_threshold": 0.9314026909955749,
+        "energy_threshold": -3.9561968256927043,
+        "n": 151
+      },
+      "rust": {
+        "clip_sim_threshold": 0.9137483751773834,
+        "clip_sim_p05": 0.9214008569717407,
+        "clip_sim_median": 0.9578695297241211,
+        "quantile": 0.02,
+        "msp_threshold": 0.8948746879980487,
+        "energy_threshold": -4.003424806343939,
+        "n": 162
+      },
+      "scab": {
+        "clip_sim_threshold": 0.94399169921875,
+        "clip_sim_p05": 0.9512763500213623,
+        "clip_sim_median": 0.9683527946472168,
+        "quantile": 0.02,
+        "msp_threshold": 0.5154725558820676,
+        "energy_threshold": -2.805915999112294,
+        "n": 169
+      },
+      "powdery_mildew": {
+        "clip_sim_threshold": 0.8595552444458008,
+        "clip_sim_p05": 0.8915678411722183,
+        "clip_sim_median": 0.9538241624832153,
+        "quantile": 0.02,
+        "msp_threshold": 0.4899995123773488,
+        "energy_threshold": -2.4717395835838056,
+        "n": 176
+      },
+      "alternaria_leaf_spot": {
+        "clip_sim_threshold": 0.8743177962303161,
+        "clip_sim_p05": 0.896222448348999,
+        "clip_sim_median": 0.9526688456535339,
+        "quantile": 0.02,
+        "msp_threshold": 0.42843805157092935,
+        "energy_threshold": -2.1883423607002723,
+        "n": 70
+      }
+    },
+    "efficientnet_b3": {
+      "healthy": {
+        "clip_sim_threshold": 0.9512276387214661,
+        "clip_sim_p05": 0.9582139730453492,
+        "clip_sim_median": 0.9741730093955994,
+        "quantile": 0.02,
+        "msp_threshold": 0.5511017040274194,
+        "energy_threshold": -2.6454915969084207,
+        "n": 245
+      },
+      "black_rot": {
+        "clip_sim_threshold": 0.9266569662094116,
+        "clip_sim_p05": 0.94293692111969,
+        "clip_sim_median": 0.9643636345863342,
+        "quantile": 0.02,
+        "msp_threshold": 0.8192252442451285,
+        "energy_threshold": -2.709361609931797,
+        "n": 153
+      },
+      "rust": {
+        "clip_sim_threshold": 0.9168787133693695,
+        "clip_sim_p05": 0.9223351240158081,
+        "clip_sim_median": 0.9581787586212158,
+        "quantile": 0.02,
+        "msp_threshold": 0.616489087021083,
+        "energy_threshold": -2.214911547452912,
+        "n": 154
+      },
+      "scab": {
+        "clip_sim_threshold": 0.9483178663253784,
+        "clip_sim_p05": 0.95342937707901,
+        "clip_sim_median": 0.9686368703842163,
+        "quantile": 0.02,
+        "msp_threshold": 0.6089842946248089,
+        "energy_threshold": -1.914446411498097,
+        "n": 152
+      },
+      "powdery_mildew": {
+        "clip_sim_threshold": 0.8996443748474121,
+        "clip_sim_p05": 0.9193377494812012,
+        "clip_sim_median": 0.9542942047119141,
+        "quantile": 0.02,
+        "msp_threshold": 0.5471218210853933,
+        "energy_threshold": -2.4801881353838637,
+        "n": 169
+      },
+      "alternaria_leaf_spot": {
+        "clip_sim_threshold": 0.8305640900135041,
+        "clip_sim_p05": 0.8552385628223419,
+        "clip_sim_median": 0.9498480558395386,
+        "quantile": 0.02,
+        "msp_threshold": 0.4461804217254033,
+        "energy_threshold": -1.2723828310250267,
+        "n": 82
+      }
+    }
+  },
+  "temperature": {
+    "convnext_tiny": 0.9269522394151108,
+    "efficientnet_b3": 0.9141658913565268
+  },
+  "cutoffs": {
+    "healthy": 0.1,
+    "black_rot": 0.23,
+    "rust": 0.22,
+    "scab": 0.25,
+    "powdery_mildew": 0.25,
+    "alternaria_leaf_spot": 0.23
+  },
+  "weights": {
+    "convnext_tiny": "b273d1a8ae4bd8afe3998a2ec38f8b9e396b46edeb4b542e2e2d342f141d44fb",
+    "efficientnet_b3": "07e374098bc40ca81509f6d43211caf3e65409a01703d825ed0bb1ed4fd35dcd"
+  },
+  "index_size": 5998,
+  "index_sha256": "7628bdd871aa1ab07441966d6a116994b71894c2bb55578368e700238240f530",
+  "meta_sha256": "b1ddaf932fd9623f87abb315ff785129f4f0501e581d81ccf22c98dadc071eea",
+  "field_sha256": "99c1e9eba0270ce0a553612bf0c65bdbc17e67b4ebe6d719062e4a170b425dbf"
+}

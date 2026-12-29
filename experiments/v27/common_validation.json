@@ -1,0 +1,106 @@
+{
+  "convnext_tiny": {
+    "24": {
+      "field": {
+        "n": 228,
+        "macro_f1": 0.8801416486326973,
+        "correct": {
+          "healthy": 99,
+          "rust": 16,
+          "scab": 56,
+          "powdery_mildew": 19,
+          "alternaria_leaf_spot": 18
+        }
+      },
+      "v2": {
+        "n": 812,
+        "macro_f1": 0.967398670213278,
+        "correct": {
+          "healthy": 149,
+          "black_rot": 146,
+          "rust": 148,
+          "scab": 138,
+          "powdery_mildew": 142,
+          "alternaria_leaf_spot": 61
+        }
+      }
+    },
+    "27": {
+      "field": {
+        "n": 228,
+        "macro_f1": 0.8696216534005619,
+        "correct": {
+          "healthy": 99,
+          "rust": 16,
+          "scab": 56,
+          "powdery_mildew": 18,
+          "alternaria_leaf_spot": 18
+        }
+      },
+      "v2": {
+        "n": 812,
+        "macro_f1": 0.9674210361611845,
+        "correct": {
+          "healthy": 149,
+          "black_rot": 143,
+          "rust": 148,
+          "scab": 141,
+          "powdery_mildew": 142,
+          "alternaria_leaf_spot": 61
+        }
+      }
+    }
+  },
+  "efficientnet_b3": {
+    "24": {
+      "field": {
+        "n": 228,
+        "macro_f1": 0.913373867311355,
+        "correct": {
+          "healthy": 98,
+          "rust": 16,
+          "scab": 53,
+          "powdery_mildew": 21,
+          "alternaria_leaf_spot": 21
+        }
+      },
+      "v2": {
+        "n": 812,
+        "macro_f1": 0.9603208837258427,
+        "correct": {
+          "healthy": 148,
+          "black_rot": 145,
+          "rust": 148,
+          "scab": 140,
+          "powdery_mildew": 139,
+          "alternaria_leaf_spot": 59
+        }
+      }
+    },
+    "27": {
+      "field": {
+        "n": 228,
+        "macro_f1": 0.9111376055245465,
+        "correct": {
+          "healthy": 99,
+          "rust": 16,
+          "scab": 52,
+          "powdery_mildew": 21,
+          "alternaria_leaf_spot": 21
+        }
+      },
+      "v2": {
+        "n": 812,
+        "macro_f1": 0.9602648855149933,
+        "correct": {
+          "healthy": 148,
+          "black_rot": 143,
+          "rust": 149,
+          "scab": 140,
+          "powdery_mildew": 140,
+          "alternaria_leaf_spot": 59
+        }
+      }
+    }
+  }
+}

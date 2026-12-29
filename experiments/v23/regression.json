@@ -1,0 +1,182 @@
+{
+  "prior170": {
+    "v22": {
+      "total": 145,
+      "correct": 37,
+      "wrong": 2,
+      "deferred": 106
+    },
+    "v23": {
+      "total": 145,
+      "correct": 77,
+      "wrong": 3,
+      "deferred": 65
+    },
+    "gates": {
+      "retain": 80,
+      "strong_neighbor_conflict": 7,
+      "model_disagreement": 27,
+      "elevated_risk": 27,
+      "insufficient_evidence": 4
+    }
+  },
+  "PlantDoc": {
+    "v22": {
+      "total": 267,
+      "correct": 11,
+      "wrong": 6,
+      "deferred": 250
+    },
+    "v23": {
+      "total": 267,
+      "correct": 26,
+      "wrong": 43,
+      "deferred": 198
+    },
+    "gates": {
+      "retain": 69,
+      "elevated_risk": 85,
+      "insufficient_evidence": 43,
+      "model_disagreement": 69,
+      "strong_neighbor_conflict": 1
+    }
+  },
+  "unsupported": {
+    "v22": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 0,
+      "deferred": 25
+    },
+    "v23": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 15,
+      "deferred": 10
+    },
+    "gates": {
+      "elevated_risk": 9,
+      "retain": 15,
+      "model_disagreement": 1
+    }
+  },
+  "healthy": {
+    "v22": {
+      "total": 144,
+      "correct": 6,
+      "wrong": 1,
+      "deferred": 137
+    },
+    "v23": {
+      "total": 144,
+      "correct": 3,
+      "wrong": 9,
+      "deferred": 132
+    },
+    "gates": {
+      "retain": 12,
+      "model_disagreement": 35,
+      "elevated_risk": 69,
+      "insufficient_evidence": 26,
+      "strong_neighbor_conflict": 2
+    }
+  },
+  "black_rot": {
+    "v22": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 0,
+      "deferred": 1
+    },
+    "v23": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 0,
+      "deferred": 1
+    },
+    "gates": {
+      "retain": 9,
+      "strong_neighbor_conflict": 1
+    }
+  },
+  "rust": {
+    "v22": {
+      "total": 91,
+      "correct": 9,
+      "wrong": 3,
+      "deferred": 79
+    },
+    "v23": {
+      "total": 91,
+      "correct": 20,
+      "wrong": 19,
+      "deferred": 52
+    },
+    "gates": {
+      "retain": 39,
+      "model_disagreement": 24,
+      "elevated_risk": 20,
+      "strong_neighbor_conflict": 1,
+      "insufficient_evidence": 7
+    }
+  },
+  "scab": {
+    "v22": {
+      "total": 97,
+      "correct": 4,
+      "wrong": 3,
+      "deferred": 90
+    },
+    "v23": {
+      "total": 97,
+      "correct": 11,
+      "wrong": 18,
+      "deferred": 68
+    },
+    "gates": {
+      "strong_neighbor_conflict": 2,
+      "model_disagreement": 32,
+      "elevated_risk": 20,
+      "retain": 29,
+      "insufficient_evidence": 14
+    }
+  },
+  "powdery_mildew": {
+    "v22": {
+      "total": 10,
+      "correct": 2,
+      "wrong": 0,
+      "deferred": 8
+    },
+    "v23": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 0,
+      "deferred": 1
+    },
+    "gates": {
+      "model_disagreement": 1,
+      "retain": 9
+    }
+  },
+  "alternaria_leaf_spot": {
+    "v22": {
+      "total": 60,
+      "correct": 18,
+      "wrong": 1,
+      "deferred": 41
+    },
+    "v23": {
+      "total": 60,
+      "correct": 51,
+      "wrong": 0,
+      "deferred": 9
+    },
+    "gates": {
+      "retain": 51,
+      "elevated_risk": 3,
+      "model_disagreement": 4,
+      "strong_neighbor_conflict": 2
+    }
+  }
+}
