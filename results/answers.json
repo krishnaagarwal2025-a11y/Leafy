@@ -241,6 +241,17 @@
       "scab": 0.05
     }
   },
+  "12d3d6bc17755019e522268e8a488993fe33ea6f47b7f228e1d4d727bd6c52ec": {
+    "scores": {
+      "healthy": 0.9,
+      "black_rot": 0.02,
+      "rust": 0.02,
+      "scab": 0.02,
+      "powdery_mildew": 0.02,
+      "alternaria_leaf_spot": 0.02
+    },
+    "rationale": "The leaf is predominantly green and intact, with only faint, diffuse mottling and no distinct dark lesions, rust pustules, or powdery fungal growth."
+  },
   "14c66284b1f7d96fa5bcc5a2673a96a51e722c4ecc8a45ef7e52dc0d6a0b829a": {
     "scores": {
       "healthy": 0.05,
@@ -1737,6 +1748,17 @@
     },
     "rationale": "The leaf shows a small, distinct brown lesion surrounded by a bright yellow halo, which is characteristic of an early cedar apple rust infection."
   },
+  "8160106a04ed58746dfb51632eaf3d8432e49e982c6b10e47b41e4af4ae9601e": {
+    "scores": {
+      "healthy": 0.01,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.01,
+      "powdery_mildew": 0.95,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The apple leaves are covered in a distinct white, powdery fungal growth, which is characteristic of powdery mildew."
+  },
   "8272101554c10b4f698cd7d857494dc45882852f131e643a5e0aa240868e919c": {
     "rationale": "The leaf exhibits numerous small, diffuse yellowish-green spots scattered across the surface, which are characteristic early symptoms of rust infection.",
     "scores": {
@@ -3002,6 +3024,17 @@
     },
     "rationale": "The apple leaf is predominantly green and healthy-looking, with only very minor, insignificant surface blemishes and no distinct lesions or fungal growth typical of major diseases."
   },
+  "e04701bd8499c08f70e6f1db4ccc4668792f5c87b77386a01c2b8038212e79e4": {
+    "scores": {
+      "healthy": 0.05,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.02,
+      "powdery_mildew": 0.9,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The leaf exhibits a characteristic white, powdery fungal coating along the edges and surface, along with slight upward curling, which are classic symptoms of powdery mildew."
+  },
   "e0806e70e42d9ccbadb7aba7778647b92bd43d1495e8e7b8a30f480220e10f48": {
     "rationale": "The leaf is predominantly green and healthy, but it exhibits distinct, small, reddish-brown spots on the surface which are characteristic early signs of rust infection.",
     "scores": {
@@ -3221,6 +3254,17 @@
       "rust": 0.05,
       "scab": 0.05
     }
+  },
+  "f12ed6267ff8f1fc2a1e13a8ca7ac151acb6e409903071a9877f85a6a1ceb859": {
+    "scores": {
+      "healthy": 0.96,
+      "black_rot": 0.01,
+      "rust": 0.01,
+      "scab": 0.01,
+      "powdery_mildew": 0.0,
+      "alternaria_leaf_spot": 0.01
+    },
+    "rationale": "The leaf is predominantly green and healthy with only a single, very small reddish-brown speck present on the surface."
   },
   "f169a0ceb64cf4091b0ca0cb79abaf33f5c34237fe9d759cc425d23d1555dc30": {
     "scores": {
