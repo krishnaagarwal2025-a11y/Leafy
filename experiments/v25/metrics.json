@@ -1,0 +1,898 @@
+{
+  "supported": {
+    "v2": {
+      "total": 412,
+      "correct": 90,
+      "wrong": 17,
+      "deferred": 305,
+      "coverage": 0.25970873786407767,
+      "accuracy_issued": 0.8411214953271028
+    },
+    "v21": {
+      "total": 412,
+      "correct": 66,
+      "wrong": 13,
+      "deferred": 333,
+      "coverage": 0.19174757281553398,
+      "accuracy_issued": 0.8354430379746836
+    },
+    "v22": {
+      "total": 412,
+      "correct": 48,
+      "wrong": 8,
+      "deferred": 356,
+      "coverage": 0.13592233009708737,
+      "accuracy_issued": 0.8571428571428571
+    },
+    "v23": {
+      "total": 412,
+      "correct": 103,
+      "wrong": 46,
+      "deferred": 263,
+      "coverage": 0.3616504854368932,
+      "accuracy_issued": 0.6912751677852349
+    },
+    "v24": {
+      "total": 412,
+      "correct": 26,
+      "wrong": 2,
+      "deferred": 384,
+      "coverage": 0.06796116504854369,
+      "accuracy_issued": 0.9285714285714286
+    },
+    "old_gate_tta": {
+      "total": 412,
+      "correct": 25,
+      "wrong": 0,
+      "deferred": 387,
+      "coverage": 0.06067961165048544,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 412,
+      "correct": 69,
+      "wrong": 9,
+      "deferred": 334,
+      "coverage": 0.18932038834951456,
+      "accuracy_issued": 0.8846153846153846
+    },
+    "v25": {
+      "total": 412,
+      "correct": 67,
+      "wrong": 8,
+      "deferred": 337,
+      "coverage": 0.1820388349514563,
+      "accuracy_issued": 0.8933333333333333
+    },
+    "convnext_tiny": {
+      "total": 412,
+      "correct": 220,
+      "wrong": 192,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.5339805825242718
+    },
+    "efficientnet_b3": {
+      "total": 412,
+      "correct": 235,
+      "wrong": 177,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.5703883495145631
+    },
+    "reasons": {
+      "retain": 75,
+      "low_confidence": 131,
+      "disagreement": 91,
+      "outside_reference_distribution": 115
+    }
+  },
+  "prior170": {
+    "v2": {
+      "total": 145,
+      "correct": 37,
+      "wrong": 3,
+      "deferred": 105,
+      "coverage": 0.27586206896551724,
+      "accuracy_issued": 0.925
+    },
+    "v21": {
+      "total": 145,
+      "correct": 47,
+      "wrong": 3,
+      "deferred": 95,
+      "coverage": 0.3448275862068966,
+      "accuracy_issued": 0.94
+    },
+    "v22": {
+      "total": 145,
+      "correct": 37,
+      "wrong": 2,
+      "deferred": 106,
+      "coverage": 0.2689655172413793,
+      "accuracy_issued": 0.9487179487179487
+    },
+    "v23": {
+      "total": 145,
+      "correct": 77,
+      "wrong": 3,
+      "deferred": 65,
+      "coverage": 0.5517241379310345,
+      "accuracy_issued": 0.9625
+    },
+    "v24": {
+      "total": 145,
+      "correct": 21,
+      "wrong": 1,
+      "deferred": 123,
+      "coverage": 0.15172413793103448,
+      "accuracy_issued": 0.9545454545454546
+    },
+    "old_gate_tta": {
+      "total": 145,
+      "correct": 20,
+      "wrong": 0,
+      "deferred": 125,
+      "coverage": 0.13793103448275862,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 145,
+      "correct": 57,
+      "wrong": 2,
+      "deferred": 86,
+      "coverage": 0.4068965517241379,
+      "accuracy_issued": 0.9661016949152542
+    },
+    "v25": {
+      "total": 145,
+      "correct": 54,
+      "wrong": 0,
+      "deferred": 91,
+      "coverage": 0.3724137931034483,
+      "accuracy_issued": 1.0
+    },
+    "convnext_tiny": {
+      "total": 145,
+      "correct": 108,
+      "wrong": 37,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.7448275862068966
+    },
+    "efficientnet_b3": {
+      "total": 145,
+      "correct": 131,
+      "wrong": 14,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.903448275862069
+    },
+    "reasons": {
+      "retain": 54,
+      "low_confidence": 51,
+      "disagreement": 31,
+      "outside_reference_distribution": 9
+    }
+  },
+  "PlantDoc": {
+    "v2": {
+      "total": 267,
+      "correct": 53,
+      "wrong": 14,
+      "deferred": 200,
+      "coverage": 0.250936329588015,
+      "accuracy_issued": 0.7910447761194029
+    },
+    "v21": {
+      "total": 267,
+      "correct": 19,
+      "wrong": 10,
+      "deferred": 238,
+      "coverage": 0.10861423220973783,
+      "accuracy_issued": 0.6551724137931034
+    },
+    "v22": {
+      "total": 267,
+      "correct": 11,
+      "wrong": 6,
+      "deferred": 250,
+      "coverage": 0.06367041198501873,
+      "accuracy_issued": 0.6470588235294118
+    },
+    "v23": {
+      "total": 267,
+      "correct": 26,
+      "wrong": 43,
+      "deferred": 198,
+      "coverage": 0.25842696629213485,
+      "accuracy_issued": 0.37681159420289856
+    },
+    "v24": {
+      "total": 267,
+      "correct": 5,
+      "wrong": 1,
+      "deferred": 261,
+      "coverage": 0.02247191011235955,
+      "accuracy_issued": 0.8333333333333334
+    },
+    "old_gate_tta": {
+      "total": 267,
+      "correct": 5,
+      "wrong": 0,
+      "deferred": 262,
+      "coverage": 0.018726591760299626,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 267,
+      "correct": 12,
+      "wrong": 7,
+      "deferred": 248,
+      "coverage": 0.07116104868913857,
+      "accuracy_issued": 0.631578947368421
+    },
+    "v25": {
+      "total": 267,
+      "correct": 13,
+      "wrong": 8,
+      "deferred": 246,
+      "coverage": 0.07865168539325842,
+      "accuracy_issued": 0.6190476190476191
+    },
+    "convnext_tiny": {
+      "total": 267,
+      "correct": 112,
+      "wrong": 155,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.41947565543071164
+    },
+    "efficientnet_b3": {
+      "total": 267,
+      "correct": 104,
+      "wrong": 163,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.3895131086142322
+    },
+    "reasons": {
+      "retain": 21,
+      "low_confidence": 80,
+      "disagreement": 60,
+      "outside_reference_distribution": 106
+    }
+  },
+  "unsupported": {
+    "v2": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 1,
+      "deferred": 24,
+      "coverage": 0.04,
+      "accuracy_issued": 0.0
+    },
+    "v21": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 0,
+      "deferred": 25,
+      "coverage": 0.0,
+      "accuracy_issued": null
+    },
+    "v22": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 0,
+      "deferred": 25,
+      "coverage": 0.0,
+      "accuracy_issued": null
+    },
+    "v23": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 15,
+      "deferred": 10,
+      "coverage": 0.6,
+      "accuracy_issued": 0.0
+    },
+    "v24": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 0,
+      "deferred": 25,
+      "coverage": 0.0,
+      "accuracy_issued": null
+    },
+    "old_gate_tta": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 0,
+      "deferred": 25,
+      "coverage": 0.0,
+      "accuracy_issued": null
+    },
+    "new_gate_single": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 2,
+      "deferred": 23,
+      "coverage": 0.08,
+      "accuracy_issued": 0.0
+    },
+    "v25": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 2,
+      "deferred": 23,
+      "coverage": 0.08,
+      "accuracy_issued": 0.0
+    },
+    "convnext_tiny": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 25,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.0
+    },
+    "efficientnet_b3": {
+      "total": 25,
+      "correct": 0,
+      "wrong": 25,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.0
+    },
+    "reasons": {
+      "outside_reference_distribution": 3,
+      "low_confidence": 19,
+      "retain": 2,
+      "disagreement": 1
+    }
+  },
+  "healthy": {
+    "v2": {
+      "total": 144,
+      "correct": 24,
+      "wrong": 4,
+      "deferred": 116,
+      "coverage": 0.19444444444444445,
+      "accuracy_issued": 0.8571428571428571
+    },
+    "v21": {
+      "total": 144,
+      "correct": 5,
+      "wrong": 2,
+      "deferred": 137,
+      "coverage": 0.04861111111111111,
+      "accuracy_issued": 0.7142857142857143
+    },
+    "v22": {
+      "total": 144,
+      "correct": 6,
+      "wrong": 1,
+      "deferred": 137,
+      "coverage": 0.04861111111111111,
+      "accuracy_issued": 0.8571428571428571
+    },
+    "v23": {
+      "total": 144,
+      "correct": 3,
+      "wrong": 9,
+      "deferred": 132,
+      "coverage": 0.08333333333333333,
+      "accuracy_issued": 0.25
+    },
+    "v24": {
+      "total": 144,
+      "correct": 5,
+      "wrong": 1,
+      "deferred": 138,
+      "coverage": 0.041666666666666664,
+      "accuracy_issued": 0.8333333333333334
+    },
+    "old_gate_tta": {
+      "total": 144,
+      "correct": 5,
+      "wrong": 0,
+      "deferred": 139,
+      "coverage": 0.034722222222222224,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 144,
+      "correct": 8,
+      "wrong": 2,
+      "deferred": 134,
+      "coverage": 0.06944444444444445,
+      "accuracy_issued": 0.8
+    },
+    "v25": {
+      "total": 144,
+      "correct": 10,
+      "wrong": 1,
+      "deferred": 133,
+      "coverage": 0.0763888888888889,
+      "accuracy_issued": 0.9090909090909091
+    },
+    "convnext_tiny": {
+      "total": 144,
+      "correct": 81,
+      "wrong": 63,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.5625
+    },
+    "efficientnet_b3": {
+      "total": 144,
+      "correct": 93,
+      "wrong": 51,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.6458333333333334
+    },
+    "reasons": {
+      "retain": 11,
+      "disagreement": 36,
+      "low_confidence": 49,
+      "outside_reference_distribution": 48
+    }
+  },
+  "black_rot": {
+    "v2": {
+      "total": 10,
+      "correct": 5,
+      "wrong": 0,
+      "deferred": 5,
+      "coverage": 0.5,
+      "accuracy_issued": 1.0
+    },
+    "v21": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 0,
+      "deferred": 1,
+      "coverage": 0.9,
+      "accuracy_issued": 1.0
+    },
+    "v22": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 0,
+      "deferred": 1,
+      "coverage": 0.9,
+      "accuracy_issued": 1.0
+    },
+    "v23": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 0,
+      "deferred": 1,
+      "coverage": 0.9,
+      "accuracy_issued": 1.0
+    },
+    "v24": {
+      "total": 10,
+      "correct": 3,
+      "wrong": 0,
+      "deferred": 7,
+      "coverage": 0.3,
+      "accuracy_issued": 1.0
+    },
+    "old_gate_tta": {
+      "total": 10,
+      "correct": 3,
+      "wrong": 0,
+      "deferred": 7,
+      "coverage": 0.3,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 10,
+      "correct": 4,
+      "wrong": 0,
+      "deferred": 6,
+      "coverage": 0.4,
+      "accuracy_issued": 1.0
+    },
+    "v25": {
+      "total": 10,
+      "correct": 4,
+      "wrong": 0,
+      "deferred": 6,
+      "coverage": 0.4,
+      "accuracy_issued": 1.0
+    },
+    "convnext_tiny": {
+      "total": 10,
+      "correct": 10,
+      "wrong": 0,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 1.0
+    },
+    "efficientnet_b3": {
+      "total": 10,
+      "correct": 10,
+      "wrong": 0,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 1.0
+    },
+    "reasons": {
+      "retain": 4,
+      "low_confidence": 3,
+      "outside_reference_distribution": 3
+    }
+  },
+  "rust": {
+    "v2": {
+      "total": 91,
+      "correct": 23,
+      "wrong": 4,
+      "deferred": 64,
+      "coverage": 0.2967032967032967,
+      "accuracy_issued": 0.8518518518518519
+    },
+    "v21": {
+      "total": 91,
+      "correct": 13,
+      "wrong": 6,
+      "deferred": 72,
+      "coverage": 0.2087912087912088,
+      "accuracy_issued": 0.6842105263157895
+    },
+    "v22": {
+      "total": 91,
+      "correct": 9,
+      "wrong": 3,
+      "deferred": 79,
+      "coverage": 0.13186813186813187,
+      "accuracy_issued": 0.75
+    },
+    "v23": {
+      "total": 91,
+      "correct": 20,
+      "wrong": 19,
+      "deferred": 52,
+      "coverage": 0.42857142857142855,
+      "accuracy_issued": 0.5128205128205128
+    },
+    "v24": {
+      "total": 91,
+      "correct": 3,
+      "wrong": 0,
+      "deferred": 88,
+      "coverage": 0.03296703296703297,
+      "accuracy_issued": 1.0
+    },
+    "old_gate_tta": {
+      "total": 91,
+      "correct": 3,
+      "wrong": 0,
+      "deferred": 88,
+      "coverage": 0.03296703296703297,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 91,
+      "correct": 9,
+      "wrong": 3,
+      "deferred": 79,
+      "coverage": 0.13186813186813187,
+      "accuracy_issued": 0.75
+    },
+    "v25": {
+      "total": 91,
+      "correct": 9,
+      "wrong": 3,
+      "deferred": 79,
+      "coverage": 0.13186813186813187,
+      "accuracy_issued": 0.75
+    },
+    "convnext_tiny": {
+      "total": 91,
+      "correct": 36,
+      "wrong": 55,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.3956043956043956
+    },
+    "efficientnet_b3": {
+      "total": 91,
+      "correct": 39,
+      "wrong": 52,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.42857142857142855
+    },
+    "reasons": {
+      "retain": 12,
+      "disagreement": 26,
+      "low_confidence": 32,
+      "outside_reference_distribution": 21
+    }
+  },
+  "scab": {
+    "v2": {
+      "total": 97,
+      "correct": 16,
+      "wrong": 7,
+      "deferred": 74,
+      "coverage": 0.23711340206185566,
+      "accuracy_issued": 0.6956521739130435
+    },
+    "v21": {
+      "total": 97,
+      "correct": 9,
+      "wrong": 4,
+      "deferred": 84,
+      "coverage": 0.13402061855670103,
+      "accuracy_issued": 0.6923076923076923
+    },
+    "v22": {
+      "total": 97,
+      "correct": 4,
+      "wrong": 3,
+      "deferred": 90,
+      "coverage": 0.07216494845360824,
+      "accuracy_issued": 0.5714285714285714
+    },
+    "v23": {
+      "total": 97,
+      "correct": 11,
+      "wrong": 18,
+      "deferred": 68,
+      "coverage": 0.29896907216494845,
+      "accuracy_issued": 0.3793103448275862
+    },
+    "v24": {
+      "total": 97,
+      "correct": 1,
+      "wrong": 1,
+      "deferred": 95,
+      "coverage": 0.020618556701030927,
+      "accuracy_issued": 0.5
+    },
+    "old_gate_tta": {
+      "total": 97,
+      "correct": 1,
+      "wrong": 0,
+      "deferred": 96,
+      "coverage": 0.010309278350515464,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 97,
+      "correct": 3,
+      "wrong": 4,
+      "deferred": 90,
+      "coverage": 0.07216494845360824,
+      "accuracy_issued": 0.42857142857142855
+    },
+    "v25": {
+      "total": 97,
+      "correct": 3,
+      "wrong": 4,
+      "deferred": 90,
+      "coverage": 0.07216494845360824,
+      "accuracy_issued": 0.42857142857142855
+    },
+    "convnext_tiny": {
+      "total": 97,
+      "correct": 25,
+      "wrong": 72,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.25773195876288657
+    },
+    "efficientnet_b3": {
+      "total": 97,
+      "correct": 25,
+      "wrong": 72,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.25773195876288657
+    },
+    "reasons": {
+      "low_confidence": 26,
+      "disagreement": 27,
+      "retain": 7,
+      "outside_reference_distribution": 37
+    }
+  },
+  "powdery_mildew": {
+    "v2": {
+      "total": 10,
+      "correct": 4,
+      "wrong": 0,
+      "deferred": 6,
+      "coverage": 0.4,
+      "accuracy_issued": 1.0
+    },
+    "v21": {
+      "total": 10,
+      "correct": 1,
+      "wrong": 0,
+      "deferred": 9,
+      "coverage": 0.1,
+      "accuracy_issued": 1.0
+    },
+    "v22": {
+      "total": 10,
+      "correct": 2,
+      "wrong": 0,
+      "deferred": 8,
+      "coverage": 0.2,
+      "accuracy_issued": 1.0
+    },
+    "v23": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 0,
+      "deferred": 1,
+      "coverage": 0.9,
+      "accuracy_issued": 1.0
+    },
+    "v24": {
+      "total": 10,
+      "correct": 3,
+      "wrong": 0,
+      "deferred": 7,
+      "coverage": 0.3,
+      "accuracy_issued": 1.0
+    },
+    "old_gate_tta": {
+      "total": 10,
+      "correct": 3,
+      "wrong": 0,
+      "deferred": 7,
+      "coverage": 0.3,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 10,
+      "correct": 4,
+      "wrong": 0,
+      "deferred": 6,
+      "coverage": 0.4,
+      "accuracy_issued": 1.0
+    },
+    "v25": {
+      "total": 10,
+      "correct": 4,
+      "wrong": 0,
+      "deferred": 6,
+      "coverage": 0.4,
+      "accuracy_issued": 1.0
+    },
+    "convnext_tiny": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 1,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.9
+    },
+    "efficientnet_b3": {
+      "total": 10,
+      "correct": 9,
+      "wrong": 1,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.9
+    },
+    "reasons": {
+      "outside_reference_distribution": 1,
+      "low_confidence": 5,
+      "retain": 4
+    }
+  },
+  "alternaria_leaf_spot": {
+    "v2": {
+      "total": 60,
+      "correct": 18,
+      "wrong": 2,
+      "deferred": 40,
+      "coverage": 0.3333333333333333,
+      "accuracy_issued": 0.9
+    },
+    "v21": {
+      "total": 60,
+      "correct": 29,
+      "wrong": 1,
+      "deferred": 30,
+      "coverage": 0.5,
+      "accuracy_issued": 0.9666666666666667
+    },
+    "v22": {
+      "total": 60,
+      "correct": 18,
+      "wrong": 1,
+      "deferred": 41,
+      "coverage": 0.31666666666666665,
+      "accuracy_issued": 0.9473684210526315
+    },
+    "v23": {
+      "total": 60,
+      "correct": 51,
+      "wrong": 0,
+      "deferred": 9,
+      "coverage": 0.85,
+      "accuracy_issued": 1.0
+    },
+    "v24": {
+      "total": 60,
+      "correct": 11,
+      "wrong": 0,
+      "deferred": 49,
+      "coverage": 0.18333333333333332,
+      "accuracy_issued": 1.0
+    },
+    "old_gate_tta": {
+      "total": 60,
+      "correct": 10,
+      "wrong": 0,
+      "deferred": 50,
+      "coverage": 0.16666666666666666,
+      "accuracy_issued": 1.0
+    },
+    "new_gate_single": {
+      "total": 60,
+      "correct": 41,
+      "wrong": 0,
+      "deferred": 19,
+      "coverage": 0.6833333333333333,
+      "accuracy_issued": 1.0
+    },
+    "v25": {
+      "total": 60,
+      "correct": 37,
+      "wrong": 0,
+      "deferred": 23,
+      "coverage": 0.6166666666666667,
+      "accuracy_issued": 1.0
+    },
+    "convnext_tiny": {
+      "total": 60,
+      "correct": 59,
+      "wrong": 1,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.9833333333333333
+    },
+    "efficientnet_b3": {
+      "total": 60,
+      "correct": 59,
+      "wrong": 1,
+      "deferred": 0,
+      "coverage": 1.0,
+      "accuracy_issued": 0.9833333333333333
+    },
+    "reasons": {
+      "retain": 37,
+      "low_confidence": 16,
+      "disagreement": 2,
+      "outside_reference_distribution": 5
+    }
+  },
+  "audit": {
+    "black_rot": {
+      "total": 11,
+      "correct": 3,
+      "wrong": 0,
+      "deferred": 8,
+      "coverage": 0.2727272727272727,
+      "accuracy_issued": 1.0
+    },
+    "complex": {
+      "total": 18,
+      "correct": 0,
+      "wrong": 1,
+      "deferred": 17,
+      "coverage": 0.05555555555555555,
+      "accuracy_issued": 0.0
+    }
+  }
+}

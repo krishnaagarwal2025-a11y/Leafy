@@ -1,0 +1,29 @@
+{
+  "v24": {
+    "normal": 66,
+    "reject": 3,
+    "caution": 16
+  },
+  "v2": {
+    "normal": 793,
+    "caution": 19
+  },
+  "v22": {
+    "normal": 74,
+    "caution": 13
+  },
+  "v23": {
+    "normal": 27,
+    "caution": 24,
+    "reject": 5
+  },
+  "audit_black_rot": {
+    "caution": 7,
+    "normal": 3,
+    "reject": 1
+  },
+  "audit_complex": {
+    "reject": 12,
+    "caution": 6
+  }
+}
