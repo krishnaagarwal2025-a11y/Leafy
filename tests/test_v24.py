@@ -27,3 +27,12 @@ class TestV24(unittest.TestCase):
                          [True,True,False])
         with self.assertRaises(ValueError):
             scores(np.zeros((1,512)),None,None)
+
+    def test_source_calibration(self):
+        from leafy.v2.source24 import fit_sources
+        rows=[dict(source=s,split="validation") for s in ("a","a","b","b")]
+        scores=(np.array([.9,.9,.8,.8]),np.array([.01,.01,.03,.03]))
+        self.assertEqual(fit_sources(rows,scores),dict(floor=.8,margin=.01))
+        rows[1]["split"]="test"
+        with self.assertRaises(ValueError):
+            fit_sources(rows,scores)

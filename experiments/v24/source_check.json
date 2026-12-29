@@ -1,0 +1,47 @@
+{
+  "calibration_v2": {
+    "total": 812,
+    "original": 37,
+    "source_aware": 1
+  },
+  "calibration_v22": {
+    "total": 87,
+    "original": 17,
+    "source_aware": 0
+  },
+  "calibration_v23": {
+    "total": 56,
+    "original": 30,
+    "source_aware": 6
+  },
+  "calibration_v24": {
+    "total": 85,
+    "original": 20,
+    "source_aware": 3
+  },
+  "negative_complex": {
+    "total": 18,
+    "original": 18,
+    "source_aware": 12
+  },
+  "negative_frog_eye_leaf_spot": {
+    "total": 11,
+    "original": 9,
+    "source_aware": 5
+  },
+  "replay_PlantDoc": {
+    "total": 267,
+    "original": 244,
+    "source_aware": 81
+  },
+  "replay_prior170": {
+    "total": 145,
+    "original": 107,
+    "source_aware": 9
+  },
+  "replay_unsupported": {
+    "total": 25,
+    "original": 25,
+    "source_aware": 2
+  }
+}

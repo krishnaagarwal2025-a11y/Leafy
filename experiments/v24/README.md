@@ -41,3 +41,16 @@ python -m leafy.v2.inference24 photo.jpg
 ~~~
 
 Verification checks manifest, parent hashes, model versions, validation scores and sampled logits. Weights and local reference banks remain under ignored artifacts. No deployment or scheduled workflows change.
+
+## Source-aware threshold experiment
+
+Run python -m leafy.v2.source24 after the original gate and cached replay are available. For each score, compute the fifth percentile separately for each validation cohort and use the lowest of the four thresholds. These cohorts group data by project version, without guaranteeing independent orchards. No replay or negative labels enter threshold fitting.
+
+| Rejected images | Original | Source-aware |
+|---|---:|---:|
+| Known calibration | 104/1040 | 10/1040 |
+| Supported replay | 351/412 | 90/412 |
+| Unsupported mosaic replay | 25/25 | 2/25 |
+| Held-out negative cases | 27/29 | 17/29 |
+
+The relaxed variant misses too many unsupported images. It remains an offline experiment. Neither variant has been promoted. Replay results are exploratory because the earlier analysis informed this experiment.
