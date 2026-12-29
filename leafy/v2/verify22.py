@@ -13,9 +13,9 @@ from leafy.v2.release import load_release_manifest
 from leafy.v2.tune22 import Leaves, build_backbone, digest
 
 
-def verify(folder, inputs):
+def verify(folder, inputs, out=OUT, bundle=ROOT/'leafy22.zip', version='2.2'):
     rows = json.loads((inputs/'rows.json').read_text())
-    if rows != records(OUT/'replay.csv'):
+    if rows != records(out/'replay.csv'):
         raise ValueError('Wrong input cohort')
     val = [r for r in rows if r['split']=='validation']
     assets = load_release_manifest()['assets']
@@ -30,7 +30,7 @@ def verify(folder, inputs):
         assert ck['epoch']==best['epoch'] and ck['epoch']>0 and len(history)==6
         assert cfg['model']==name and tuple(cfg['labels'])==tuple(LABELS)
         assert cfg['parent_sha256']==assets[name]['sha256']
-        assert cfg['data_sha256']==digest(ROOT/'leafy22.zip')
+        assert cfg['data_sha256']==digest(bundle) and cfg['run_version']==version
         assert cfg['manifest_sha256']==digest(inputs/'rows.json')
         assert 0 < ck['temperature'] < 100
         net = build_backbone(name,len(LABELS),pretrained=False)[0]

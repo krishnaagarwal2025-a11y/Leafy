@@ -1,0 +1,14 @@
+{
+  "validation": 1040,
+  "validation_rejected": 104,
+  "unknown": 29,
+  "unknown_rejected": 27,
+  "complex": {
+    "total": 18,
+    "rejected": 18
+  },
+  "frog_eye_leaf_spot": {
+    "total": 11,
+    "rejected": 9
+  }
+}

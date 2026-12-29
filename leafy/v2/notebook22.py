@@ -11,8 +11,8 @@ def functions(module, names):
                       if isinstance(node,ast.FunctionDef) and node.name in names)
 
 
-def build():
-    path = Path('artifacts/v22/leafy22.zip')
+def build(version="22"):
+    path = Path(f'artifacts/v{version}/leafy{version}.zip')
     sha = hashlib.sha256(path.read_bytes()).hexdigest()
     assets = json.loads(Path('experiments/v2/expanded/release_manifest.json').read_text())['assets']
     weights = {k:assets[k] for k in ['convnext_tiny','efficientnet_b3']}
@@ -53,13 +53,16 @@ print('Verified data and both parent checkpoints')
     print('Saved',name,flush=True)
 files.download('Leafy22-results.zip')
 """
+    if version=="24":
+        setup = setup.replace('leafy22','leafy24')
+        run = run.replace('Leafy22','Leafy24').replace('root,out,data_hash)',"root,out,data_hash,version='2.4')")
     cells = []
     for code in [setup,source,run]:
         compile(code,'notebook','exec')
         cells.append(dict(cell_type='code',execution_count=None,metadata={},outputs=[],source=code.splitlines(True)))
     notebook = dict(cells=cells,nbformat=4,nbformat_minor=4,metadata=dict(
         accelerator='GPU',colab=dict(gpuType='T4'),kernelspec=dict(name='python3',display_name='Python 3')))
-    Path('experiments/v22/Leafy22.ipynb').write_text(json.dumps(notebook,indent=1))
+    Path(f'experiments/v{version}/Leafy{version}.ipynb').write_text(json.dumps(notebook,indent=1))
 
 
 if __name__=='__main__':

@@ -24,15 +24,15 @@ def split(rows):
     return rows
 
 
-def screen():
-    OUT.mkdir(exist_ok=True, parents=True)
+def screen(root=ROOT, destination=OUT, targets=TARGETS, previous=()):
+    destination.mkdir(exist_ok=True, parents=True)
     manifests = [Path("results/data/processed/manifest.csv"), *Path("experiments/v2").rglob("manifest*.csv")]
     ref = [r for p in manifests for r in records(p)]
     pixels = {r["pixel_sha"] for r in ref}
     hashes = {int(r["dhash"],16) for r in ref}
     hashes.update(json.loads(Path("experiments/v2/cornell-dhash.json").read_text()))
     blocked = {r["sha256"] for r in records(Path("results/cornell/audit.csv"))}
-    cache = ROOT/"fingerprints.json"
+    cache = root/"fingerprints.json"
     saved = json.loads(cache.read_text()) if cache.exists() else {}
     def identify(path, expected=None):
         b = path.read_bytes()
@@ -59,12 +59,18 @@ def screen():
         hashes.update(variants)
         pixels.add(px)
     cache.write_text(json.dumps(saved))
+    for version in previous:
+        for r in records(Path("experiments")/version/"field.csv"):
+            sha,px,variants = identify(Path("artifacts")/version/(r["image_id"]+".jpg"),r["sha256"])
+            blocked.add(sha)
+            hashes.update(variants)
+            pixels.add(px)
     out = []
     audit = Counter()
-    for i,r in enumerate(json.loads((OUT/"candidates.json").read_text())):
-        if r["label"] not in TARGETS:
+    for i,r in enumerate(json.loads((destination/"candidates.json").read_text())):
+        if r["label"] not in targets:
             raise ValueError(r)
-        path = ROOT/(r["image_id"]+".jpg")
+        path = root/(r["image_id"]+".jpg")
         if not path.exists():
             audit["missing_"+r["label"]] += 1
             continue
@@ -83,10 +89,10 @@ def screen():
     cache.write_text(json.dumps(saved))
     counts = Counter((r["label"],r["split"]) for r in split(out))
     print(counts,audit)
-    if any(counts[label,kind]<5 for label in TARGETS for kind in ("train","validation")):
+    if any(counts[label,kind]<5 for label in targets for kind in ("train","validation")):
         raise ValueError("Incomplete class coverage")
-    write(OUT/"field.csv",out)
-    (OUT/"screen.json").write_text(json.dumps(dict(exclusions=audit,external=len(external),
+    write(destination/"field.csv",out)
+    (destination/"screen.json").write_text(json.dumps(dict(exclusions=audit,external=len(external),
         retained=len(out),minimum_distance=min(r["min_distance"] for r in out)),indent=2)+"\n")
 
 

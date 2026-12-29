@@ -51,7 +51,7 @@ class Leaves(torch.utils.data.Dataset):
         return self.transform(image), self.labels.index(row['label'])
 
 
-def tune(name, weights, root, out, data_hash, smoke=False, device="cuda"):
+def tune(name, weights, root, out, data_hash, smoke=False, device="cuda", version="2.2"):
     random.seed(22)
     torch.manual_seed(22)
     np.random.seed(22)
@@ -117,7 +117,7 @@ def tune(name, weights, root, out, data_hash, smoke=False, device="cuda"):
         if score > best:
             best = score
             config = dict(cfg, manifest_sha256=digest(root/'rows.json'), data_sha256=data_hash,
-                          parent_sha256=digest(weights), run_version='2.2', seed=22)
+                          parent_sha256=digest(weights), run_version=version, seed=22)
             torch.save(dict(config=config,model=net.state_dict(),epoch=epoch,
                             temperature=float(fit_temperature(logits,truth))),out/f'{name}.pt')
             np.savez_compressed(out/f'{name}.npz',logits=logits,targets=truth,

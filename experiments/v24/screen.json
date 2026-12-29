@@ -1,0 +1,9 @@
+{
+  "exclusions": {
+    "duplicate_rust": 157,
+    "duplicate_scab": 52
+  },
+  "external": 437,
+  "retained": 421,
+  "minimum_distance": 8
+}

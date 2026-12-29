@@ -1,0 +1,8 @@
+{
+  "exclusions": {
+    "duplicate_frog_eye_leaf_spot": 37
+  },
+  "external": 437,
+  "retained": 143,
+  "minimum_distance": 9
+}
