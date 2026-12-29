@@ -7,7 +7,7 @@ The [Colab T4 run](https://colab.research.google.com/drive/1tboXKS61PTxY5hQjzZEl
 | ConvNeXt-Tiny | 4 | 0.5184 | 0.8801 | 0.9780 | 0.9674 |
 | EfficientNet-B3 | 5 | 0.6122 | 0.9134 | 0.9822 | 0.9603 |
 
-The 228 field validation images cover five classes, excluding black rot. The original 812 validation images cover six. These scores are for checkpoint selection only. Independent evaluation with the OOD gate remains pending. V2 stays deployed. The ZIP generated in temporary Colab storage is 143,679,029 bytes. Verify the imported checkpoints before use.
+The 228 field validation images cover five classes, excluding black rot. The original 812 validation images cover six. These scores are for checkpoint selection only. Independent evaluation with the OOD gate remains pending. V2 stays deployed. The ZIP generated in temporary Colab storage is 143,679,029 bytes. Both downloaded checkpoints were imported and verified. See [replay report](comparison.md), [image-level decisions](replay_predictions.csv) and [validation verification](gpu_results.json). V2.4 remains an offline candidate.
 
 ## Expanded training data
 
@@ -61,3 +61,16 @@ Run python -m leafy.v2.source24 after the original gate and cached replay are av
 | Held-out negative cases | 27/29 | 17/29 |
 
 The relaxed variant misses too many unsupported images. It remains an offline experiment. Neither variant has been promoted. Replay results are exploratory because the earlier analysis informed this experiment.
+
+
+## Reproduce the 437-photo comparison
+
+With the verified checkpoints, prior local replay artifacts, original photos and cached CLIP vectors available, run the following commands. The final rendering step uses the Python Markdown package. The HTML is saved in the adjacent output folder.
+
+~~~sh
+python -m leafy.v2.views24
+python -m leafy.v2.compare24
+python -X utf8 -m leafy.v2.report24
+~~~
+
+The source ZIP SHA-256 is ef8fb63945492b52d0b7bafa366104f8a0baf3cac64460111dfea6fc5202daa1. Use the per-checkpoint hashes in gpu_results.json to verify the extracted files. The verifier expects a fresh gpu directory during import. Skip import when already verified.
